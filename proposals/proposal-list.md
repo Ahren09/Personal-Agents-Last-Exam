@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**234 open non-draft proposals · 0 awaiting initial review · 11 drafts.**
+**234 open non-draft proposals · 0 awaiting initial review · 13 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -25,10 +25,12 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**122 proposals.**
+**124 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-29 21:54:11 | [#302](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/302) · Nomnibus, an independently branded synthetic workplace lunch program (an employer pays for a lunch that restaurants…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/302/files) | Food &amp; dining<br>Also: Work &amp; business | Nomnibus is a resettable workplace lunch program seen from one employee's account: her employer pays for a lunch that restaurants deliver to her office each workday. Schedules of 2–4 restaurants per office day are published about a week… | Draft | Awaiting review |  | [fatday](https://github.com/fatday) |  |
+| 2026-11-29 21:54:09 | [#301](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/301) · Classquatch, an independently branded synthetic course site (learning management system) of the fictional Halvern State…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/301/files) | Learning &amp; research | Classquatch is a resettable course site seen from one university student's account across four terms: timed quizzes, graded discussions, assignment submissions with receipts, a weighted gradebook with what-if, announcements, a deadline… | Draft | Awaiting review |  | [fatday](https://github.com/fatday) |  |
 | 2026-11-29 21:54:06 | [#300](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/300) · Lungelot, an independently branded synthetic gym-chain member portal seen from one member's account. Workflow…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/300/files) | Fitness &amp; wellbeing<br>Also: Money &amp; insurance | A resettable member portal for one member of Lungelot, an invented 12-club gym chain: plans and billing (dues, fees, a promotion, receipts, failed and past-due payments, upgrades, downgrades), freezes, cancellation with a notice period… | Draft | Awaiting review |  | [fatday](https://github.com/fatday) |  |
 | 2026-11-29 21:54:03 | [#299](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/299) · Mochadillo (coined: mocha + armadillo), an independently branded synthetic coffee and quick-service chain app for…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/299/files) | Food &amp; dining | A resettable order-ahead and loyalty account of Maren Holt, an office manager, at Mochadillo, a fictional 10-store chain in the Alder Springs metro (\`America/Denver\`, US cents). Stores, the loyalty program, gift senders and register… | Draft | Awaiting review |  | [fatday](https://github.com/fatday) |  |
 | 2026-11-29 21:53:29 | [#298](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/298) · Quorumble (coined: quorum + rumble), an independently branded synthetic video-meetings service seen from one licensed…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/298/files) | Work &amp; business | A resettable video-meetings account of Leona, a licensed member of the fictional architecture studio Calder Finch (\`America/Chicago\`): meetings and the settings that decide who joins, meeting history, and cloud recordings, transcripts and… | Draft | Awaiting review |  | [fatday](https://github.com/fatday) |  |
