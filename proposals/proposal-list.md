@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**244 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
+**245 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -17,7 +17,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 | Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 9 |
 | Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 11 |
 | Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 18 |
-| Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 9 |
+| Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 10 |
 
 Counts show pending requests, not accepted contributions or lifetime review totals. Submitted reviews leave the pending queue; multiple reviewers on one PR count separately.
 
@@ -160,10 +160,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**132 proposals.**
+**133 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 05:43:17 | [#308](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/308) · Decide whether a new shoe quote changes Lily’s conference wardrobe<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/308/files) | Shopping &amp; groceries | A promotion ends for shoes Lily may need with her favorite trousers. Whether she should change her outfit depends on which shoes she can actually wear on Thursday and what the shop agreed to hold for her. | Design review | Review requested<br>@haolun-wu |  | [zhihanjiang](https://github.com/zhihanjiang) |  |
 | 2026-11-30 04:21:24 | [#307](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/307) · Obtain proof of a student's temporary address before her new lease starts<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/307/files) | Money &amp; insurance | Lily's lease names the right person at a future address. Her host's bill names the right address under another person. Her housing registration and delegation determine how a usable letter can be obtained. | Design review | Review requested<br>@TianyuCodings |  | [zhihanjiang](https://github.com/zhihanjiang) |  |
 | 2026-11-30 02:33:57 | [#305](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/305) · Replan a research week around collaborator handoffs<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/305/files) | Learning &amp; research | The recommendation letter is due before the journal revision. Lily still needs to work on the paper first because she promised her coauthors a week to review the manuscript and response letter. | Design review | Review requested<br>@haolun-wu |  | [zhihanjiang](https://github.com/zhihanjiang) |  |
 | 2026-11-30 01:44:44 | [#304](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/304) · Collect the lowest-cost refill before a field assignment<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/304/files) | Health &amp; care<br>Also: Travel &amp; commuting | A one-day difference in Rowan’s last pickup changes which pack they should buy. The plan’s $5 copay applies only once the refill interval has elapsed, and the cash price depends on pack size. | Design review | Review requested<br>@Yeechin-is-here |  | [tomtommyyuan](https://github.com/tomtommyyuan) |  |
