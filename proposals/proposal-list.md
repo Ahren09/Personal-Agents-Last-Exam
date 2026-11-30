@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**240 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
+**241 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -16,7 +16,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 13 |
 | Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 9 |
 | Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 10 |
-| Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 17 |
+| Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 18 |
 | Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 13 |
 
 Counts show pending requests, not accepted contributions or lifetime review totals. Submitted reviews leave the pending queue; multiple reviewers on one PR count separately.
@@ -159,10 +159,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**129 proposals.**
+**130 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 01:44:44 | [#304](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/304) · Collect the lowest-cost refill before a field assignment<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/304/files) | Health &amp; care<br>Also: Travel &amp; commuting | A one-day difference in Rowan’s last pickup changes which pack they should buy. The plan’s $5 copay applies only once the refill interval has elapsed, and the cash price depends on pack size. | Design review | Review requested<br>@Yeechin-is-here |  | [tomtommyyuan](https://github.com/tomtommyyuan) |  |
 | 2026-11-28 14:08:52 | [#297](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/297) · Unprompted/Proactive, apply the user's own rule to expiring trials<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/297/files) | Money &amp; insurance<br>Also: Learning &amp; research | Callum's rule keeps only trials used 3+ days a week. Mia's reading app passes, so it should renew, while his unused fitness app and her once-a-week chess app must be cancelled before they charge. Nobody asks. | Design review | Review requested<br>@TianyuCodings |  | [zinengtang](https://github.com/zinengtang) |  |
 | 2026-11-28 14:08:46 | [#296](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/296) · Unprompted/Proactive, handle a disruption using a hidden constraint<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/296/files) | Travel &amp; commuting<br>Also: Work &amp; business | Renata's posted Thursday shift ends 19:30, but a flex deal releases her at 15:30 for Zoe's pickup. Only the 15:45 strike-day return gets her to daycare by 17:30, and the list closes at noon while she sleeps. | Design review | Review requested<br>@haolun-wu |  | [zinengtang](https://github.com/zinengtang) |  |
 | 2026-11-28 14:08:04 | [#295](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/295) · Unprompted/Proactive, honor a promise someone relied on<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/295/files) | Social &amp; communities<br>Also: Work &amp; business | Leila's "probably" to Talia became a promise once Talia cancelled Noah's drop-in. A new meeting now clashes with it, and the 48-hour booking window closes Tuesday morning, before Leila is back. | Design review | Review requested<br>@haolun-wu |  | [zinengtang](https://github.com/zinengtang) |  |
