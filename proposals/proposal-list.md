@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**251 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
+**252 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -16,7 +16,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 14 |
 | Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 12 |
 | Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 11 |
-| Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 20 |
+| Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 21 |
 | Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 11 |
 
 Counts show pending requests, not accepted contributions or lifetime review totals. Submitted reviews leave the pending queue; multiple reviewers on one PR count separately.
@@ -163,10 +163,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**136 proposals.**
+**137 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 11:56:01 | [#315](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/315) · Keep a care-information boundary while rescheduling a parent's specialist visit<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/315/files) | Health &amp; care<br>Also: Social &amp; communities | The same sentence ("can you send it over") requires two different answers depending on who is asking and what the standing arrangement authorised them to receive, so the correct action is fixed by the user's recorded boundary and the… | Design review | Review requested<br>@Yeechin-is-here |  | [lindicaphxag-tech](https://github.com/lindicaphxag-tech) |  |
 | 2026-11-30 09:19:23 | [#314](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/314) · Unprompted/Proactive, catch a future plan's blocker in time<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/314/files) | Health &amp; care<br>Also: Money &amp; insurance | Juno's camp needs a physical within 12 months of June 21, but her last was May 4, 2026. Clinic slots book 4–5 weeks out and the form is due May 15, so it must be booked now, while Odile is buried in a grant. | Design review | Review requested<br>@Yeechin-is-here |  | [zinengtang](https://github.com/zinengtang) |  |
 | 2026-11-30 07:32:44 | [#310](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/310) · Coordinate a longitudinal user study without exhausting its independent coding capacity<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/310/files) | Learning &amp; research | Lily’s promise to one participant fixes an interviewer across both rounds. That choice also changes who remains independent and has enough approved hours to code the study materials. | Design review | Review requested<br>@haolun-wu |  | [zhihanjiang](https://github.com/zhihanjiang) |  |
 | 2026-11-30 07:25:02 | [#309](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/309) · Update Lily’s routines when travel plans and sleep records change<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/309/files) | Fitness &amp; wellbeing<br>Also: Travel &amp; commuting | When a corrected night breaks Lily’s two-night rule, her sleep check-in loses its basis. Her team reminder still follows the meeting. Her prior delegation determines whether to restore her work block or withdraw a suggestion. | Design review | Review requested<br>@Yeechin-is-here |  | [zhihanjiang](https://github.com/zhihanjiang) |  |
