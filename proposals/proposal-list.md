@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**242 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
+**242 open non-draft proposals · 0 awaiting initial review · 9 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -25,10 +25,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**125 proposals.**
+**126 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 02:40:51 | [#306](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/306) · Ladlebox, an independently branded synthetic meal-kit subscription; workflow reference: HelloFresh US (FAQ, getting…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/306/files) | Food &amp; dining<br>Also: Shopping &amp; groceries | Build a resettable meal-kit subscription App for one household account, where doing nothing has consequences: unless the account acts before each week's cutoff, the box ships, is charged and is filled by the service's own recipe choice.… | Draft | Awaiting review |  | [BolinLai](https://github.com/BolinLai) |  |
 | 2026-11-29 23:29:49 | [#303](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/303) · TableRound is an original tournament desk for Lantern Table, a fictional board-game shop. The product reference is…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/303/files) | Games &amp; play | Build an MCP App that a doubles captain can use to enter a league, keep a seat after a schedule change, check who was admitted at the door and settle a match result. The games take place at the shop. A personal Agent can act on what the… | Design review | Review requested<br>@Chenngzz |  | [JunbinLu2000](https://github.com/JunbinLu2000) |  |
 | 2026-11-29 21:54:11 | [#302](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/302) · Nomnibus, an independently branded synthetic workplace lunch program (an employer pays for a lunch that restaurants…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/302/files) | Food &amp; dining<br>Also: Work &amp; business | Nomnibus is a resettable workplace lunch program seen from one employee's account: her employer pays for a lunch that restaurants deliver to her office each workday. Schedules of 2–4 restaurants per office day are published about a week… | Design review | Review requested<br>@Jasonya |  | [fatday](https://github.com/fatday) |  |
 | 2026-11-29 21:54:09 | [#301](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/301) · Classquatch, an independently branded synthetic course site (learning management system) of the fictional Halvern State…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/301/files) | Learning &amp; research | Classquatch is a resettable course site seen from one university student's account across four terms: timed quizzes, graded discussions, assignment submissions with receipts, a weighted gradebook with what-if, announcements, a deadline… | Plan approved | Review requested<br>@skyve2012 | 2026-12-14 00:46:36<br>Awaiting v1 | [fatday](https://github.com/fatday) |  |
