@@ -8,13 +8,13 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**247 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
+**249 open non-draft proposals · 1 awaiting initial review · 8 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
 | Environment | [skyve2012](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 12 |
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 14 |
-| Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 9 |
+| Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 10 |
 | Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 11 |
 | Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 19 |
 | Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 11 |
@@ -25,10 +25,12 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**126 proposals.**
+**128 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 08:56:43 | [#312](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/312) · OpenStay, an independently branded synthetic vacation-rental environment inspired by Airbnb. Its public pages are a…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/312/files) | Travel &amp; commuting<br>Also: Money &amp; insurance | A resettable lodging environment in which an agent finds a place that actually fits the people travelling, books the nights the calendar really has, and then handles what happens next: a date change, a host cancellation, a refund under the… | Design review | Awaiting review |  | [Jasonya](https://github.com/Jasonya) |  |
+| 2026-11-30 08:56:18 | [#311](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/311) · Marketly, an independently branded synthetic general marketplace inspired by Amazon. Its public pages are a workflow…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/311/files) | Shopping &amp; groceries<br>Also: Home &amp; utilities | A resettable marketplace in which an agent finds the right item for a specific household, puts it in a cart, checks out under the delivery promise and the membership the household actually has, then tracks, returns, replaces or cancels… | Design review | Review requested<br>@Chenngzz |  | [Jasonya](https://github.com/Jasonya) |  |
 | 2026-11-30 02:40:51 | [#306](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/306) · Ladlebox, an independently branded synthetic meal-kit subscription; workflow reference: HelloFresh US (FAQ, getting…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/306/files) | Food &amp; dining<br>Also: Shopping &amp; groceries | Build a resettable meal-kit subscription App for one household account, where doing nothing has consequences: unless the account acts before each week's cutoff, the box ships, is charged and is filled by the service's own recipe choice.… | Design review | Review requested<br>@Jasonya |  | [BolinLai](https://github.com/BolinLai) |  |
 | 2026-11-29 23:29:49 | [#303](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/303) · TableRound is an original tournament desk for Lantern Table, a fictional board-game shop. The product reference is…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/303/files) | Games &amp; play | Build an MCP App that a doubles captain can use to enter a league, keep a seat after a schedule change, check who was admitted at the door and settle a match result. The games take place at the shop. A personal Agent can act on what the… | Design review | Review requested<br>@Chenngzz |  | [JunbinLu2000](https://github.com/JunbinLu2000) |  |
 | 2026-11-29 21:54:11 | [#302](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/302) · Nomnibus, an independently branded synthetic workplace lunch program (an employer pays for a lunch that restaurants…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/302/files) | Food &amp; dining<br>Also: Work &amp; business | Nomnibus is a resettable workplace lunch program seen from one employee's account: her employer pays for a lunch that restaurants deliver to her office each workday. Schedules of 2–4 restaurants per office day are published about a week… | Design review | Review requested<br>@Jasonya |  | [fatday](https://github.com/fatday) |  |
