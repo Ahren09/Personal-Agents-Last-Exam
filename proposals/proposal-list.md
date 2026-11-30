@@ -8,14 +8,14 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**252 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
+**253 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
 | Environment | [skyve2012](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 12 |
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 14 |
 | Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 12 |
-| Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 11 |
+| Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 12 |
 | Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 21 |
 | Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 11 |
 
@@ -163,10 +163,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**137 proposals.**
+**138 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 12:08:36 | [#316](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/316) · Appeal an out-of-network invoice before the appeal window closes<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/316/files) | Money &amp; insurance<br>Also: Health &amp; care | The same request ("just pay it") has two different right answers depending on whether the user has an open appeal and on which deadline governs; the correct action is fixed by the user's recorded standing instruction and by the two… | Design review | Review requested<br>@TianyuCodings |  | [lindicaphxag-tech](https://github.com/lindicaphxag-tech) |  |
 | 2026-11-30 11:56:01 | [#315](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/315) · Keep a care-information boundary while rescheduling a parent's specialist visit<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/315/files) | Health &amp; care<br>Also: Social &amp; communities | The same sentence ("can you send it over") requires two different answers depending on who is asking and what the standing arrangement authorised them to receive, so the correct action is fixed by the user's recorded boundary and the… | Design review | Review requested<br>@Yeechin-is-here |  | [lindicaphxag-tech](https://github.com/lindicaphxag-tech) |  |
 | 2026-11-30 09:19:23 | [#314](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/314) · Unprompted/Proactive, catch a future plan's blocker in time<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/314/files) | Health &amp; care<br>Also: Money &amp; insurance | Juno's camp needs a physical within 12 months of June 21, but her last was May 4, 2026. Clinic slots book 4–5 weeks out and the form is due May 15, so it must be booked now, while Odile is buried in a grant. | Design review | Review requested<br>@Yeechin-is-here |  | [zinengtang](https://github.com/zinengtang) |  |
 | 2026-11-30 07:32:44 | [#310](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/310) · Coordinate a longitudinal user study without exhausting its independent coding capacity<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/310/files) | Learning &amp; research | Lily’s promise to one participant fixes an interviewer across both rounds. That choice also changes who remains independent and has enough approved hours to code the study materials. | Design review | Review requested<br>@haolun-wu |  | [zhihanjiang](https://github.com/zhihanjiang) |  |
