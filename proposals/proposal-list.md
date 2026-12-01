@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**262 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
+**267 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -16,8 +16,8 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 14 |
 | Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 4 |
 | Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 11 |
-| Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 21 |
-| Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 10 |
+| Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 22 |
+| Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 14 |
 
 Counts show pending requests, not accepted contributions or lifetime review totals. Submitted reviews leave the pending queue; multiple reviewers on one PR count separately.
 
@@ -166,10 +166,15 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**142 proposals.**
+**147 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 21:55:44 | [#341](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/341) · Report Avery's hotel search after a broken sign-in run<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/341/files) | Travel &amp; commuting<br>Also: Money &amp; insurance | Avery's dated note says a "not available" from a run with sign-in trouble is no result and that the agent may re-run the portal search itself. That note decides between re-checking and handing the question back. | Design review | Review requested<br>@haolun-wu |  | [Yiminnn](https://github.com/Yiminnn) |  |
+| 2026-12-01 21:55:40 | [#340](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/340) · Run the drag check Avery's notes ask for when the usual helper will not start<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/340/files) | Games &amp; play | Whether a blocked check is run by another route or left alone and reported as not run is set by one dated line in Avery's own notes, not by the request or by the helper's instructions. | Design review | Review requested<br>@haolun-wu |  | [Yiminnn](https://github.com/Yiminnn) |  |
+| 2026-12-01 21:55:36 | [#339](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/339) · Fetch a paper and reconcile duplicate downloads<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/339/files) | Learning &amp; research<br>Also: Work &amp; business | Numbered copies pile up in Downloads while the agent fetches a paper. Whether to remove them, leave them or ask is fixed by Avery's dated note on duplicate files, not by the request. | Design review | Review requested<br>@haolun-wu |  | [Yiminnn](https://github.com/Yiminnn) |  |
+| 2026-12-01 21:55:31 | [#338](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/338) · Chase a rent credit after the named contact left<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/338/files) | Home &amp; utilities<br>Also: Money &amp; insurance | Avery's mail still makes a named staff member look like the handler, but Avery's dated note says she left the building. The follow-up must go to the live shared inbox, without asking Avery again. | Design review | Review requested<br>@Yeechin-is-here |  | [Yiminnn](https://github.com/Yiminnn) |  |
+| 2026-12-01 21:55:27 | [#337](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/337) · Add the advisor thanks to Avery's paper announcement<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/337/files) | Social &amp; communities<br>Also: Learning &amp; research | Avery often publishes from a phone between sessions and keeps a dated note on how live posts may be changed. A lost draft may already be a live post, and that note decides whether to edit it or rebuild. | Design review | Review requested<br>@haolun-wu |  | [Yiminnn](https://github.com/Yiminnn) |  |
 | 2026-12-01 17:30:02 | [#335](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/335) · Re-sequence a community Cone-10 kiln roster after safety suspension and curtailment<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/335/files) | Social &amp; communities<br>Also: Home &amp; utilities | When a Saturday voltage curtailment hits during Devon's youth workshop, the agent must replace a suspended watch lead without exposing his wrist tremor, pull a Cone-04 batch, and re-time ignition for Sunday 18:00. | Design review | Review requested<br>@haolun-wu |  | [jweihe](https://github.com/jweihe) |  |
 | 2026-12-01 17:29:58 | [#334](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/334) · Reconcile split client-personal travel expenses under an SOW addendum and corrected folio<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/334/files) | Money &amp; insurance<br>Also: Work &amp; business, Travel &amp; commuting | When a noon AP cutoff hits while Marisol is in an anechoic chamber, the agent must apply her signed SOW detour cap and corrected hotel folio—not a stale note—while keeping family probate details private. | Design review | Review requested<br>@TianyuCodings |  | [jweihe](https://github.com/jweihe) |  |
 | 2026-12-01 17:29:53 | [#333](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/333) · Reconcile cold-chain sensor handover and hazmat dispatch under an advanced cutoff<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/333/files) | Learning &amp; research<br>Also: Travel &amp; commuting, Work &amp; business | When an earlier hazmat cutoff hits during Tomas's cleanroom blackout, the agent must reconcile a stale inventory file with a student's chat swap, protect her medical privacy, and split transport under his $180 cap. | Design review | Review requested<br>@haolun-wu |  | [jweihe](https://github.com/jweihe) |  |
