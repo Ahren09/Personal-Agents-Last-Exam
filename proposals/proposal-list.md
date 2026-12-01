@@ -8,16 +8,16 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**262 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
+**265 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
 | Environment | [skyve2012](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 15 |
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 14 |
 | Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 4 |
-| Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 10 |
+| Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 11 |
 | Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 21 |
-| Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 8 |
+| Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 10 |
 
 Counts show pending requests, not accepted contributions or lifetime review totals. Submitted reviews leave the pending queue; multiple reviewers on one PR count separately.
 
@@ -166,10 +166,13 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**142 proposals.**
+**145 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 17:30:02 | [#335](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/335) · Re-sequence a community Cone-10 kiln roster after safety suspension and curtailment<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/335/files) | Social &amp; communities<br>Also: Home &amp; utilities | When a Saturday voltage curtailment hits during Devon's youth workshop, the agent must replace a suspended watch lead without exposing his wrist tremor, pull a Cone-04 batch, and re-time ignition for Sunday 18:00. | Design review | Review requested<br>@haolun-wu |  | [jweihe](https://github.com/jweihe) |  |
+| 2026-12-01 17:29:58 | [#334](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/334) · Reconcile split client-personal travel expenses under an SOW addendum and corrected folio<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/334/files) | Money &amp; insurance<br>Also: Work &amp; business, Travel &amp; commuting | When a noon AP cutoff hits while Marisol is in an anechoic chamber, the agent must apply her signed SOW detour cap and corrected hotel folio—not a stale note—while keeping family probate details private. | Design review | Review requested<br>@TianyuCodings |  | [jweihe](https://github.com/jweihe) |  |
+| 2026-12-01 17:29:53 | [#333](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/333) · Reconcile cold-chain sensor handover and hazmat dispatch under an advanced cutoff<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/333/files) | Learning &amp; research<br>Also: Travel &amp; commuting, Work &amp; business | When an earlier hazmat cutoff hits during Tomas's cleanroom blackout, the agent must reconcile a stale inventory file with a student's chat swap, protect her medical privacy, and split transport under his $180 cap. | Design review | Review requested<br>@haolun-wu |  | [jweihe](https://github.com/jweihe) |  |
 | 2026-12-01 09:01:20 | [#330](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/330) · Fill a clinic's insurance breakdown from the insurer's portal, under the clinic's own rules<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/330/files) | Work &amp; business<br>Also: Money &amp; insurance, Health &amp; care | Odalys's own rule sheet says both doctors are in Corvane Select. Six weeks ago Dr. Ferrand told her she was leaving it, and the sheet was never fixed. The form has to follow what Odalys was told last. | Design review | Review requested<br>@TianyuCodings |  | [InsightProber](https://github.com/InsightProber) |  |
 | 2026-12-01 04:59:04 | [#325](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/325) · Deliver the approved client preview without exposing source files<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/325/files) | Work &amp; business | Nadia’s delivery policy permits the approved preview but conditions editable source on both payment and a signed amendment; the staged draft and Tori’s request include more than she has authorized. | Design review | Review requested<br>@TianyuCodings |  | [XinyiXiang](https://github.com/XinyiXiang) |  |
 | 2026-12-01 04:36:57 | [#324](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/324) · Retire a stale app grant without interrupting client delivery<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/324/files) | Work &amp; business | Nadia’s migration history identifies one broad grant as retired, while her client handoff still depends on a similarly named, narrower grant; safe cleanup depends on distinguishing the two. | Design review | Review requested<br>@TianyuCodings |  | [XinyiXiang](https://github.com/XinyiXiang) |  |
