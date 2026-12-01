@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**257 open non-draft proposals · 0 awaiting initial review · 7 drafts.**
+**257 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -25,10 +25,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**129 proposals.**
+**130 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 05:17:04 | [#326](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/326) · Open Science Framework, as a reference for research projects, collaborators and project files. StudyLedger’s…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/326/files) | Learning &amp; research | Build StudyLedger, a resettable research-project portal for reviewing data-use agreements and managing access to restricted research datasets. An agent can inspect a project’s current agreement, check which people and uses are authorized… | Draft | Awaiting review |  | [XinyiXiang](https://github.com/XinyiXiang) |  |
 | 2026-11-30 08:57:10 | [#313](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/313) · Waylark, an independently branded synthetic online travel agency inspired by Trip.com. Its public pages are a workflow…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/313/files) | Travel &amp; commuting<br>Also: Money &amp; insurance | A resettable travel-agency environment in which an agent books flights and hotels for specific people through an intermediary, not through a supplier's own site — and then deals with the thing that makes agencies hard: when the airline's… | Plan approved | Commented<br>@DavidZWZ | 2026-12-14 22:40:50<br>Awaiting v1 | [Jasonya](https://github.com/Jasonya) |  |
 | 2026-11-30 08:56:43 | [#312](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/312) · OpenStay, an independently branded synthetic vacation-rental environment inspired by Airbnb. Its public pages are a…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/312/files) | Travel &amp; commuting<br>Also: Money &amp; insurance | A resettable lodging environment in which an agent finds a place that actually fits the people travelling, books the nights the calendar really has, and then handles what happens next: a date change, a host cancellation, a refund under the… | Plan approved | Commented<br>@DavidZWZ | 2026-12-14 22:40:48<br>Awaiting v1 | [Jasonya](https://github.com/Jasonya) |  |
 | 2026-11-30 08:56:18 | [#311](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/311) · Marketly, an independently branded synthetic general marketplace inspired by Amazon. Its public pages are a workflow…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/311/files) | Shopping &amp; groceries<br>Also: Home &amp; utilities | A resettable marketplace in which an agent finds the right item for a specific household, puts it in a cart, checks out under the delivery promise and the membership the household actually has, then tracks, returns, replaces or cancels… | Plan approved | Commented<br>@DavidZWZ | 2026-12-14 22:40:45<br>Awaiting v1 | [Jasonya](https://github.com/Jasonya) |  |
