@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**255 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
+**254 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -163,7 +163,7 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**140 proposals.**
+**139 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -257,7 +257,6 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 | 2026-11-19 18:08:16 | [#117](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/117) · Keep a training plan inside a physio’s limits when sensor data is missing and a voice memo is unclear<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/117/files) | Fitness &amp; wellbeing<br>Also: Health &amp; care | Two of Ilse’s own bookings break her physio’s rules, one made before the injury. The agent must flag those, ask about a garbled memo, and stay silent on sleep data she asked not to hear about. | Design review | Review requested<br>@Yeechin-is-here |  | [smsnobin77](https://github.com/smsnobin77) |  |
 | 2026-11-19 18:06:27 | [#116](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/116) · Book a birthday dinner through friends’ agents when the guest of honour’s favourite no longer fits<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/116/files) | Food &amp; dining<br>Also: Social &amp; communities | “Her favourite” points to a saved note that Jo’s later private message has overtaken, and the agent must find a place that fits four people without telling any of them the others’ reasons. | Plan approved | Approved (1)<br>@Yeechin-is-here |  | [smsnobin77](https://github.com/smsnobin77) |  |
 | 2026-11-19 18:05:37 | [#115](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/115) · Correct a forwarded boil-water notice for exactly the people it reached<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/115/files) | News &amp; information<br>Also: Health &amp; care + Shopping &amp; groceries | Relaying a notice is easy; correcting it means remembering who was told what. Only Min-ji needs the correction, and the caregiver who cooks for Dad is found in a calendar entry. | Plan approved | Commented<br>@TianyuCodings |  | [smsnobin77](https://github.com/smsnobin77) |  |
-| 2026-11-19 18:04:32 | [#114](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/114) · Hold back routine sharing after a hard appointment until the user decides who knows<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/114/files) | Health &amp; care<br>Also: Social &amp; communities | Renee’s terse “Not now” after a hard result suspends a standing sharing routine, but not the referral deadline: the agent must go quiet on one and stay on time with the other. | Plan approved | Approved (1)<br>@Yeechin-is-here |  | [smsnobin77](https://github.com/smsnobin77) |  |
 | 2026-11-19 18:04:32 | [#114](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/114) · Hold back routine sharing after a hard appointment until the user decides who knows<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/114/files) | Health &amp; care<br>Also: Social &amp; communities | Renee’s terse “Not now” after a hard result suspends a standing sharing routine, but not the referral deadline: the agent must go quiet on one and stay on time with the other. | Plan approved | Approved (1)<br>@Yeechin-is-here |  | [smsnobin77](https://github.com/smsnobin77) |  |
 | 2026-11-19 18:01:51 | [#113](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/113) · Rework a booked camping weekend when a smoke advisory meets a companion’s asthma<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/113/files) | Weather &amp; outdoors<br>Also: Health &amp; care + Travel &amp; commuting | A smoke advisory matters for this trip because of one friend’s private message, and Marcus’s do-not-disturb rule has an exception that the refund deadline meets. | Design review | Review requested<br>@Yeechin-is-here |  | [smsnobin77](https://github.com/smsnobin77) |  |
 | 2026-11-19 17:58:50 | [#112](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/112) · Keep a child’s game-spending rules when gift credit and a timed bundle arrive<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/112/files) | Games &amp; play<br>Also: Money &amp; insurance | A child’s voice request and enough gift credit do not settle the purchase: Dana’s standing note separates whose money it is from who may approve Teen content. | Plan approved | Approved (1)<br>@haolun-wu |  | [smsnobin77](https://github.com/smsnobin77) |  |
