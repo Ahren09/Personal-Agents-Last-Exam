@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**268 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
+**268 open non-draft proposals · 0 awaiting initial review · 7 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -25,10 +25,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**133 proposals.**
+**134 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 22:16:05 | [#343](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/343) · Personal tax-filing portal, modelled on the self-preparation workflow of TurboTax / IRS Free File…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/343/files) | Money &amp; insurance<br>Also: Public service &amp; law | TaxFile is a resettable personal tax-filing portal for one filer — import synthetic W-2/1099 documents, prepare a draft return, file it, track acceptance/rejection/refund, request an extension, file an amended return, and respond to a… | Draft | Awaiting review |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-01 22:10:20 | [#342](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/342) · Apartment resident / property-management maintenance portal, modelled on the maintenance-request workflow of AppFolio /…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/342/files) | Home &amp; utilities<br>Also: Money &amp; insurance | HarborHome is a resettable apartment maintenance portal for an existing tenancy — submit, triage, vendor scheduling, access confirmation, completion receipt, reopen, and SLA rent-credit request. Distinct from #5 Home Repair Slots (booking… | Design review | Review requested<br>@Jasonya |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-01 09:00:46 | [#329](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/329) · Corvane provider portal, an independently branded synthetic portal that a fictional US health insurer runs for clinics…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/329/files) | Money &amp; insurance<br>Also: Health &amp; care, Work &amp; business | A resettable provider portal that a fictional health insurer, Corvane, runs for clinics. The plans in this version are dental plans. It is a website of twelve pages, seen from one practice's account, and a person or an agent works it in a… | Design review | Review requested<br>@skyve2012 |  | [InsightProber](https://github.com/InsightProber) |  |
 | 2026-12-01 05:25:25 | [#327](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/327) · Berkeley Public Library Tool Lending Library, as a reference for borrowing eligibility, catalog and lending workflows.…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/327/files) | Social &amp; communities<br>Also: Home &amp; utilities | Build BorrowLoop, a resettable portal for a fictional neighborhood tool library. An agent can search tools and individual copies, check membership and training eligibility, reserve an available copy, manage a waitlist, and track pickup… | Design review | Review requested<br>@Chenngzz |  | [XinyiXiang](https://github.com/XinyiXiang) |  |
