@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**268 open non-draft proposals · 0 awaiting initial review · 9 drafts.**
+**268 open non-draft proposals · 0 awaiting initial review · 10 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -25,10 +25,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**136 proposals.**
+**137 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 22:21:50 | [#346](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/346) · Daycare and preschool parent portal, modelled on the enrollment, attendance, pickup and billing workflow of Brightwheel…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/346/files) | Health &amp; care<br>Also: Social &amp; communities | LittleNest is a resettable daycare and preschool parent portal — enrolment, attendance, pickup authorisation, allergy/health notes, tuition billing. No daycare Environment exists; related #224 Porchlight (adult home care) and #161… | Draft | Awaiting review |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-01 22:20:01 | [#345](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/345) · Wedding planning portal, modelled on the venue, vendor and guest-list workflow of The Knot / Zola…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/345/files) | Social &amp; communities<br>Also: Work &amp; business | VowPlan is a resettable wedding-planning portal — venue hold/book, vendor book/cancel, guest invite/RSVP/remove, budget tracking, planning timeline. No wedding Environment exists; related #26 Stoopside and #116 birthday dinner task have no… | Draft | Awaiting review |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-01 22:18:25 | [#344](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/344) · Ski resort portal, modelled on the lift-pass, lesson and rental workflow of Epic Pass / Ikon Pass resort sites…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/344/files) | Weather &amp; outdoors<br>Also: Travel &amp; commuting | Snowline is a resettable ski-resort portal — lift passes, ski lessons, equipment rental, and lift/trail status. No ski Environment exists; related #217 Ridgelog, #25 Switchback, #145 Trailhead have no ski workflow. Designed against public… | Draft | Awaiting review |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-01 22:16:05 | [#343](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/343) · Personal tax-filing portal, modelled on the self-preparation workflow of TurboTax / IRS Free File…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/343/files) | Money &amp; insurance<br>Also: Public service &amp; law | TaxFile is a resettable personal tax-filing portal for one filer — import synthetic W-2/1099 documents, prepare a draft return, file it, track acceptance/rejection/refund, request an extension, file an amended return, and respond to a… | Draft | Awaiting review |  | [Jerry391](https://github.com/Jerry391) |  |
