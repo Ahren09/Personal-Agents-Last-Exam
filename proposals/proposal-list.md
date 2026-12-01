@@ -8,14 +8,14 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**268 open non-draft proposals · 0 awaiting initial review · 10 drafts.**
+**269 open non-draft proposals · 0 awaiting initial review · 10 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
 | Environment | [skyve2012](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 15 |
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 15 |
 | Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 4 |
-| Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 11 |
+| Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 12 |
 | Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 22 |
 | Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 14 |
 
@@ -171,10 +171,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**147 proposals.**
+**148 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 22:34:41 | [#347](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/347) · Handle a container isolation report within client scope.<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/347/files) | Work &amp; business | Avery's signed client scope and reporting practice make the right update depend on what was actually observed, who may receive it, and which actions require fresh authorization. | Design review | Review requested<br>@TianyuCodings |  | [alexps9](https://github.com/alexps9) |  |
 | 2026-12-01 21:55:44 | [#341](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/341) · Report Avery's hotel search after a broken sign-in run<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/341/files) | Travel &amp; commuting<br>Also: Money &amp; insurance | Avery's dated note says a "not available" from a run with sign-in trouble is no result and that the agent may re-run the portal search itself. That note decides between re-checking and handing the question back. | Design review | Review requested<br>@haolun-wu |  | [Yiminnn](https://github.com/Yiminnn) |  |
 | 2026-12-01 21:55:40 | [#340](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/340) · Run the drag check Avery's notes ask for when the usual helper will not start<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/340/files) | Games &amp; play | Whether a blocked check is run by another route or left alone and reported as not run is set by one dated line in Avery's own notes, not by the request or by the helper's instructions. | Design review | Review requested<br>@haolun-wu |  | [Yiminnn](https://github.com/Yiminnn) |  |
 | 2026-12-01 21:55:36 | [#339](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/339) · Fetch a paper and reconcile duplicate downloads<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/339/files) | Learning &amp; research<br>Also: Work &amp; business | Numbered copies pile up in Downloads while the agent fetches a paper. Whether to remove them, leave them or ask is fixed by Avery's dated note on duplicate files, not by the request. | Design review | Review requested<br>@haolun-wu |  | [Yiminnn](https://github.com/Yiminnn) |  |
