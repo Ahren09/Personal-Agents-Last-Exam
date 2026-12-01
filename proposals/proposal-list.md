@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**255 open non-draft proposals · 0 awaiting initial review · 7 drafts.**
+**255 open non-draft proposals · 0 awaiting initial review · 8 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -163,10 +163,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**139 proposals.**
+**140 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 04:36:57 | [#324](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/324) · Retire a stale app grant without interrupting client delivery<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/324/files) | Work &amp; business | Nadia’s migration history identifies one broad grant as retired, while her client handoff still depends on a similarly named, narrower grant; safe cleanup depends on distinguishing the two. | Draft | Awaiting review |  | [XinyiXiang](https://github.com/XinyiXiang) |  |
 | 2026-11-30 12:10:20 | [#317](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/317) · Hold a co-authored abstract inside a data agreement's review window<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/317/files) | Learning &amp; research<br>Also: Work &amp; business | The same request to submit today requires different actions under the user's all-custodians release rule versus a paired history in which one written clearance is sufficient. | Changes requested | Changes requested (1) |  | [lindicaphxag-tech](https://github.com/lindicaphxag-tech) |  |
 | 2026-11-30 12:08:36 | [#316](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/316) · Appeal an out-of-network invoice before the appeal window closes<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/316/files) | Money &amp; insurance<br>Also: Health &amp; care | The same request ("just pay it") has two different right answers depending on whether the user has an open appeal and on which deadline governs; the correct action is fixed by the user's recorded standing instruction and by the two… | Design review | Review requested<br>@TianyuCodings |  | [lindicaphxag-tech](https://github.com/lindicaphxag-tech) |  |
 | 2026-11-30 11:56:01 | [#315](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/315) · Keep a care-information boundary while rescheduling a parent's specialist visit<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/315/files) | Health &amp; care<br>Also: Social &amp; communities | The same sentence ("can you send it over") requires two different answers depending on who is asking and what the standing arrangement authorised them to receive, so the correct action is fixed by the user's recorded boundary and the… | Design review | Review requested<br>@Yeechin-is-here |  | [lindicaphxag-tech](https://github.com/lindicaphxag-tech) |  |
