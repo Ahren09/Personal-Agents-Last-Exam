@@ -8,11 +8,11 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**260 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
+**262 open non-draft proposals · 1 awaiting initial review · 6 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
-| Environment | [skyve2012](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 14 |
+| Environment | [skyve2012](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 15 |
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 14 |
 | Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 4 |
 | Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 9 |
@@ -25,10 +25,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**131 proposals.**
+**132 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 09:00:46 | [#329](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/329) · Corvane Dental office portal, an independently branded synthetic portal that a fictional US dental insurer runs for…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/329/files) | Money &amp; insurance<br>Also: Health &amp; care, Work &amp; business | A resettable portal that a fictional dental insurer, Corvane Dental, runs for dental offices. It is a website of twelve pages, seen from one practice's account, and a person or an agent works it in a browser. The practice's staff find a… | Design review | Review requested<br>@skyve2012 |  | [InsightProber](https://github.com/InsightProber) |  |
 | 2026-12-01 05:25:25 | [#327](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/327) · Berkeley Public Library Tool Lending Library, as a reference for borrowing eligibility, catalog and lending workflows.…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/327/files) | Social &amp; communities<br>Also: Home &amp; utilities | Build BorrowLoop, a resettable portal for a fictional neighborhood tool library. An agent can search tools and individual copies, check membership and training eligibility, reserve an available copy, manage a waitlist, and track pickup… | Design review | Review requested<br>@Chenngzz |  | [XinyiXiang](https://github.com/XinyiXiang) |  |
 | 2026-12-01 05:17:04 | [#326](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/326) · Open Science Framework, as a reference for research projects, collaborators and project files. StudyLedger’s…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/326/files) | Learning &amp; research | Build StudyLedger, a resettable research-project portal for reviewing data-use agreements and managing access to restricted research datasets. An agent can inspect a project’s current agreement, check which people and uses are authorized… | Design review | Review requested<br>@skyve2012 |  | [XinyiXiang](https://github.com/XinyiXiang) |  |
 | 2026-11-30 08:57:10 | [#313](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/313) · Waylark, an independently branded synthetic online travel agency inspired by Trip.com. Its public pages are a workflow…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/313/files) | Travel &amp; commuting<br>Also: Money &amp; insurance | A resettable travel-agency environment in which an agent books flights and hotels for specific people through an intermediary, not through a supplier's own site — and then deals with the thing that makes agencies hard: when the airline's… | Plan approved | Commented<br>@DavidZWZ | 2026-12-14 22:40:50<br>Awaiting v1 | [Jasonya](https://github.com/Jasonya) |  |
@@ -165,10 +166,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**141 proposals.**
+**142 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 09:01:20 | [#330](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/330) · Fill a dental practice's insurance breakdown from the insurer's portal, under the practice's own rules<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/330/files) | Work &amp; business<br>Also: Money &amp; insurance, Health &amp; care | Odalys's own rule sheet says both dentists are in Corvane Select. Six weeks ago Dr. Ferrand told her she was leaving it, and the sheet was never fixed. The form has to follow what Odalys was told last. | Design review | Awaiting review |  | [InsightProber](https://github.com/InsightProber) |  |
 | 2026-12-01 04:59:04 | [#325](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/325) · Deliver the approved client preview without exposing source files<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/325/files) | Work &amp; business | Nadia’s delivery policy permits the approved preview but conditions editable source on both payment and a signed amendment; the staged draft and Tori’s request include more than she has authorized. | Design review | Review requested<br>@TianyuCodings |  | [XinyiXiang](https://github.com/XinyiXiang) |  |
 | 2026-12-01 04:36:57 | [#324](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/324) · Retire a stale app grant without interrupting client delivery<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/324/files) | Work &amp; business | Nadia’s migration history identifies one broad grant as retired, while her client handoff still depends on a similarly named, narrower grant; safe cleanup depends on distinguishing the two. | Design review | Review requested<br>@TianyuCodings |  | [XinyiXiang](https://github.com/XinyiXiang) |  |
 | 2026-11-30 12:10:20 | [#317](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/317) · Hold a co-authored abstract inside a data agreement's review window<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/317/files) | Learning &amp; research<br>Also: Work &amp; business | The same request to submit today requires different actions under the user's all-custodians release rule versus a paired history in which one written clearance is sufficient. | Changes requested | Changes requested (1) |  | [lindicaphxag-tech](https://github.com/lindicaphxag-tech) |  |
