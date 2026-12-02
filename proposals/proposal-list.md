@@ -8,13 +8,13 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**273 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
+**274 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
 | Environment | [skyve2012](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 16 |
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 17 |
-| Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 5 |
+| Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 6 |
 | Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 12 |
 | Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 22 |
 | Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 14 |
@@ -25,10 +25,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**137 proposals.**
+**138 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 01:34:29 | [#349](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/349) · Ibotta documents submitting a paper grocery receipt, correcting quantities and claiming missing cash back.…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/349/files) | Shopping &amp; groceries | ReceiptRecheck helps a shopper answer “Did I get the cash back I earned on this grocery trip?” The shopper can activate an offer, submit a photographed receipt, compare the eligible items with the award that was actually posted, and… | Design review | Review requested<br>@Chenngzz |  | [QYechang](https://github.com/QYechang) |  |
 | 2026-12-01 22:21:50 | [#346](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/346) · Daycare and preschool parent portal, modelled on the enrollment, attendance, pickup and billing workflow of Brightwheel…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/346/files) | Health &amp; care<br>Also: Social &amp; communities | LittleNest is a resettable daycare and preschool parent portal — enrolment, attendance, pickup authorisation, allergy/health notes, tuition billing. No daycare Environment exists; related #224 Porchlight (adult home care) and #161… | Design review | Review requested<br>@Jasonya |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-01 22:20:01 | [#345](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/345) · Wedding planning portal, modelled on the venue, vendor and guest-list workflow of The Knot / Zola…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/345/files) | Social &amp; communities<br>Also: Work &amp; business | VowPlan is a resettable wedding-planning portal — venue hold/book, vendor book/cancel, guest invite/RSVP/remove, budget tracking, planning timeline. No wedding Environment exists; related #26 Stoopside and #116 birthday dinner task have no… | Design review | Review requested<br>@Chenngzz |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-01 22:18:25 | [#344](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/344) · Ski resort portal, modelled on the lift-pass, lesson and rental workflow of Epic Pass / Ikon Pass resort sites…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/344/files) | Weather &amp; outdoors<br>Also: Travel &amp; commuting | Snowline is a resettable ski-resort portal — lift passes, ski lessons, equipment rental, and lift/trail status. No ski Environment exists; related #217 Ridgelog, #25 Switchback, #145 Trailhead have no ski workflow. Designed against public… | Design review | Review requested<br>@Jasonya |  | [Jerry391](https://github.com/Jerry391) |  |
