@@ -8,13 +8,13 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**280 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
+**281 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
 | Environment | [skyve2012](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 16 |
 | Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 18 |
-| Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 8 |
+| Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 9 |
 | Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 5 |
 | Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 22 |
 | Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 8 |
@@ -25,10 +25,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**141 proposals.**
+**142 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 22:43:57 | [#356](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/356) · Board game café portal, modelled on the game-library, table-reservation and in-café play workflow of Snakes &amp; Lattes…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/356/files) | Games &amp; play<br>Also: Social &amp; communities | MeepleTable is a resettable board game café portal — physical game library, table reservation, specific game-copy holds, check-in/session extension, waitlist, and missing-piece/damage reports. No board-game-café Environment exists; related… | Design review | Review requested<br>@Chenngzz |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-02 13:03:43 | [#355](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/355) · Tumblebar Gym, an original merge-puzzle mini-game shown inside the frame of a fictional desktop chat app, Brindle Chat…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/355/files) | Games &amp; play | A small, resettable, playable game App. One account owns one board; the agent plays it for the user through a GUI page that a screen control tool can read, or through business operations where a task allows that. It is deliberately… | Design review | Review requested<br>@Chenngzz |  | [Yiminnn](https://github.com/Yiminnn) |  |
 | 2026-12-02 02:33:41 | [#351](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/351) · Paprika lets a cook pin recipes, switch between them, highlight a step and start named timers. SupperClock takes the…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/351/files) | Food &amp; dining | SupperClock is a cooking companion for someone already making dinner. The cook chooses a serving time and up to three dishes, tells the assistant what is already on, and can leave and come back to the same session. The assistant can answer… | Design review | Review requested<br>@Jasonya |  | [Azen233](https://github.com/Azen233) |  |
 | 2026-12-02 02:33:39 | [#350](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/350) · Google Maps lets a driver add and reorder destinations. ErrandLoop uses that familiar interaction to plan a fictional…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/350/files) | Travel &amp; commuting | ErrandLoop is a small route planner for a person driving home with several things to do. A shopper can give the assistant a tailor's closing time, a cake pickup window and a request to buy ice cream last. The assistant can compare stop… | Design review | Review requested<br>@Chenngzz |  | [Azen233](https://github.com/Azen233) |  |
