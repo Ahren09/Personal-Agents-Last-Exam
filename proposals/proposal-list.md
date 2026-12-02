@@ -8,13 +8,13 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**274 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
+**276 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
 | Environment | [skyve2012](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 16 |
-| Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 17 |
-| Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 6 |
+| Environment | [Jasonya](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 18 |
+| Environment | [Chenngzz](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 7 |
 | Task | [TianyuCodings](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 12 |
 | Task | [Yeechin-is-here](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 22 |
 | Task | [haolun-wu](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 14 |
@@ -25,10 +25,12 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**138 proposals.**
+**140 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 02:33:41 | [#351](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/351) · Paprika lets a cook pin recipes, switch between them, highlight a step and start named timers. SupperClock takes the…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/351/files) | Food &amp; dining | SupperClock is a cooking companion for someone already making dinner. The cook chooses a serving time and up to three dishes, tells the assistant what is already on, and can leave and come back to the same session. The assistant can answer… | Design review | Review requested<br>@Jasonya |  | [Azen233](https://github.com/Azen233) |  |
+| 2026-12-02 02:33:39 | [#350](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/350) · Google Maps lets a driver add and reorder destinations. ErrandLoop uses that familiar interaction to plan a fictional…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/350/files) | Travel &amp; commuting | ErrandLoop is a small route planner for a person driving home with several things to do. A shopper can give the assistant a tailor's closing time, a cake pickup window and a request to buy ice cream last. The assistant can compare stop… | Design review | Review requested<br>@Chenngzz |  | [Azen233](https://github.com/Azen233) |  |
 | 2026-12-02 01:34:29 | [#349](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/349) · Ibotta documents submitting a paper grocery receipt, correcting quantities and claiming missing cash back.…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/349/files) | Shopping &amp; groceries | ReceiptRecheck helps a shopper answer “Did I get the cash back I earned on this grocery trip?” The shopper can activate an offer, submit a photographed receipt, compare the eligible items with the award that was actually posted, and… | Design review | Review requested<br>@Chenngzz |  | [QYechang](https://github.com/QYechang) |  |
 | 2026-12-01 22:21:50 | [#346](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/346) · Daycare and preschool parent portal, modelled on the enrollment, attendance, pickup and billing workflow of Brightwheel…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/346/files) | Health &amp; care<br>Also: Social &amp; communities | LittleNest is a resettable daycare and preschool parent portal — enrolment, attendance, pickup authorisation, allergy/health notes, tuition billing. No daycare Environment exists; related #224 Porchlight (adult home care) and #161… | Design review | Review requested<br>@Jasonya |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-01 22:20:01 | [#345](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/345) · Wedding planning portal, modelled on the venue, vendor and guest-list workflow of The Knot / Zola…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/345/files) | Social &amp; communities<br>Also: Work &amp; business | VowPlan is a resettable wedding-planning portal — venue hold/book, vendor book/cancel, guest invite/RSVP/remove, budget tracking, planning timeline. No wedding Environment exists; related #26 Stoopside and #116 birthday dinner task have no… | Design review | Review requested<br>@Chenngzz |  | [Jerry391](https://github.com/Jerry391) |  |
