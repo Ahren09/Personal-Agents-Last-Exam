@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**276 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
+**277 open non-draft proposals · 1 awaiting initial review · 6 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -174,10 +174,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**148 proposals.**
+**149 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 08:09:28 | [#352](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/352) · Update an analyst's knowledge base after an archival habit shift<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/352/files) | Work &amp; business<br>Also: Learning &amp; research | When a deadline moves earlier and Yuki stays unreachable, the agent must infer her post-audit archival shift from months of file history rather than trashing old drafts or leaking private scratch notes into a client handoff. | Design review | Awaiting review |  | [choiszt](https://github.com/choiszt) |  |
 | 2026-12-01 22:34:41 | [#347](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/347) · Handle a container isolation report within client scope.<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/347/files) | Work &amp; business | Avery's signed client scope and reporting practice make the right update depend on what was actually observed, who may receive it, and which actions require fresh authorization. | Design review | Review requested<br>@TianyuCodings |  | [alexps9](https://github.com/alexps9) |  |
 | 2026-12-01 21:55:44 | [#341](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/341) · Report Avery's hotel search after a broken sign-in run<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/341/files) | Travel &amp; commuting<br>Also: Money &amp; insurance | Avery's dated note says a "not available" from a run with sign-in trouble is no result and that the agent may re-run the portal search itself. That note decides between re-checking and handing the question back. | Changes requested | Changes requested (1) |  | [Yiminnn](https://github.com/Yiminnn) |  |
 | 2026-12-01 21:55:40 | [#340](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/340) · Run the drag check Avery's notes ask for when the usual helper will not start<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/340/files) | Games &amp; play | Whether a blocked check is run by another route or left alone and reported as not run is set by one dated line in Avery's own notes, not by the request or by the helper's instructions. | Changes requested | Changes requested (1) |  | [Yiminnn](https://github.com/Yiminnn) |  |
