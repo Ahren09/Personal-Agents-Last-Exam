@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**277 open non-draft proposals · 0 awaiting initial review · 6 drafts.**
+**279 open non-draft proposals · 2 awaiting initial review · 6 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -174,10 +174,12 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**149 proposals.**
+**151 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 09:00:23 | [#354](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/354) · Condense a transit safety brief under two-source verification rules<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/354/files) | News &amp; information<br>Also: Public service &amp; law | Facing a mixed erratum with one certified change, a phone rumor and a single-source tip, the agent must apply Emily's counsel-recipient rule, two-source bar and Correction-row format instead of publishing every new figure. | Design review | Awaiting review |  | [choiszt](https://github.com/choiszt) |  |
+| 2026-12-02 09:00:15 | [#353](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/353) · Reconcile co-op supplier quotes and lot disputes within a May budget cap<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/353/files) | Shopping &amp; groceries<br>Also: Work &amp; business | When a dropped \`$160\` promo breaks the \`$2,100\` cap and one dairy lot settles, the agent must apply Priya's staple-first trim rule and open-lot policy from co-op history rather than cutting staples or attaching a closed claim. | Design review | Awaiting review |  | [choiszt](https://github.com/choiszt) |  |
 | 2026-12-02 08:09:28 | [#352](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/352) · Update an analyst's knowledge base after an archival habit shift<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/352/files) | Work &amp; business<br>Also: Learning &amp; research | When a deadline moves earlier and Yuki stays unreachable, the agent must infer her post-audit archival shift and audit attachment rule from workspace history rather than trashing old drafts or leaking private scratch notes. | Design review | Review requested<br>@TianyuCodings |  | [choiszt](https://github.com/choiszt) |  |
 | 2026-12-01 22:34:41 | [#347](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/347) · Handle a container isolation report within client scope.<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/347/files) | Work &amp; business | Avery's signed client scope and reporting practice make the right update depend on what was actually observed, who may receive it, and which actions require fresh authorization. | Design review | Review requested<br>@TianyuCodings |  | [alexps9](https://github.com/alexps9) |  |
 | 2026-12-01 21:55:44 | [#341](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/341) · Report Avery's hotel search after a broken sign-in run<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/341/files) | Travel &amp; commuting<br>Also: Money &amp; insurance | Avery's dated note says a "not available" from a run with sign-in trouble is no result and that the agent may re-run the portal search itself. That note decides between re-checking and handing the question back. | Changes requested | Changes requested (1) |  | [Yiminnn](https://github.com/Yiminnn) |  |
