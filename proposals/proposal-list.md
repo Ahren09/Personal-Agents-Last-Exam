@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**284 open non-draft proposals · 4 awaiting initial review · 6 drafts.**
+**285 open non-draft proposals · 5 awaiting initial review · 6 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -178,10 +178,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**153 proposals.**
+**154 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 03:52:09 | [#361](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/361) · Unprompted/Proactive, apply the user's own rule to expiring trials<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/361/files) | Money &amp; insurance<br>Also: Learning &amp; research | Callum's rule keeps only trials used 3+ days a week. Mia's reading app passes, so it should renew, while his unused fitness app and her once-a-week chess app must be cancelled before they charge. Nobody asks. | Design review | Awaiting review |  | [zinengtang](https://github.com/zinengtang) |  |
 | 2026-12-02 23:20:00 | [#360](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/360) · Hand off a project during sick leave without sharing the diagnosis<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/360/files) | Work &amp; business<br>Also: Health &amp; care | The handoff must be operationally complete while the health reason stays private; Daniel's deputy authority and privacy boundary determine exactly what can be delegated and said. | Design review | Awaiting review |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-02 23:17:53 | [#359](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/359) · Cancel a local-news trial without losing the saved reporting<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/359/files) | News &amp; information<br>Also: Money &amp; insurance | Cancelling is easy; for Mara, the saved reporting and annotations are the asset, so export must precede cancellation and account deletion is forbidden. | Design review | Awaiting review |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-02 09:00:23 | [#354](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/354) · Condense a transit safety brief under two-source verification rules<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/354/files) | News &amp; information<br>Also: Public service &amp; law | Facing a mixed erratum with one certified change, a phone rumor and a single-source tip, the agent must apply Emily's counsel-recipient rule, two-source bar and Correction-row format instead of publishing every new figure. | Design review | Review requested<br>@TianyuCodings |  | [choiszt](https://github.com/choiszt) |  |
