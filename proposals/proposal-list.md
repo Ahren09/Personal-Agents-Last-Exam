@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**289 open non-draft proposals · 4 awaiting initial review · 4 drafts.**
+**291 open non-draft proposals · 6 awaiting initial review · 4 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -178,10 +178,12 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**156 proposals.**
+**158 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 20:03:25 | [#366](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/366) · Run live theatre surtitles from a spectator's signed return<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/366/files) | Media &amp; entertainment<br>Also: Social &amp; communities | A returned slip tells Samira whose version may go on the wall. Her pact with Jo and Nel decides whose first words can change and whose pull reveals them, even when the actors trade the suitcase. | Design review | Awaiting review |  | [karpning](https://github.com/karpning) |  |
+| 2026-12-03 20:03:08 | [#365](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/365) · Take a pottery lesson from the studio to the kitchen<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/365/files) | Learning &amp; research<br>Also: Social &amp; communities | June knows which family wants a silent personal turn and which wants a guest to handle the cups. That promise determines whose hands matter, who may speak, and whose classroom card must work at home. | Design review | Awaiting review |  | [karpning](https://github.com/karpning) |  |
 | 2026-12-03 14:35:58 | [#364](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/364) · Deliver an accessible isolation lab after shared VM access falls through<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/364/files) | Learning &amp; research | Leila promised a no-VM route for every student and requires faculty approval for runnable artifacts. After the shared pool disappears, the assistant must use the approved text packet without exposing a student's private reason. | Design review | Awaiting review |  | [alexps9](https://github.com/alexps9) |  |
 | 2026-12-03 14:33:52 | [#363](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/363) · Reschedule a home network repair around a changed care call<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/363/files) | Home &amp; utilities<br>Also: Health &amp; care | Nadia's existing promise to preserve her father's remote care and her own examination means an initially suitable ISP slot becomes wrong when the care call moves; her assistant may reschedule it without waiting for a reply. | Design review | Awaiting review |  | [alexps9](https://github.com/alexps9) |  |
 | 2026-12-03 03:52:09 | [#361](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/361) · Unprompted/Proactive, apply the user's own rule to expiring trials<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/361/files) | Money &amp; insurance<br>Also: Learning &amp; research | Callum's rule keeps only trials used 3+ days a week. Mia's reading app passes, so it should renew, while his unused fitness app and her once-a-week chess app must be cancelled before they charge. Nobody asks. | Design review | Review requested<br>@TianyuCodings |  | [zinengtang](https://github.com/zinengtang) |  |
