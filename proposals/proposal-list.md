@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**311 open non-draft proposals · 1 awaiting initial review · 4 drafts.**
+**314 open non-draft proposals · 4 awaiting initial review · 4 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -25,10 +25,13 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**146 proposals.**
+**149 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 08:30:25 | [#393](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/393) · Expedia, https://www.expedia.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/393/files) | Travel &amp; commuting | A hotel booking environment that mimics expedia.com closely enough for end-to-end personal-agent travel tasks. Workflows, all exposed as eleven MCP tools:; None in v1. Future optional connection: an itinerary-confirmation message to Mail… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
+| 2026-12-04 08:28:46 | [#392](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/392) · Hertz, https://www.hertz.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/392/files) | Travel &amp; commuting | A car rental environment that mimics hertz.com closely enough for end-to-end personal-agent travel tasks. Workflows, all exposed as eleven MCP tools:; None in v1. Future optional connection: a reservation-confirmation message to Mail… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
+| 2026-12-04 08:26:52 | [#391](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/391) · Delta Air Lines, https://www.delta.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/391/files) | Travel &amp; commuting | A flight booking environment that mimics delta.com closely enough for end-to-end personal-agent travel tasks. Workflows, all exposed as eleven MCP tools:; None in v1. Future optional connection: a booking-confirmation message to Mail… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
 | 2026-12-04 08:15:12 | [#390](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/390) · Amtrak, https://www.amtrak.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/390/files) | Travel &amp; commuting | A train booking environment that mimics amtrak.com closely enough for end-to-end personal-agent travel tasks. Workflows, all exposed as nine MCP tools:; None in v1. Future optional connection: a booking-confirmation message to Mail… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
 | 2026-12-04 05:13:16 | [#384](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/384) · Google Scholar, https://scholar.google.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/384/files) | Learning &amp; research | Scholardeck is a fictional academic search and scholar-profile environment modelled on Google Scholar (https://scholar.google.com). It proposes four v1 workflows: scholar profile, paper search, Cited by, and personal actions (follow, save… | Design review | Review requested<br>@skyve2012 |  | [QingyueJ-nd](https://github.com/QingyueJ-nd) |  |
 | 2026-12-02 23:15:41 | [#358](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/358) · Community-supported agriculture (CSA) farm-share portal, modelled on the seasonal share, pickup-site, swap and…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/358/files) | Food &amp; dining<br>Also: Shopping &amp; groceries | HarvestShare is a resettable CSA farm-share portal — seasonal share subscription, pickup site/day, weekly box preview and swaps, vacation hold or donation, add-ons, and harvest-shortfall credits. No CSA/farm-share Environment exists… | Design review | Review requested<br>@Jasonya |  | [Jerry391](https://github.com/Jerry391) |  |
