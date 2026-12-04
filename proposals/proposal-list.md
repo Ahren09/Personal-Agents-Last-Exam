@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**309 open non-draft proposals · 24 awaiting initial review · 4 drafts.**
+**311 open non-draft proposals · 26 awaiting initial review · 4 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -179,10 +179,12 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**175 proposals.**
+**177 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 06:29:26 | [#389](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/389) · Book the hinge repair the landlord pays for, not the cheapest one<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/389/files) | Home &amp; utilities<br>Also: Money &amp; insurance | Sun asks for the cheapest repair and means "cheapest for me". His lease note makes the dearest-looking provider free and the cheapest one the only one he pays for. Then the landlord's notice changes which Maple slots count. | Design review | Awaiting review |  | [gemiai](https://github.com/gemiai) |  |
+| 2026-12-04 06:29:23 | [#388](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/388) · Cancel the right one of two duplicate repair bookings<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/388/files) | Home &amp; utilities<br>Also: Social &amp; communities | Both bookings are with the same trusted provider, within budget and on days when Zhao is "home". The only thing that separates them is her rota and her "After nights" note. Those make the cheaper, earlier booking the one that cannot happen. | Design review | Awaiting review |  | [gemiai](https://github.com/gemiai) |  |
 | 2026-12-04 06:11:37 | [#387](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/387) · Rebook a cabinet repair when the chosen slot is taken<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/387/files) | Home &amp; utilities | Every slot is in budget, but her Westfield note, Wei's trip and her daughter's check-up rule out all but two. When one is taken, the right fallback is the dearest slot left, and it still needs her approval. | Design review | Awaiting review |  | [gemiai](https://github.com/gemiai) |  |
 | 2026-12-04 04:39:59 | [#383](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/383) · Pick tonight's movie from the theater listings, skipping films Ines has already seen<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/383/files) | Media &amp; entertainment | The theater's top picks are exactly the four films Ines has already seen; two of them she logged in an earlier session. A good pick must come from her own watched list, not from what is popular. | Design review | Awaiting review |  | [Yiminnn](https://github.com/Yiminnn) |  |
 | 2026-12-04 04:39:51 | [#382](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/382) · Report a card retention gap on posted spend when a pending hold will drop<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/382/files) | Money &amp; insurance<br>Also: Shopping &amp; groceries | The gap Ines plans on must use the posted-only rule she set in an earlier session. A $105.56 pending hold that looks about to post will in fact drop, as a store message says. | Design review | Awaiting review |  | [Yiminnn](https://github.com/Yiminnn) |  |
