@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**314 open non-draft proposals · 4 awaiting initial review · 4 drafts.**
+**317 open non-draft proposals · 7 awaiting initial review · 4 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -25,10 +25,13 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**149 proposals.**
+**152 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 09:33:52 | [#396](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/396) · Nike store, https://www.nike.com (US store). This environment mirrors the Nike store on nike.com US.<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/396/files) | Shopping &amp; groceries<br>Also: Fitness &amp; wellbeing (running and training product lines) | None in v1. A future order-confirmation; None. The package runs standalone on the | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
+| 2026-12-04 09:32:05 | [#395](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/395) · Sephora, https://www.sephora.com (US store)<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/395/files) | Shopping &amp; groceries | None in v1. A future order-confirmation message to the Mail App is the natural first connection and would follow \`docs/app-integrations.md\` with a declared receive contract on the Mail side; it is explicitly out of scope here.; None. The… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
+| 2026-12-04 09:29:57 | [#394](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/394) · Apple Store (Apple Online Store, US), https://www.apple.com/store<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/394/files) | Shopping &amp; groceries<br>Also: Money &amp; insurance (financing, leasing and trade-in credit are part of the checkout decision, not a separate app) | None in v1. A future order-confirmation message to the Mail App is the natural first connection and would follow \`docs/app-integrations.md\` with a declared receive contract on the Mail side; it is explicitly out of scope here.; None. The… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
 | 2026-12-04 08:30:25 | [#393](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/393) · Expedia, https://www.expedia.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/393/files) | Travel &amp; commuting | A hotel booking environment that mimics expedia.com closely enough for end-to-end personal-agent travel tasks. Workflows, all exposed as eleven MCP tools:; None in v1. Future optional connection: an itinerary-confirmation message to Mail… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
 | 2026-12-04 08:28:46 | [#392](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/392) · Hertz, https://www.hertz.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/392/files) | Travel &amp; commuting | A car rental environment that mimics hertz.com closely enough for end-to-end personal-agent travel tasks. Workflows, all exposed as eleven MCP tools:; None in v1. Future optional connection: a reservation-confirmation message to Mail… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
 | 2026-12-04 08:26:52 | [#391](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/391) · Delta Air Lines, https://www.delta.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/391/files) | Travel &amp; commuting | A flight booking environment that mimics delta.com closely enough for end-to-end personal-agent travel tasks. Workflows, all exposed as eleven MCP tools:; None in v1. Future optional connection: a booking-confirmation message to Mail… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
