@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**307 open non-draft proposals · 22 awaiting initial review · 4 drafts.**
+**308 open non-draft proposals · 23 awaiting initial review · 4 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -25,10 +25,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**144 proposals.**
+**145 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 05:13:16 | [#384](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/384) · Google Scholar, https://scholar.google.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/384/files) | Learning &amp; research | Scholardeck is a fictional academic search and scholar-profile environment modelled on Google Scholar (https://scholar.google.com). It proposes four v1 workflows: scholar profile, paper search, Cited by, and personal actions (follow, save… | Design review | Awaiting review |  | [QingyueJ-nd](https://github.com/QingyueJ-nd) |  |
 | 2026-12-02 23:15:41 | [#358](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/358) · Community-supported agriculture (CSA) farm-share portal, modelled on the seasonal share, pickup-site, swap and…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/358/files) | Food &amp; dining<br>Also: Shopping &amp; groceries | HarvestShare is a resettable CSA farm-share portal — seasonal share subscription, pickup site/day, weekly box preview and swaps, vacation hold or donation, add-ons, and harvest-shortfall credits. No CSA/farm-share Environment exists… | Design review | Review requested<br>@Jasonya |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-02 23:13:54 | [#357](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/357) · Indoor climbing gym member portal, modelled on the membership, belay-certification, guest-pass and route-setting…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/357/files) | Fitness &amp; wellbeing<br>Also: Social &amp; communities | Chalkline is a resettable indoor climbing gym portal — membership and freezes, belay/lead certifications and expiry, guest passes, current routes by wall/grade/style, send logging, and competition registration. No climbing-gym Environment… | Design review | Review requested<br>@Jasonya |  | [Jerry391](https://github.com/Jerry391) |  |
 | 2026-12-02 22:43:57 | [#356](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/356) · Board game café portal, modelled on the game-library, table-reservation and in-café play workflow of Snakes &amp; Lattes…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/356/files) | Games &amp; play<br>Also: Social &amp; communities | MeepleTable is a resettable board game café portal — physical game library, table reservation, specific game-copy holds, check-in/session extension, waitlist, and missing-piece/damage reports. No board-game-café Environment exists; related… | Design review | Review requested<br>@Chenngzz |  | [Jerry391](https://github.com/Jerry391) |  |
