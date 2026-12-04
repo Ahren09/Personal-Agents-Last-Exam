@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**303 open non-draft proposals · 18 awaiting initial review · 4 drafts.**
+**305 open non-draft proposals · 20 awaiting initial review · 4 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -178,10 +178,12 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🧪 Task Track
 
-**170 proposals.**
+**172 proposals.**
 
 | Submitted (UTC) | PR / task title | Primary domain | Personalization insight | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 04:07:49 | [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/380) · Prepare a scoped manuscript revision while preserving collaborators’ changes<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/380/files) | Learning &amp; research | Nora requires her wording signoff even for a Ready copyedit. Her standing rule decides whether “absolute error” belongs in this round’s local PDF pair. | Design review | Awaiting review |  | [shibo769](https://github.com/shibo769) |  |
+| 2026-12-04 04:07:42 | [#379](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/379) · Reconcile a simulation plan with changing run permissions<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/379/files) | Learning &amp; research | Nadia uses a rehearsal to test continuity of her campaign’s run registry. Her earlier instruction makes the missing registered replication the right draft, even though a valid scratch smoke profile is also available. | Design review | Awaiting review |  | [shibo769](https://github.com/shibo769) |  |
 | 2026-12-04 04:05:16 | [#378](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/378) · Reorder contact lenses “like every year” after a newer exam found astigmatism<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/378/files) | Shopping &amp; groceries<br>Also: Health &amp; care | Theo’s note, his last order and the store’s saved, unexpired prescription all say spherical −2.25. Only an unlabelled September 2026 scan says a newer exam found astigmatism, so he now needs toric lenses with different powers. | Design review | Awaiting review |  | [uservan](https://github.com/uservan) |  |
 | 2026-12-04 04:05:12 | [#377](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/377) · Set up a baby-formula subscription after the doctor ruled out the formula on the family's own reorder list<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/377/files) | Shopping &amp; groceries<br>Also: Health &amp; care + Social &amp; communities | Sam’s own reorder list, his latest order and the June GI notice all say Nutramigen. Only the August 27 scan says Nutramigen failed and Milo needs infant amino-acid formula. The same allergy makes the daycare’s default formula unsafe. | Design review | Awaiting review |  | [uservan](https://github.com/uservan) |  |
 | 2026-12-04 04:05:09 | [#376](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/376) · Book the usual spring pest service without harming the backyard beehives<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/376/files) | Home &amp; utilities<br>Also: Weather &amp; outdoors | Owen’s note and last booking say “Full Shield, book again in April”. Only an unlabelled June 2025 apiary receipt shows two beehives now live in the yard. Any yard spray or fogging, even the “organic” one, would harm them. | Design review | Awaiting review |  | [uservan](https://github.com/uservan) |  |
