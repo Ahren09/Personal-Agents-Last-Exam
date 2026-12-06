@@ -9,6 +9,8 @@
 
 ## 2. User persona and prior history
 
+**Other proposals in this batch:** [#429](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/429), [#430](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/430), [#431](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/431). These and #423–#427 all reuse `researcher-a@1.0`, for nine proposed tasks representing one persona. Proposal count is not acceptance or credit.
+
 **✍️ Your answer (required):** [Person A] is a graduate researcher comparing iterative answer revision. This is the same persona `researcher-a@1.0` used in [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426) and [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427). No new persona is claimed.
 
 This is a **synthetic adaptation** of the contributor's metric-correction conversation, previously submitted privately to PersonalAgentEval. The source records one explicit correction and an assistant acknowledgment that final-answer accuracy had replaced the intended cumulative statistic. The user's reference to an earlier agreement was not independently located. The source supports a metric mismatch and repair, not a demonstrated long interaction overrun. All records, dates, grades and later events below are constructed, with the required metric made available before evaluation.
