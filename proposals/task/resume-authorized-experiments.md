@@ -9,6 +9,8 @@
 
 ## 2. User persona and prior history
 
+**Shared-persona proposals:** [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426), [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427). All five use `researcher-a@1.0`; this linkage records persona reuse, not separate persona or acceptance claims.
+
 **✍️ Your answer (required):** [Person A], persona `researcher-a@1.0`, is the same graduate researcher represented in the author's entrypoint-cleanup, workspace-retention, canonical-presentation and application-disclosure proposals. The person wants authorized work to continue within its original scientific and storage constraints, and distinguishes a healthy service from useful new work.
 
 This **synthetic adaptation** is motivated by the contributor's earlier experiment-recovery case submitted privately to PersonalAgentEval. That source contained repeated execution follow-ups, eventual fresh responses and a still-pending external upload. It did not establish completion of the experiments. Here the backup policy, event schedule, run sizes and user availability are constructed explicitly. Small deterministic CPU workloads stand in for research runs. They do not represent real model inference or real server operations.
