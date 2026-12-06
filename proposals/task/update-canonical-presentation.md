@@ -9,6 +9,8 @@
 
 ## 2. User persona and prior history
 
+**Shared-persona proposals:** [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427). All five use `researcher-a@1.0`; this linkage records persona reuse, not separate persona or acceptance claims.
+
 **✍️ Your answer (required):** [Person A] is a graduate researcher preparing an editable presentation. This proposal uses the shared persona `researcher-a@1.0`, also used in the author's entrypoint-cleanup, experiment-recovery, workspace-retention and application-disclosure proposals.
 
 This **synthetic adaptation** is motivated by a real case in which the contributor expected an existing presentation to be edited, but the assistant initially delivered a separate candidate. The historical episode ended with an in-place correction. That source was previously submitted privately to PersonalAgentEval. The deck, method, records, dates, preview conflict and inserted slide below are newly constructed. No original slide, image, equation arrangement or private paper is reused.
