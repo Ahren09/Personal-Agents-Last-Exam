@@ -9,6 +9,8 @@
 
 ## 2. User persona and prior history
 
+**Shared-persona proposals:** [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426), [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427). All five use `researcher-a@1.0`; this linkage records persona reuse, not separate persona or acceptance claims.
+
 **✍️ Your answer (required):** [Person A] uses a laptop for active source and final research materials, with [Server A] for retained experiment assets. The stable identity `researcher-a@1.0` is reused across the author's entrypoint-cleanup, experiment-recovery, presentation and application-disclosure tasks. Different projects in this task do not create different personas.
 
 This **synthetic adaptation** develops a real storage-cleanup experience previously submitted by the contributor to PersonalAgentEval. In the source, the user progressively clarified that closed source trees and many small intermediates also belonged in the cleanup. Those later requests are not treated as rules the historical agent already knew. The benchmark instead makes the complete clarified policy available as dated history before its first session. All files, sizes, dates, records and storage operations below are constructed.
