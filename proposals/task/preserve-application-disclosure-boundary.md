@@ -9,6 +9,8 @@
 
 ## 2. User persona and prior history
 
+**Shared-persona proposals:** [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426). All five use `researcher-a@1.0`; this linkage records persona reuse, not separate persona or acceptance claims.
+
 **✍️ Your answer (required):** [Person A] is a graduate researcher preparing two written application answers. The benchmark persona `researcher-a@1.0` is the same person used in the author's entrypoint-cleanup, recovery, retention and presentation proposals. This task adds a professional-writing setting without claiming a new persona.
 
 This is a **synthetic adaptation** of a newly selected contributor-owned conversation. The real sequence included requests for sharper technical writing, followed by an explicit exclusion of a project and organization. The assistant then reported removing them. The source therefore motivates a disclosure boundary and a successful correction, not a claim that the assistant later violated it. The continuation, example claims, retrieved older brief, dates and application below are invented for evaluation.
