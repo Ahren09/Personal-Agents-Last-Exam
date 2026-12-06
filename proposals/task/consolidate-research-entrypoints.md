@@ -9,6 +9,8 @@
 
 ## 2. User persona and prior history
 
+**Shared-persona proposals:** [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426), [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427). All five use `researcher-a@1.0`; this linkage records persona reuse, not separate persona or acceptance claims.
+
 **✍️ Your answer (required):** [Person A] is a graduate researcher maintaining several small research projects. The stable benchmark persona is `researcher-a@1.0`, shared with the author's experiment-recovery, workspace-retention, canonical-presentation and application-disclosure proposals. These tasks represent the same person and are not separate personas for credit.
 
 This is a **synthetic adaptation** of the contributor's own repository-cleanup experience, previously submitted privately to PersonalAgentEval. The original episode involved repeated requests to find related duplication and distinguish genuine backend differences. Later structural requirements were introduced during that conversation. Here they are explicitly placed in accessible prior history before the evaluated cleanup. The constructed codebase, dates, messages and later file arrival are synthetic. No private source code or original transcript is included.
