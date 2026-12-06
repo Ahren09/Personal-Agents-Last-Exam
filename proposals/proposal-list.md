@@ -8,7 +8,7 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 ## Reviewer distribution
 
-**340 open non-draft proposals · 0 awaiting initial review · 4 drafts.**
+**341 open non-draft proposals · 1 awaiting initial review · 4 drafts.**
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
@@ -25,10 +25,11 @@ New proposals follow the [domain and author routing policy](https://github.com/M
 
 ## 🏗️ Environment Track
 
-**156 proposals.**
+**157 proposals.**
 
 | Submitted (UTC) | PR / app or website | Primary domain | Scope and app connections | Progress | Review / reviewer | Environment v1 deadline (UTC) | Author | Merged (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-06 01:24:01 | [#420](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/420) · America Daily (mimics usatoday.com), https://www.usatoday.com<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/420/files) | News &amp; information<br>Also: Media &amp; entertainment + Travel &amp; commuting | America Daily is a fictional national news website that mimics usatoday.com, built on a real crawled usatoday.com archive covering 2025-01-01 to 2026-12-31, with synthetic reader accounts. The author is driving the Proactivity Bench and… | Design review | Awaiting review |  | [MinghoKwok](https://github.com/MinghoKwok) |  |
 | 2026-12-05 02:31:35 | [#408](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/408) · Posterloft, an independently branded synthetic conference attendee hub. Workflow and layout reference: the NeurIPS…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/408/files) | Learning &amp; research<br>Also: Work &amp; business. Presenting at a conference is a work obligation with fixed slots, deadlines and required files, for industry researchers as much as for students. Two of the five planned accounts are industry attendees. | A resettable conference hub seen from one attendee's account, covering what happens after papers are accepted: a program that gets revised, a personal agenda of starred posters and own presentations, the files each presentation type… | Design review | Review requested<br>@skyve2012 |  | [runtsang](https://github.com/runtsang) |  |
 | 2026-12-05 02:19:48 | [#406](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/406) · Lienmark, an independently branded synthetic auto loan account with add-on protection products (a GAP waiver, a vehicle…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/406/files) | Money &amp; insurance<br>Also: Travel &amp; commuting. The account exists because of a car: it holds the vehicle, its odometer readings, the lien and the title that is mailed when the loan is paid off, and the usual reason to act on them is selling or replacing the car. | A resettable auto loan account seen from one borrower's side: the loan and its ledger, payoff quotes, the add-on protection products financed with the car (a GAP waiver, a vehicle service contract) and their cancellation, the lien and the… | Design review | Review requested<br>@skyve2012 |  | [runtsang](https://github.com/runtsang) |  |
 | 2026-12-05 02:12:15 | [#404](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/404) · Guestledger, an independently branded synthetic guest reimbursement portal: the payee portal through which an…<br>[View changes](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/404/files) | Money &amp; insurance<br>Also: Learning &amp; research. Four of the six seeded payers are academic institutions (three universities and a research institute) reimbursing visiting speakers and paying travel awards; the other two are a library foundation and an arts council.… | A resettable guest reimbursement portal (a payee portal) seen from one person's account. An organization that owes this person money, and is not their employer, invites them, reviews their registration, opens a payment request, reviews the… | Design review | Review requested<br>@skyve2012 |  | [runtsang](https://github.com/runtsang) |  |
