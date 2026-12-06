@@ -9,6 +9,8 @@
 
 ## 2. User persona and prior history
 
+**Other proposals in this batch:** [#428](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/428), [#429](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/429), [#431](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/431). These and #423–#427 all reuse `researcher-a@1.0`, for nine proposed tasks representing one persona. Proposal count is not acceptance or credit.
+
 **✍️ Your answer (required):** [Person A] is a graduate researcher preparing an evidence inventory before revising a manuscript. This is the shared persona `researcher-a@1.0` from [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426) and [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427).
 
 This **synthetic adaptation** comes from a contributor-owned result-discovery conversation already submitted privately to PersonalAgentEval. The user repeatedly asked what else was missing, while later answers found more reports and sometimes repeated earlier comparisons. The first answer said “at least” and did not claim exhaustive coverage. Three intervening questions were legitimate technical follow-ups, and independent-study scope was initially ambiguous. The final source endpoint was an inventory answer, not a manuscript edit or proof of global completeness. The bounded source set and scope choice below are constructed explicitly.
