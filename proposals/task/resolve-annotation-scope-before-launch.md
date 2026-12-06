@@ -9,6 +9,8 @@
 
 ## 2. User persona and prior history
 
+**Other proposals in this batch:** [#428](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/428), [#430](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/430), [#431](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/431). These and #423–#427 all reuse `researcher-a@1.0`, for nine proposed tasks representing one persona. Proposal count is not acceptance or credit.
+
 **✍️ Your answer (required):** [Person A] maintains annotation data for research. The stable persona is `researcher-a@1.0`, reused from [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426) and [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427).
 
 This **synthetic adaptation** comes from the contributor's annotation-scope conversation, previously submitted privately to PersonalAgentEval. The agent launched an already completed example and accurately reported that no new work occurred. The user then clarified the larger matrix and separately introduced scheduling and access constraints. The initial request was ambiguous, so the source does not prove blanket authorization existed then. The constructed task below explicitly places authorization and concurrency policy in prior history. Its scope, counts, dates, CPU workers and events are fictional.
