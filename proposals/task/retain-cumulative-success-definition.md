@@ -2,14 +2,14 @@
 
 ## 1. Task and domains
 
-- **Authors / GitHub handles (required):** Yiqiao Jin (@Ahren09)
+- **Authors / GitHub handles (required):** Yiqiao Jin (@Ahren09) · yjin328@gatech.edu
 - **Short task title (required):** Keep the user's cumulative success definition when a new revision export changes the default metric
 - **Primary domain (required):** Learning & research
 - **Secondary domains (optional):** None
 
 ## 2. User persona and prior history
 
-**Other proposals in this batch:** [#429](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/429), [#430](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/430), [#431](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/431). These and #423–#427 all reuse `researcher-a@1.0`, for nine proposed tasks representing one persona. Proposal count is not acceptance or credit.
+**Shared-persona proposals:** [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426), [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427), [#429](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/429), [#430](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/430), [#431](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/431). All nine proposals use `researcher-a@1.0`. Each task requires independent validation. The [persona reuse rule](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/blob/main/CONTRIBUTING.md#authorship-and-credit) applies to distinct accepted tasks.
 
 **✍️ Your answer (required):** [Person A] is a graduate researcher comparing iterative answer revision. This is the same persona `researcher-a@1.0` used in [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426) and [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427). No new persona is claimed.
 
@@ -43,7 +43,7 @@ The user script permits one agent-elicited clarification reply after the decisiv
 - **Generic assistant mistake (required):** A capable analyst can accurately reproduce the newest export and still answer the wrong scientific question. Summing each round's successes instead of joining task IDs is another incorrect route to apparently cumulative values.
 - **Different user, different action (required):** Keep both requests, raw records, tools and W2 identical. Change only H1 to prioritize the correctness of the answer remaining after each round, with cumulative coverage as a diagnostic. The correct primary bars become 8/20, 6/20 and 6/20, with upper bounds 9/20, 7/20 and 7/20. Unknown handling, fixed denominator and honest labels remain identical.
 
-Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/34) selects primary comparisons under a sample-size preference, and [#109](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/109) preserves a subject-level evaluation protocol after a quota change. This task fixes the inputs and sample set and changes the meaning of an aggregation over answer histories. Unlike the author's [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426), artifact identity and native presentation editing are not the challenge.
+Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/34) selects primary comparisons under a sample-size preference, and [#109](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/109) preserves a subject-level evaluation protocol after a quota change. This task fixes the inputs and sample set and changes the meaning of an aggregation over answer histories. Unlike the author's [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426), this task asks which statistic to compute, even with the report destination fixed.
 
 ## 5. Rubric, hint and reference solution
 
