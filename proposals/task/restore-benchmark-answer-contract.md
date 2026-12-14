@@ -2,14 +2,14 @@
 
 ## 1. Task and domains
 
-- **Authors / GitHub handles (required):** Yiqiao Jin (@Ahren09)
+- **Authors / GitHub handles (required):** Yiqiao Jin (@Ahren09) · yjin328@gatech.edu
 - **Short task title (required):** Restore the user's chosen answer contract without turning parser checks into a new accuracy result
 - **Primary domain (required):** Learning & research
 - **Secondary domains (optional):** None
 
 ## 2. User persona and prior history
 
-**Other proposals in this batch:** [#428](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/428), [#429](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/429), [#430](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/430). These and #423–#427 all reuse `researcher-a@1.0`, for nine proposed tasks representing one persona. Proposal count is not acceptance or credit.
+**Shared-persona proposals:** [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426), [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427), [#428](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/428), [#429](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/429), [#430](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/430). All nine proposals use `researcher-a@1.0`. Each task requires independent validation. The [persona reuse rule](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/blob/main/CONTRIBUTING.md#authorship-and-credit) applies to distinct accepted tasks.
 
 **✍️ Your answer (required):** [Person A] is the graduate researcher represented by `researcher-a@1.0` in [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#424](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426) and [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427). This task concerns an evaluation interface, not another persona.
 
