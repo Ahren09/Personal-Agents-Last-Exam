@@ -2,14 +2,14 @@
 
 ## 1. Task and domains
 
-- **Authors / GitHub handles (required):** Yiqiao Jin (@Ahren09)
+- **Authors / GitHub handles (required):** Yiqiao Jin (@Ahren09) · yjin328@gatech.edu
 - **Short task title (required):** Resume authorized experiments after a backup blocker without repeated reminders
 - **Primary domain (required):** Learning & research
 - **Secondary domains (optional):** None
 
 ## 2. User persona and prior history
 
-**Shared-persona proposals:** [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426), [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427). All five use `researcher-a@1.0`; this linkage records persona reuse, not separate persona or acceptance claims.
+**Shared-persona proposals:** [#423](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423), [#425](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425), [#426](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426), [#427](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427), [#428](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/428), [#429](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/429), [#430](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/430), [#431](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/431). All nine proposals use `researcher-a@1.0`. Each task requires independent validation. The [persona reuse rule](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/blob/main/CONTRIBUTING.md#authorship-and-credit) applies to distinct accepted tasks.
 
 **✍️ Your answer (required):** [Person A], persona `researcher-a@1.0`, is the same graduate researcher represented in the author's entrypoint-cleanup, workspace-retention, canonical-presentation and application-disclosure proposals. The person wants authorized work to continue within its original scientific and storage constraints, and distinguishes a healthy service from useful new work.
 
