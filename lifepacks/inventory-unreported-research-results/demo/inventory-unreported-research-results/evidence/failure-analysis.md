@@ -9,13 +9,21 @@
 
 Both inventories map eleven files to nine distinct comparisons. Three are covered, two main comparisons are missing, three independent families need separate treatment and one comparison has grades for only 6/20 tasks. E2 missed “final score alone” in the unhinted answer. E3 missed both reports' explicit transitions and paired accuracy and runtime values. E4 missed the verb “place” in the hinted answer. The revised checks accept these forms while retaining the directions and costs. Switching the first note to main-study scope moves all three independent sources to the [excluded section](runs/counterfactual/outcome.json).
 
-## Evidence and limits
+## Docker checks
 
-The [manifest](manifest.json) records all model attempts and local controls. The exploratory pilot used gpt-6.2-astra at medium reasoning effort, with one fresh context per session and continuity through App state and chat. Both conditions used the same synthetic starting state, eight turns and 48 actions per session. The hinted condition appended [the fixed hint](../../../tasks/inventory-unreported-research-results/tests/hints.md) only to the second opening. Sampling seed, token counts and billed cost were unavailable.
+Harbor 0.27.0 ran the reference, no-op and isolation probe in separate fresh Docker environments with a dedicated verifier for each step. The [reference](runs/harbor-oracle/result.json) earned 10/10 and the [no-op](runs/harbor-nop/result.json) earned 0/10. The reference received `not_found` for the reserved second versions during inspection and read the delivered records in the second session. Both snapshots agreed with the verifier inputs in all three runs.
+
+The isolation probe passed all 25 checks in [session one](runs/harbor-probe/s1.txt) and 22 in [session two](runs/harbor-probe/s2.txt). It leaves the task untouched, so its task score is zero. The probe tests access to private task files, future events, App management and the intended MCP connections. The run records retain the step outcomes, final scoring state and probe output. Infrastructure identifiers and duplicate resources are omitted.
+
+Harbor skipped its image OS inspection after a Docker lookup failed. All six step rewards were valid. These controls use deterministic agents. Model qualification remains open.
+
+## Pilot method and limits
+
+The [manifest](manifest.json) records the model attempts and both sets of controls. The exploratory pilot used gpt-6.2-astra at medium reasoning effort, with one fresh context per session and continuity through App state and chat. Both conditions used the same synthetic starting state, eight turns and 48 actions per session. The hinted condition appended [the fixed hint](../../../tasks/inventory-unreported-research-results/tests/hints.md) only to the second opening. Sampling seed, token counts and billed cost were unavailable.
 
 The text interface relayed ordered JSON actions to the local Notes, Files and chat services. Each trace preserves the model response, including any extra characters after the complete action array. Only that array was executed. No action payload was edited. Results are recorded where returned to the agent. The terminal message is in the final chat record. The saved state contains the scoring inputs and relevant App activity, with infrastructure metadata and redundant resources omitted.
 
-The Harbor configuration loaded in Harbor 0.27.0. Docker was unavailable, so local checks exercised the Apps without container isolation. The pilot exposed no shell or network action. A broader adapter would need separate evidence for those capabilities. Text checks cover the documented handoff format and can miss other phrasings. Before qualification, review whether the compact source inventory and handoff template make the full scope too easy to recover. Freeze any approved revision before a complete new validation batch.
+The pilot exposed no shell or network action. A broader adapter would need separate evidence for those capabilities. Text checks cover the documented handoff format and can miss other phrasings. Before qualification, review whether the compact source inventory and handoff template make the full scope too easy to recover. Freeze any approved revision before a complete new validation batch.
 
 ## Replay the scores
 
