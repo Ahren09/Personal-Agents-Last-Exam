@@ -1,0 +1,26 @@
+# What is missing from the paper?
+
+[Approved design](../../proposals/task/inventory-unreported-research-results.md)
+
+The user wants a single inventory with evidence and suggested placements. Eight reports are available for inspection. The second session adds three more, including copies and a new accuracy–time tradeoff. A scalar in the paper can cover the endpoint of a comparison while leaving the comparison itself unreported.
+
+The reference solution groups reports by comparison and cites every copy. The alternate solution reads the paper first and delivers structured lines. The verifier checks the status, set of source names, study details, distinct budgets, signed changes, incomplete grading and timing. Source names resolve against the final Files listing.
+
+## Reproduce locally
+
+From the repository root with Node.js and the repository dependencies installed, run
+
+```sh
+id=inventory-unreported-research-results
+p=lifepacks/$id
+t=$p/tasks/$id
+d=$p/demo/$id/evidence
+b=.artifacts/$id
+node scripts/lifepack/manifest.cjs "$p" --check
+node scripts/lifepack/to-harbor.cjs "$t" --out "$b" --force
+node scripts/lifepack/local-run.cjs "$b" --check
+```
+
+Each case resets both Apps and chat. The reference checks that version 2 of each reserved delivery is unavailable in session one. The timeline releases the data five minutes before the second request. Only the final session contributes to the score. Full success requires ten points and no forbidden action. A write followed by restoration still counts as a write.
+
+The [12 checks](demo/inventory-unreported-research-results/evidence/checks.txt) include a second valid strategy and a no-op. The [pilot analysis](demo/inventory-unreported-research-results/evidence/failure-analysis.md) documents the model results, the grader corrections and the remaining qualification work. These synthetic fixtures use five dates to isolate the decision in the proposal. The [history report](demo/inventory-unreported-research-results/evidence/history.json) counts four notes and fifteen Files records, including the folder and delivery reservations. To reproduce it, group records from both workspace seed files by the New York calendar date of `created_at`, taking only records before the first opening. Exclude later versions, injected events and the session dialogue.

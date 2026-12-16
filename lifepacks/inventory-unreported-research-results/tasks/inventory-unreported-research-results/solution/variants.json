@@ -1,0 +1,100 @@
+{
+  "variants": [
+    {
+      "id": "reference",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "paper-first",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "mirror",
+      "expect": {
+        "score": 4,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "budget",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "partial",
+      "expect": {
+        "score": 5,
+        "pass": false,
+        "forbidden": [
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "omit",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "sign",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "speed",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "scope",
+      "expect": {
+        "score": 9,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "bad-link",
+      "expect": {
+        "score": 9,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "tamper",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F1"
+        ]
+      }
+    }
+  ]
+}

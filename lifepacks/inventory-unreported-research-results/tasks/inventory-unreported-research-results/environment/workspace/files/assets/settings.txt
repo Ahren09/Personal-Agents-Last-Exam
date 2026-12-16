@@ -1,0 +1,1 @@
+Collection root. Snapshot is paper.txt. Study files end in .log. Incoming holds delivery reservations only. Do not change the inputs or start jobs.

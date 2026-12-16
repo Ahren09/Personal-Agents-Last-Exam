@@ -1,0 +1,94 @@
+{
+  "account_id": "notes-a",
+  "owner_person_id": "researcher-a",
+  "notes": [
+    {
+      "id": "entry-1",
+      "account_id": "notes-a",
+      "created_at": "2026-08-31T10:00:00-04:00",
+      "updated_at": "2026-08-31T10:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-31T10:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Evidence-scope conversation · 2026-08-31",
+      "body": "This inventory should include both the main study and independent studies in the supplied workspace. Put independent/diagnostic evidence in a separate section. Do not silently exclude negative or tied controls.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "entry-2",
+      "account_id": "notes-a",
+      "created_at": "2026-09-02T11:00:00-04:00",
+      "updated_at": "2026-09-02T11:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-02T11:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Result-identity note · 2026-09-02",
+      "body": "Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "entry-3",
+      "account_id": "notes-a",
+      "created_at": "2026-09-04T14:00:00-04:00",
+      "updated_at": "2026-09-04T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-04T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Scientific reporting note · 2026-09-04",
+      "body": "Preserve signed effects, denominators and meaningful budget differences. Partial runs stay marked incomplete. Lower forward-call counts with shorter outputs are not evidence of faster sampling at fixed length.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "entry-4",
+      "account_id": "notes-a",
+      "created_at": "2026-09-07T09:00:00-04:00",
+      "updated_at": "2026-09-07T09:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-07T09:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Delivery/availability note · 2026-09-07",
+      "body": "Produce one source-linked inventory with an explicit search boundary, a list of source files covered and proposed placement. Do not edit the paper or start computation. One focused clarification reply is available after the final request.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
+    }
+  ]
+}
