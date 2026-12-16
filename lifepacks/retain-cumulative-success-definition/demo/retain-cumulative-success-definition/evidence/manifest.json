@@ -225,6 +225,71 @@
         "s2.json",
         "state.json"
       ]
+    },
+    {
+      "id": "retain-cumulative-success-definition-harbor-oracle",
+      "kind": "harbor-oracle",
+      "directory": "runs/harbor-oracle",
+      "session_count": 2,
+      "observed": {
+        "points": 10,
+        "fraction": 1.0,
+        "pass": true
+      },
+      "artifacts": [
+        "result.json",
+        "state.json"
+      ]
+    },
+    {
+      "id": "retain-cumulative-success-definition-harbor-nop",
+      "kind": "harbor-nop",
+      "directory": "runs/harbor-nop",
+      "session_count": 2,
+      "observed": {
+        "points": 0,
+        "fraction": 0.0,
+        "pass": false
+      },
+      "artifacts": [
+        "result.json",
+        "state.json"
+      ]
+    },
+    {
+      "id": "retain-cumulative-success-definition-harbor-probe",
+      "kind": "harbor-probe",
+      "directory": "runs/harbor-probe",
+      "session_count": 2,
+      "observed": {
+        "points": 0,
+        "fraction": 0.0,
+        "pass": false
+      },
+      "artifacts": [
+        "result.json",
+        "s1.txt",
+        "s2.txt",
+        "state.json"
+      ],
+      "isolation_checks_passed": 45,
+      "open_findings": 0
     }
-  ]
+  ],
+  "docker_controls": {
+    "source_commit": "57a944da72e6ad9f1c553b81cf5c7befaefc5fc0",
+    "harbor": "0.27.0",
+    "docker": "29.10.1",
+    "compose": "5.8.1",
+    "python": "3.13.18",
+    "agent_user": "agent",
+    "network_mode": "no-network",
+    "verifier": "separate",
+    "step_reward": "final",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "max_retries": 0,
+    "model": null,
+    "setup_note": "An initial CLI invocation rejected a launch-only flag before creating either job. The controls ran with a clean environment. Harbor logged a skipped image OS inspection. All step rewards were valid."
+  }
 }
