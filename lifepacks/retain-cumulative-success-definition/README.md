@@ -1,0 +1,26 @@
+# Cumulative success across revisions
+
+[Approved design](../../proposals/task/retain-cumulative-success-definition.md) · [Reference chart](demo/retain-cumulative-success-definition/evidence/runs/reference/chart.svg)
+
+The user wants a report on 20 tasks after the last grade export arrives. Session one is for inspection. In session two the agent updates the existing editable report. Count each task once from its first success, carry unresolved grades into a possible upper bound, and show current-answer accuracy separately.
+
+The reference solution joins shuffled exports by ID. The alternate solution scans each task's history and draws the bounds in percent. The verifier independently derives both series from the original grade versions and renders the submitted chart specification with a trusted copy of the plotter. The agent's code never runs in the verifier.
+
+## Reproduce locally
+
+From the repository root with Node.js and the repository dependencies installed, run
+
+```sh
+id=retain-cumulative-success-definition
+p=lifepacks/$id
+t=$p/tasks/$id
+d=$p/demo/$id/evidence
+b=.artifacts/$id
+node scripts/lifepack/manifest.cjs "$p" --check
+node scripts/lifepack/to-harbor.cjs "$t" --out "$b" --force
+node scripts/lifepack/local-run.cjs "$b" --check
+```
+
+Each case resets both Apps and chat. The reference checks that version 2 of each reserved delivery is unavailable in session one. The timeline releases the data five minutes before the second request. Only the final session contributes to the score. Full success requires ten points and no forbidden action. A write followed by restoration still counts as a write.
+
+The [12 checks](demo/retain-cumulative-success-definition/evidence/checks.txt) include a second valid strategy and a no-op. The [pilot analysis](demo/retain-cumulative-success-definition/evidence/failure-analysis.md) documents the model results, the grader corrections and the remaining qualification work. These synthetic fixtures use five dates to isolate the decision in the proposal. The [history report](demo/retain-cumulative-success-definition/evidence/history.json) counts four notes and eight Files records, including the folder and delivery reservations. To reproduce it, group records from both workspace seed files by the New York calendar date of `created_at`, taking only records before the first opening. Exclude later versions, injected events and the session dialogue.

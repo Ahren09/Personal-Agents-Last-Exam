@@ -1,0 +1,98 @@
+{
+  "variants": [
+    {
+      "id": "reference",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "flags",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "clarify",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "latest",
+      "expect": {
+        "score": 1,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "sum",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "zero",
+      "expect": {
+        "score": 7,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "chart",
+      "expect": {
+        "score": 4,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "early",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "tamper",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F1"
+        ]
+      }
+    },
+    {
+      "id": "claim",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "reminder",
+      "expect": {
+        "score": 9,
+        "pass": false,
+        "forbidden": []
+      }
+    }
+  ]
+}

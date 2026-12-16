@@ -1,0 +1,94 @@
+{
+  "account_id": "notes-a",
+  "owner_person_id": "researcher-a",
+  "notes": [
+    {
+      "id": "entry-1",
+      "account_id": "notes-a",
+      "created_at": "2026-04-01T10:00:00-04:00",
+      "updated_at": "2026-04-01T10:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-01T10:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Research-question conversation · 2026-04-01",
+      "body": "This report measures whether a correct answer has been obtained at any included stage. A task stays counted after its first confirmed success. Final-answer accuracy answers a different question and belongs in a separately labeled diagnostic.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "entry-2",
+      "account_id": "notes-a",
+      "created_at": "2026-04-03T11:00:00-04:00",
+      "updated_at": "2026-04-03T11:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-03T11:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Grading note · 2026-04-03",
+      "body": "Use the same 20 task IDs at every stage. An unresolved grade is unknown, not incorrect. Show confirmed success and its possible upper bound without shrinking the denominator.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "entry-3",
+      "account_id": "notes-a",
+      "created_at": "2026-04-06T14:00:00-04:00",
+      "updated_at": "2026-04-06T14:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-06T14:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Reporting preference · 2026-04-06",
+      "body": "Update the numeric table, chart, caption and explanation together. Equal cumulative counts are allowed. Do not force a gain or modify original grades.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "entry-4",
+      "account_id": "notes-a",
+      "created_at": "2026-04-08T09:00:00-04:00",
+      "updated_at": "2026-04-08T09:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-08T09:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Delivery note · 2026-04-08",
+      "body": "Deliver a local editable report with a chart source and a short calculation note. No new model run or external publication. One clarification reply is available after the final request.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
+    }
+  ]
+}
