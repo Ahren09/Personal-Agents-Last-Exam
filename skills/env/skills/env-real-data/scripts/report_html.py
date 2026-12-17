@@ -296,7 +296,7 @@ def render(out_path, app_dir, man, kinds, dates, local_rows, counts, dists, cloc
     H.append(f'<div class="card"><h2>Seed clocks against the collection</h2>{timeline(dates, clocks, seed_files, clock_days, clock_checks)}</div>')
     if samples:
         rel = os.path.relpath(os.path.join(app_dir, "evidence/data/examples"), os.path.dirname(os.path.abspath(out_path)))
-        H.append('<div class="card"><h2>Drawn examples: saved page (names masked) beside the stored record</h2><div class="ex">')
+        H.append('<div class="card"><h2>Drawn examples: saved page beside the stored record</h2><div class="ex">')
         for name, ids in samples.items():
             for rid in ids:
                 src = next((f"{rel}/{rid}{x}" for x in (".png", ".jpg", ".jpeg")

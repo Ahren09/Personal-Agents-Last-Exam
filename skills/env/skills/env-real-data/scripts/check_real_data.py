@@ -3,7 +3,7 @@
 
 Reads <app>/evidence/data/real-data.json (the manifest), the labels file it names, the App's
 contribution/dataset.json (sources), and the seed files. Prints the real share by record kind and month, the
-local collection beside the seed, distributions, the seed clocks and a built-in leak scan. Evidence errors
+local collection beside the seed, distributions, the seed clocks and a built-in leak scan of the private kinds. Evidence errors
 exit 1. Review guidance is advisory. Standard library only.
 
     python3 check_real_data.py --app apps/<app> [--json out.json] [--html report.html]
@@ -41,11 +41,18 @@ def strings(obj, path=""):
             yield from strings(v, f"{path}[{i}]")
 
 
-def leak_scan(seeds, product_domains):
+def under(path, prefixes):
+    return any(path == p or path.startswith(p + ".") or path.startswith(p + "[") for p in prefixes)
+
+
+def leak_scan(seeds, product_domains, public_paths=()):
+    """Scan the private part of each seed. Public kinds keep what their pages publish, so they are skipped."""
     hits = defaultdict(list)
     domains = [d.lower() for d in product_domains]
     for name, seed in seeds:
         for path, s in strings(seed):
+            if under(path, public_paths):
+                continue
             for m in PHONE.finditer(s):
                 if not (m.group(2) == "555" and m.group(3).startswith("01")):
                     hits["phone numbers outside 555-01xx"].append(f"{name}:{path}")
@@ -195,6 +202,8 @@ def main():
         if not k.get("public"):
             if not k.get("reason"):
                 fails.append(f"{name}: private kind without a reason")
+            if k.get("people_fields") and k.get("people") == "as published":
+                fails.append(f"{name}: people fields {k['people_fields']} in a private kind are invented, not as published")
             table.append((name, "all", total, "private"))
             continue
 
@@ -227,11 +236,12 @@ def main():
             if not ok:
                 low_months.setdefault(name, []).append(m)
 
-        # Facts may be copied; text and pictures are someone's expression; people are invented.
+        # Facts may be copied; text and pictures are someone's expression. People a public page names keep the
+        # name it shows; people in the account's own records are invented.
         if k.get("text_fields") and k.get("text_policy") not in TEXT_POLICIES:
             fails.append(f"{name}: text fields {k['text_fields']} without text_policy ({', '.join(TEXT_POLICIES)})")
-        if k.get("people_fields") and k.get("people") != "invented":
-            fails.append(f"{name}: people fields {k['people_fields']} not declared invented")
+        if k.get("people_fields") and k.get("people") not in ("as published", "invented"):
+            fails.append(f"{name}: people fields {k['people_fields']} not declared as published or invented")
         if k.get("picture_fields") and not (man.get("pictures") or {}).get("licence"):
             fails.append(f"{name}: picture fields without a pictures licence in the manifest")
 
@@ -300,7 +310,8 @@ def main():
     for (name, problem), ids in per_record.items():
         fails.append(f"{name}: {len(ids)} {problem} (e.g. {', '.join(map(str, ids[:3]))})")
 
-    hits = leak_scan(seeds, man.get("product_domains", []))
+    public_paths = [k["path"] for k in kinds if k.get("public") and k.get("path")]
+    hits = leak_scan(seeds, man.get("product_domains", []), public_paths)
     for what, where in hits.items():
         fails.append(f"leak scan: {len(where)} {what} (e.g. {'; '.join(where[:3])})")
     scan = man.get("leak_scan") or {}
@@ -333,7 +344,7 @@ def main():
     for f, _ in seeds:
         print(f"- {f}: {clocks.get(f, 'not stated')}")
     if samples:
-        print("\n## Examples: the saved original page (names masked) beside the stored record, one picture each\n")
+        print("\n## Examples: the saved original page beside the stored record, one picture each\n")
         for name, ids in samples.items():
             print(f"- {name}: {', '.join(map(str, ids))}")
     if notes:

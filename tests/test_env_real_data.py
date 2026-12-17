@@ -153,6 +153,30 @@ class EnvRealDataTests(unittest.TestCase):
         self.assertTrue(any("links outside" in f for f in report["fails"]))
         self.assertNotIn("outside.org", page)
 
+    def test_public_kinds_keep_published_values_and_private_kinds_are_scanned(self):
+        seed = load(self.seed)
+        seed["data"]["venues"][0]["phone"] = "(213) 482-1957"
+        seed["data"]["venues"][0]["website"] = "https://www.bramble-table-la.com/"
+        save(self.seed, seed)
+        report, _ = self.check()
+        self.assertFalse(report["fails"])
+        seed["data"]["reservations"][0]["note"] = "Called back on (213) 482-1957"
+        save(self.seed, seed)
+        report, _ = self.check(expected=1)
+        self.assertTrue(any("phone numbers outside 555-01xx" in f and "reservations" in f for f in report["fails"]))
+
+    def test_people_as_published_only_on_public_kinds(self):
+        man = load(self.manifest)
+        venues = next(k for k in man["kinds"] if k["kind"] == "venues")
+        venues["people_fields"], venues["people"] = ["host"], "as published"
+        save(self.manifest, man)
+        report, _ = self.check()
+        self.assertFalse(any("people fields" in f for f in report["fails"]))
+        next(k for k in man["kinds"] if k["kind"] == "reservations")["people"] = "as published"
+        save(self.manifest, man)
+        report, _ = self.check(expected=1)
+        self.assertTrue(any(f.startswith("reservations: people fields") for f in report["fails"]))
+
     def test_unrelated_old_source_does_not_reclassify_filled_months(self):
         before, _ = self.check()
         dataset = load(self.dataset)

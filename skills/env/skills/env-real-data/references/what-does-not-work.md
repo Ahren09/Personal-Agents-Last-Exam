@@ -14,10 +14,10 @@ advisory and are resolved against repository policy, the approved scope and avai
   label needs a page hash that matches a raw page.
 - **Anonymised to nothing.** Inventing every rating, count and schedule to be safe leaves zero real records.
   Label generated records honestly and document which source facts were retained or transformed.
-- **Recognisable after renaming.** A chain whose rooms sit beside its real ones, with its title pattern and its
-  review counts, is still that chain.
-- **Leaks.** Phone numbers, street addresses, URLs, agency or venue names, and people's names copied into
-  descriptions and notes. Scan before committing.
+- **Renaming what is public.** A store, a product brand or a listed name the product publishes, replaced with an
+  invented one, no longer matches its page. Keep public values as published.
+- **Leaks into private records.** Real phone numbers, street addresses, URLs and people's names copied into the
+  account's own records (orders, messages, notes), which are synthetic. Scan before committing.
 - **Real records hidden by rules.** Derived cutoffs or windows that mark most real programs as ended or closed at
   the clock merit review. Historical replays may intentionally show closed programs; an incorrect cutoff does not.
 - **The biggest kind left synthetic.** A real catalogue with the most numerous record kind (availability,

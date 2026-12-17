@@ -56,13 +56,16 @@ already approved scope; using this skill does not retroactively require collecti
    `--min-per-filter`. Smaller groups are flagged for review, not automatic PALE rejection: a rare value or narrow
    approved scope may be appropriate. A missing declared filter field is an evidence error. Put the product's
    count for the same query beside the App's so reviewers can assess search, filters, sorting and maps.
-7. **Anonymised, with two scans to show it.** Invented names for every business and person, addresses moved off
-   real buildings, coordinates rounded, no links, IDs or slugs that map back to a real listing, no text that names a
-   real place or person. `collect_stats.py` searches the seed for every real name, phone number, URL and ID in the
-   contributor's parsed records (`identifying_fields`) and records the result (zero hits) in the manifest; the check also runs its own scan over
-   every string in the seed (phone numbers outside 555-0100 to 555-0199, emails and links outside example and test
-   domains, and the product's own domains). A brand that is still recognisable from its footprint (its locations,
-   its title pattern, its counts) is not anonymous.
+7. **Public as published, private invented, with two scans to show it.** What anyone can find on the product's
+   public pages stays as published: business names, addresses, phone numbers, links, product brands, and the names a
+   public listing shows (a sitter's "Helen B.", a reviewer's display name). Only the account's own records are
+   private, and they are synthetic: invented people, contact details in 555-0100 to 555-0199 and example domains,
+   nothing copied from a real person's private record. `collect_stats.py` searches the seed for every value of the
+   contributor's parsed records that the public pages do not show (`identifying_fields`, often none) and records
+   the result (zero hits) in the manifest; the check also runs its own scan over every string of the private kinds
+   (phone numbers outside 555-0100 to 555-0199, emails and links outside example and test domains, and the
+   product's own domains). Public kinds are not scanned, so a store's real phone passes and the same phone in a
+   synthetic order fails.
 8. **Lawful collection.** Respect `robots.txt` and the site's terms; a bot check is not a sign-in, so save pages
    from your own browser session (MHTML) instead of scripting past it. No lived-in signed-in account. Pictures
    ship only under a licence that allows it, and the manifest says which. An approved "no crawling" scope is not
@@ -72,8 +75,8 @@ already approved scope; using this skill does not retroactively require collecti
 10. **Facts are copied; expression is not.** Prices, times, capacities, ratings, counts, dates and terms are
     facts and are kept as published. Descriptions, review text and other prose are someone's expression: rewrite
     them, or ship them only under a licence that allows it, and say which per record kind (`text_policy`:
-    `rewritten`, `licensed` or `facts-only`). Reviewers and other people named in the records are invented
-    (`people: invented`). Pictures ship under a stated licence (`pictures` in the manifest).
+    `rewritten`, `licensed` or `facts-only`). People a public page names keep the name it shows
+    (`people: as published`); people in the account's own records are invented (`people: invented`). Pictures ship under a stated licence (`pictures` in the manifest).
 11. **Clock relevance.** State each seed's `virtual_now` in `clocks`. Mark public kinds such as current fares or
     inventory with `time_sensitive: true`. For those kinds only, a clock more than 31 days from their relevant
     collection dates raises an advisory freshness note; `--clock-days` changes that interval. Static reference
@@ -81,8 +84,8 @@ already approved scope; using this skill does not retroactively require collecti
     are valid when their records and visibility rules support them. Do not move the clock just to clear a note.
 12. **Examples for review.** The check draws up to three `real` or `mixed` records across the public
     kinds, using the labels file's hash for reproducibility. For each, the contributor commits
-    one picture in `evidence/data/examples/<record id>.png`: the original page as saved, with businesses' and
-    people's names masked, beside the record as the seed stores it.
+    one picture in `evidence/data/examples/<record id>.png`: the original page as saved, beside the record as the
+    seed stores it.
     Where the seed holds under a tenth of what was collected for a kind, the manifest also gives the local
     distribution of that kind's key fields (`collect_stats.py` writes it), and the check prints it beside the
     seed's, so a skewed pick shows.

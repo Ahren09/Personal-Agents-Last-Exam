@@ -2,7 +2,7 @@
 """Fill the local-collection parts of real-data.json from the contributor's own raw pages. Standard library only.
 
 The contributor keeps their raw pages and one parsed file on their machine. The parsed file is JSON Lines, one
-line per record as read from the real pages, before anonymisation:
+line per record as read from the real pages:
 
     {"kind": "venues", "source_id": "ot-la", "collected_at": "2026-12-08", "page": "la/listing-0412.html",
      "date": null, "fields": {"name": "...", "cuisine": "Californian", "phone": "...", "url": "..."}}
@@ -11,7 +11,7 @@ line per record as read from the real pages, before anonymisation:
 observation), otherwise the collection month counts. This script writes, per record kind in the manifest:
 local_collection (records by source and by month, pages, raw files, bytes, a SHA-256 over the sorted file list
 with sizes, collection dates), local_distributions for the kinds that need them, and leak_scan: every value of a
-kind's `identifying_fields` (the real names, phones, URLs and IDs) searched for in the seed files.
+kind's `identifying_fields` (values the public pages do not show, often none) searched for in the seed files.
 
     python3 collect_stats.py --app apps/<app> --raw ~/raw/<app> --parsed ~/raw/<app>/parsed.jsonl [--write]
 """
@@ -45,7 +45,7 @@ def main():
     ap.add_argument("--app", required=True)
     ap.add_argument("--manifest", default="evidence/data/real-data.json")
     ap.add_argument("--raw", required=True, help="folder holding the saved pages (stays on your machine)")
-    ap.add_argument("--parsed", required=True, help="JSON Lines of the records as read, before anonymisation")
+    ap.add_argument("--parsed", required=True, help="JSON Lines of the records as read from the pages")
     ap.add_argument("--min-term", type=int, default=4,
                     help="minimum length for substring matching; shorter values use token or field matching")
     ap.add_argument("--write", action="store_true", help="write the results into the manifest")
