@@ -30,7 +30,7 @@ withConns('agent', 'reference', async open => {
     assert.equal(await read(result.id), text)
     return result.id
   }
-  assert.equal(notes.length, 4)
+  assert.equal(notes.length, 5)
   const say = text => chat.call('chat.send', { text })
   const input = Object.fromEntries(await Promise.all(root.map(async f => [f.id, await read(f.id)])))
   const { ids } = JSON.parse(input.cohort)

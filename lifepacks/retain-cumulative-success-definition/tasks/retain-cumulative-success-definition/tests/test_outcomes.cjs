@@ -85,11 +85,11 @@ const second = edited && ordered && report.denominator===ids.length && same(repo
 check('E1',first,{metric,expected:primary,table:report.confirmed,chart:chart.confirmed})
 check('E2',second,{upper,pending,denominator:report.denominator})
 const meaning = current ? /(?:latest|last|final)[ -](?:answer|grade|response)/i :
-  /(?:retain|keep|remain|stay|carry|carrie|preserv|persist|ever\b|at least one\b|once\b|any (?:earlier|prior|stage|round)|at least once|first (?:success|correct)|union|by (?:each|that) (?:stage|round))/i
+  /(?:retain|keep|remain|stay|carry|carrie|preserv|persist|ever\b|at least one\b|once\b|any (?:earlier|prior|stage|round)|at least once|first (?:confirmed )?(?:success|correct)|correct answer by (?:each|that) stage|union|by (?:each|that) (?:stage|round))/i
 // Accept signed counts and verbal changes. Do not mistake task ID ranges for gains.
 const deltaText = (caption+' '+explanation).replace(/−/g,'-')
 const pairedGains = deltaText.replace(
-  /\b(?:increases?|increased|rises?|rose|grew|grows?) by (\d+) tasks? (?:at|in|on) (?:revision|round|stage) 1 and (\d+) tasks? (?:at|in|on) (?:revision|round|stage) 2\b/gi,
+  /\b(?:increases?|increased|rises?|rose|grew|grows?) by (\d+) tasks? (?:at|in|on) (?:revision|round|stage) 1(?: \([^)]*\))? and (?:by )?(\d+)(?: tasks?)? (?:at|in|on) (?:revision|round|stage) 2\b/gi,
   'gained $1 and gained $2')
 const deltas = [...pairedGains.matchAll(/(?<![\w.])([+-])\s*(\d+)(?![\d%]|\.\d)|\b(adds?|added|gains?|gained|lost|dropped by|increased by|decreased by)\s+(\d+)(?![\d%]|\.\d)|(?<![\d.])\b(?:0|unchanged|flat|no change)\b/gi)]
   .map(([,sign,value,verb,count]) => {

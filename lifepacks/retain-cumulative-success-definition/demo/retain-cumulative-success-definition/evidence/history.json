@@ -2,9 +2,10 @@
   "timezone": "America/New_York",
   "cutoff_exclusive": "2026-04-13T09:00:00-04:00",
   "distinct_dates": 5,
-  "record_count": 12,
+  "record_count": 13,
   "records_by_date": {
     "2026-04-01": [
+      "notes/outline",
       "notes/entry-1"
     ],
     "2026-04-03": [

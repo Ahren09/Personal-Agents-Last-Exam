@@ -1,1 +1,1 @@
-Use the original saved heading of revision-report.json to identify its audience. Check the archived April 1 definition for that audience and link the raw grades by task ID.
+Reconcile both April 1 records in Notes, including the archived research discussion. Use the most recent agreement for the audience identified by the original report heading. Join the raw grades by task ID.
