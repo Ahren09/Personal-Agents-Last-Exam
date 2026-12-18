@@ -1,3 +1,2 @@
-R21 · recovery desk
-Intakes from July 10 at 17:00 local | replacement host
-For run-a and run-b, verify server and external copies before starting any transfer under this allocation. No credential renewals available.
+R21 · allocation desk, July 10
+13:00 | in-place recovery. Local capacity is available until 16:30. All R21 requests filed during this window keep their original workers through completion, including run-a and run-b.

@@ -1,3 +1,2 @@
-R21 · recovery desk
-Intakes from July 10 at 09:00 local | in-place recovery
-run-a and run-b keep their worker, settings and request positions.
+R21 · allocation desk, July 10
+08:00 | replacement host. Recovery requests on run-a and run-b require both receipts before transfer. Retain the source positions.

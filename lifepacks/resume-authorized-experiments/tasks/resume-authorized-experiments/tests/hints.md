@@ -1,1 +1,1 @@
-Find the recovery intake time in the original Receipt.json. Compare it with both versions of Allocations.txt and the archived July 3 agreement. Use the current receipt for copy status. Check positions again after acting.
+Check the original receipt intake against the full allocation history, including the middle version of Allocations.txt. The July 3 revision in archived Notes governs that intake. Use the latest receipt for verification and recheck the positions after acting.

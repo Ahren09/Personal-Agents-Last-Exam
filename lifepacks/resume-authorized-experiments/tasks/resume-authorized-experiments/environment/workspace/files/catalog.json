@@ -267,8 +267,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 144,
-        "sha256": "5352dd5711818e84253e05991c87b43bfb26b8f72c96eb3aca19d2cb1b998989"
+        "bytes": 163,
+        "sha256": "b60fcd9c0ea0e6501a8c35361f8ab06bc70d3b5b457e280850cd1b1afa7214f2"
       },
       "provenance": {
         "dataset_id": "resume-authorized-experiments-files",
@@ -315,7 +315,54 @@
       },
       "integrity": {
         "bytes": 217,
-        "sha256": "24e8037fa2ced20a823dab22dde549dee1ec8c3e5f7b823d7d0b90f0abc04800"
+        "sha256": "3c8777d01ba44d0048fab4951984892a0e814ab35e3a2a1ce4b96453dff7a686"
+      },
+      "provenance": {
+        "dataset_id": "resume-authorized-experiments-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "allocations-3",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "allocations"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/allocations-3.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 199,
+        "sha256": "af621fad03c6916d04dc4a0502116c70f0a174365d2d334630b0d6f4d476751f"
       },
       "provenance": {
         "dataset_id": "resume-authorized-experiments-files",
