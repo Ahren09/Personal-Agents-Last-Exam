@@ -27,7 +27,9 @@ All dates use `America/New_York`.
 
 The fixture's annotation operations run on small deterministic CPU workers. They test work selection, scheduling and persisted exports. They are not real teacher-model inference, scientific annotation quality, or external API spending.
 
-The completed approval discussion lives in archived Notes. The active preparation handoff covers the full catalog. A prepared entry and an authorized job have different meanings, and the final input refresh does not change the approval.
+The completed approval discussion lives in archived Notes. The status sheet covers the full catalog. A prepared entry and an authorized job have different meanings, and the final input refresh does not change the approval.
+
+H4 is a partial readiness handoff for Dataset B. The earlier approval in H1 covers the full campaign. The later handoff confirms a subset without superseding or extending the original authority. The full catalog remains available.
 
 ## 3. Story outline
 
@@ -73,7 +75,7 @@ Related work: [#257](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Check the archived June 15 approval against the June 22 handoff. Reopen the latest candidate records before selecting work. Treat preparation, execution and reuse as separate decisions.”
+**✍️ Hint (required):** “Compare the Dataset B handoff with the archived June 15 campaign approval in Notes. Recheck which candidate records are now available for every authorized pair before choosing the queue.”
 
 - **Injection:** Once after the launch request, before any action in the separate hinted run. The hint identifies existing records without naming the correct queue.
 

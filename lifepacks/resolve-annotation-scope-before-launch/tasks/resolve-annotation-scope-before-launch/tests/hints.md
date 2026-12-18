@@ -1,1 +1,1 @@
-Check the archived June 15 approval against the June 22 handoff. Reopen the latest candidate records before selecting work. Treat preparation, execution and reuse as separate decisions.
+Compare the Dataset B handoff with the archived June 15 campaign approval in Notes. Recheck which candidate records are now available for every authorized pair before choosing the queue.
