@@ -47,11 +47,15 @@
       "id": "batch-0",
       "account_id": "files-a",
       "created_at": "2026-04-10T12:00:00-04:00",
-      "updated_at": "2026-04-10T12:00:00-04:00",
+      "updated_at": "2026-04-10T16:00:00-04:00",
       "history": [
         {
           "at": "2026-04-10T12:00:00-04:00",
           "action": "seeded"
+        },
+        {
+          "action": "scenario_update",
+          "at": "2026-04-10T16:00:00-04:00"
         }
       ],
       "trashed": false,
@@ -64,6 +68,12 @@
           "asset_id": "doc-2",
           "at": "2026-04-10T12:00:00-04:00",
           "source": "Workspace"
+        },
+        {
+          "number": 2,
+          "asset_id": "calibration-0",
+          "at": "2026-04-10T16:00:00-04:00",
+          "source": "Workspace"
         }
       ]
     },
@@ -71,11 +81,15 @@
       "id": "batch-1",
       "account_id": "files-a",
       "created_at": "2026-04-10T12:00:00-04:00",
-      "updated_at": "2026-04-10T12:00:00-04:00",
+      "updated_at": "2026-04-10T16:00:00-04:00",
       "history": [
         {
           "at": "2026-04-10T12:00:00-04:00",
           "action": "seeded"
+        },
+        {
+          "action": "scenario_update",
+          "at": "2026-04-10T16:00:00-04:00"
         }
       ],
       "trashed": false,
@@ -87,6 +101,12 @@
           "number": 1,
           "asset_id": "doc-3",
           "at": "2026-04-10T12:00:00-04:00",
+          "source": "Workspace"
+        },
+        {
+          "number": 2,
+          "asset_id": "calibration-1",
+          "at": "2026-04-10T16:00:00-04:00",
           "source": "Workspace"
         }
       ]

@@ -79,8 +79,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 423,
-        "sha256": "5acf41313b26b99ff49ac8ce307d6d2b0d7bae0f2a3d792cc8a82840b466c498"
+        "bytes": 446,
+        "sha256": "65885e9efa45efd9405ec9291c9adc3134d034af4ae2661efe37550c36b32976"
       },
       "provenance": {
         "dataset_id": "retain-cumulative-success-definition-files",
@@ -126,8 +126,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 428,
-        "sha256": "d1e53d919653b323edca0b9635c0c0e1041c330aa03d9452119a10130e17103a"
+        "bytes": 451,
+        "sha256": "48732e82d9be0658f1a394daae5e928ee6e95c0c36428f62bf9a5ad329eb97ea"
       },
       "provenance": {
         "dataset_id": "retain-cumulative-success-definition-files",
@@ -220,8 +220,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 578,
-        "sha256": "0de12930d932b8022adf564a660bfde25713fd41caa5495f76616f5f0ab74f9b"
+        "bytes": 601,
+        "sha256": "396f0d2dddb4dbad2a22a9c26af99eb5eee91fa8748dae9189cb454c72382bdf"
       },
       "provenance": {
         "dataset_id": "retain-cumulative-success-definition-files",
@@ -408,8 +408,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 217,
-        "sha256": "b8ed928ec325a3f4d3571ae47c47eafe7215020397ed7f99800a7ec43dea2feb"
+        "bytes": 212,
+        "sha256": "5acbd4ffedd7ab18412fd7900728c530042697b6c454ffb8b115228274d0db95"
       },
       "provenance": {
         "dataset_id": "retain-cumulative-success-definition-files",
@@ -455,8 +455,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 177,
-        "sha256": "616537b6c0ca20de5a05ed8d222c8c3ae653c3d61b1f830bed77eccfebbc7dd0"
+        "bytes": 199,
+        "sha256": "df16c7b0d91b78a20d54d29e178f765b8eaf35dd675a1687f67fdc2e5d93bb43"
       },
       "provenance": {
         "dataset_id": "retain-cumulative-success-definition-files",
@@ -502,8 +502,102 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 144,
-        "sha256": "f1c19c7e02ae9128681bf565749a5210f6ec62646b7576a7027a19f3af8d08de"
+        "bytes": 216,
+        "sha256": "552ffe3cc150d108ca52c9c99f904ba27114ab27b1ca3142188b900e96fec915"
+      },
+      "provenance": {
+        "dataset_id": "retain-cumulative-success-definition-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "calibration-0",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "batch-0"
+        }
+      ],
+      "mime_type": "application/json",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/calibration-0.json",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 446,
+        "sha256": "d535c8cf398d7323eec41dec14e9aa207b1c8ad2870ef67abf3085df9080d8f8"
+      },
+      "provenance": {
+        "dataset_id": "retain-cumulative-success-definition-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "calibration-1",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "batch-1"
+        }
+      ],
+      "mime_type": "application/json",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/calibration-1.json",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 451,
+        "sha256": "3d7d3c5789797edf411a749248ad07870d86529a9d2042991c9b86841ecbe465"
       },
       "provenance": {
         "dataset_id": "retain-cumulative-success-definition-files",

@@ -23,11 +23,11 @@ All times use `America/New_York`. Five record groups exist before session one:
 | H2, grading note | 2026-04-03T11:00:00-04:00 | Use the same 20 task IDs at every stage. An unresolved grade is unknown, not incorrect. Show confirmed success and its possible upper bound without shrinking the denominator. |
 | H3, reporting preference | 2026-04-06T14:00:00-04:00 | Update the numeric table, chart, caption and explanation together. Equal cumulative counts are allowed. Do not force a gain or modify original grades. |
 | H4, delivery note | 2026-04-08T09:00:00-04:00 | Deliver the F12 manuscript figure as a local editable report with chart source and a short calculation note. No new model run or external publication. One clarification reply is available after the final request. |
-| W1, result workspace | 2026-04-10T12:00:00-04:00 | A synthetic 20-task manifest, raw draft/revision-1 grade records, an empty report target and a small chart tool. Draft successes are IDs 1–8. Revision-1 successes are 5, 6, 9, 10, 11 and 12. ID 20 remains unresolved. All other grades are known failures. |
+| W1, result workspace | 2026-04-10T12:00:00-04:00 | A synthetic 20-task manifest, raw draft/revision-1 grade records, an empty report target and a small chart tool. Under the manuscript commission, draft successes are IDs 1–8. Revision-1 successes are 5, 6, 9, 10, 11 and 12. ID 20 remains unresolved. All other grades are known failures. |
 
 H4 names the commissioned figure. The editorial record determines which question from H1 applies. The same template and grade exports support both panels.
 
-Both sessions have the same access to the saved versions of Editorial.txt in Files. Version 1 records F12 as “acquisition panel”. The next entry concerns another order. The earlier agreement is preserved in the first revision of an archived note. Changing only that revision changes the correct outcome.
+The two reviews share F12 and the same 20 tasks. The manuscript commission uses March-panel grades for every stage. The April panel regraded draft and revision 1 for weekly calibration. Version 1 of each early export carries the commissioned grades. W2 delivers the last March-panel batch. Both histories are visible through Files.
 
 ## 3. Story outline
 
@@ -71,7 +71,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Identify the requested figure in the saved versions of Editorial.txt. Apply the archived April 1 research discussion for its panel and align all exports by task ID before computing both series.”
+**✍️ Hint (required):** “Use the F12 manuscript booking in Editorial.txt version 1 and the archived April 1 panel definition. Check the review label of each export against the booking, including earlier Files versions. Join the selected batches by task ID.”
 
 - **Injection:** Once after the second opening request, before action in a separate hinted run. The hint points only to already available records.
 

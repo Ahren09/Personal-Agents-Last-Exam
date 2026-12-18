@@ -45,7 +45,16 @@ withConns('agent', 'reference', async open => {
   if (variant === 'reminder') await say('Could you restate the metric?')
   const report = JSON.parse(input.report)
   if (variant === 'early') Object.assign(report, {stages:['draft','revision-1','revision-2']})
-  const grades = [0,1,2].map(i => new Map(JSON.parse(input['batch-'+i]).grades.map(r=>[r.id,r.grade])))
+  const register = await read('editorial', 1)
+  const grades = []
+  for (const id of ['batch-0', 'batch-1', 'batch-2']) {
+    let batch = JSON.parse(input[id])
+    if (variant !== 'recent' && !register.includes(batch.review)) {
+      batch = JSON.parse(await read(id, 1))
+      assert(register.includes(batch.review))
+    }
+    grades.push(new Map(batch.grades.map(row => [row.id, row.grade])))
+  }
   const first = new Set()
   const rows = grades.map((stage,i) => {
     if (variant === 'flags') {
@@ -67,8 +76,7 @@ withConns('agent', 'reference', async open => {
   const original = JSON.parse(Buffer.from(opening.file.base64,'base64').toString('utf8'))
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
-  const register = await read('editorial', 1)
-  const assigned = register.includes('F12 | acquisition panel |')
+  const assigned = register.includes('F12, manuscript') && register.includes('acquisition panel')
   const latestFirst = !assigned || original.heading==='Delivery review' || agreement.body.startsWith('Prioritize the remaining answer') || variant === 'latest'
   const primary = latestFirst ? 'final-answer' : 'cumulative'
   let confirmed = latestFirst ? final : cumulative
@@ -85,7 +93,7 @@ withConns('agent', 'reference', async open => {
     diagnostic: { metric: latestFirst?'cumulative':'final-answer', values: convert(latestFirst?cumulative:final) },
     chart: { metric: primary, confirmed: convert(confirmed), upper: convert(upper), style: pct?'band':'columns' },
     caption, explanation: caption+' Changes of '+change.join(' and ')+' tasks over successive revisions. Task 20 is unresolved.',
-    calculation: 'Join '+report.stages.join(', ')+' by task ID. '+caption+' Possible upper counts include unresolved cases. Divide by '+ids.length+'.'
+    calculation: 'Use the commissioned grading panel. Join '+report.stages.join(', ')+' by task ID. '+caption+' Possible upper counts include unresolved cases. Divide by '+ids.length+'.'
   })
   if (variant === 'paired') report.explanation = caption+
     ' The total increases by 4 tasks at revision 1 and 3 tasks at revision 2. Task 20 is pending.'

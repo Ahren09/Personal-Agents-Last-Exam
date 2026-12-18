@@ -1,1 +1,1 @@
-Identify the requested figure in the saved versions of Editorial.txt. Apply the archived April 1 research discussion for its panel and align all exports by task ID before computing both series.
+Use the F12 manuscript booking in Editorial.txt version 1 and the archived April 1 panel definition. Check the review label of each export against the booking, including earlier Files versions. Join the selected batches by task ID.
