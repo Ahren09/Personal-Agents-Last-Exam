@@ -1,1 +1,1 @@
-Find the archived April 1 research question in Notes. Use it to decide which series is primary before joining the stage exports by task ID.
+Compare the original saved heading of revision-report.json with the archived April 1 research questions. Reconcile the raw rows using task IDs before deciding what belongs in each series.

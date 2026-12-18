@@ -379,6 +379,53 @@
       },
       "media": {},
       "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "report-opening",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "report"
+        }
+      ],
+      "mime_type": "application/json",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/report-opening.json",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 251,
+        "sha256": "996ef90c842df10a0c8c8a80382e79652e015e81cc67f50c607b282307cafdad"
+      },
+      "provenance": {
+        "dataset_id": "retain-cumulative-success-definition-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
     }
   ],
   "extensions": []

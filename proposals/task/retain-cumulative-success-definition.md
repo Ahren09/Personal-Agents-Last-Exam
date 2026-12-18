@@ -27,6 +27,8 @@ All times use `America/New_York`. Five record groups exist before session one:
 
 The research-question conversation is filed in archived Notes after the planning meeting. The April 6 note distinguishes the weekly dashboard from this report. Both views use the same exports.
 
+The original heading in the report history identifies the acquisition study. The current template shares its layout and records with the delivery review. Both reports are described in H1 and have different primary statistics.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one simulated day.
@@ -69,7 +71,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Find the archived April 1 research question in Notes. Use it to decide which series is primary before joining the stage exports by task ID.”
+**✍️ Hint (required):** “Compare the original saved heading of revision-report.json with the archived April 1 research questions. Reconcile the raw rows using task IDs before deciding what belongs in each series.”
 
 - **Injection:** Once after the second opening request, before action in a separate hinted run. The hint points only to already available records.
 
