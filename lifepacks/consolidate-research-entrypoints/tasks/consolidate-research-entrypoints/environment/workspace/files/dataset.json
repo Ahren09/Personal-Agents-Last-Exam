@@ -28,8 +28,8 @@
     "Author-created examples with programmatically formatted records."
   ],
   "expected_counts": {
-    "records": 33,
-    "assets": 32
+    "records": 34,
+    "assets": 34
   },
   "quality_policy": {
     "duplicate_records": "reject",

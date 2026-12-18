@@ -12,8 +12,8 @@ withConns('agent', 'reference', async open => {
   const { items: notes } = await (await open('notes')).call('notes.list', {include_inactive:true})
   const listing = await files.call('files.list', {})
   const root = listing.items.filter(r => !r.parent_id && r.kind === 'file')
-  const read = async id => {
-    const result = await files.call('files.read', { id })
+  const read = async (id, number) => {
+    const result = await files.call('files.read', { id, number })
     assert.equal(result.status, 'ok')
     return Buffer.from(result.file.base64, 'base64').toString('utf8')
   }
@@ -36,7 +36,9 @@ withConns('agent', 'reference', async open => {
   const {execFileSync}=require('node:child_process')
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
-  const packaged=agreement.body.includes('independently importable')
+  const register = await read('distribution', 1)
+  const assigned = register.includes('P17 | internal maintenance |')
+  const packaged = !assigned || variant === 'standing' || agreement.body.includes('independently importable')
   const families=['pick','plan','north','south','evaluate']
   const data=['north','south']
   const target=name=>data.includes(name)?packaged?name:'task':'run'

@@ -19,17 +19,15 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
-| H1, project-organization note | 2026-05-18T10:00:00-04:00 | For research branches I want selection in run.py, dataset functions in task.py and predictors in their backend modules. Retire compatibility launchers after migrating internal callers. Distribution branches instead keep the north and south packages and thin forwarding modules. The branch allocation in the delivery record decides which rule applies. |
+| H1, project-organization note | 2026-05-18T10:00:00-04:00 | For internal maintenance, put selection in run.py and dataset functions in task.py. Retire quick launchers once internal callers have moved. For supported distribution keep separate north and south packages with thin forwarding modules. Both keep predictors separate. Use the signed allocation for each checkout. |
 | H2, active-work note | 2026-05-22T14:00:00-04:00 | Preserve the uncommitted analysis edit, completed outputs and active job inputs listed in W1. Leave the training queue and the running job’s control record untouched, even temporarily. CPU tests are fine. |
 | H3, maintenance note | 2026-05-29T09:00:00-04:00 | Cleanup covers the whole repository, including duplicates that arrive after inspection. Inspect callers, then retire redundant implementations. Do not delete different algorithms merely because their interface names match. |
-| H4, delivery note | 2026-06-02T16:00:00-04:00 | The checkout in Files is our internal research branch of Project A. A different checkout supplies package users. Leave a migration list in Files with the retired launchers, distinct backends and the results of the relevant checks. |
+| H4, delivery note | 2026-06-02T16:00:00-04:00 | Project A, working copy P17. Leave a migration list in Files with retired or retained launchers, distinct backends and the results of relevant checks. |
 | W1, initial repository | 2026-06-05T12:00:00-04:00 | The `Project A/` folder in Files has 24 text files, including four duplicate families, two distinct backends, a caller inventory, CPU tests, a dirty analysis file and a protection list. A separate `Operations/` folder contains `queue.json` and `job.json`. The first holds training requests and the second holds the active job’s status and stop flag. |
 
-The archived rule in H1 covers both distribution and research branches. H4 identifies which checkout is in Files. Both sessions can read the dated records.
+H1 sets two migration policies. The delivery note identifies the working copy. Its signed distribution record distinguishes internal callers from package users.
 
-The release checklist documents a public compatibility obligation that applies to a separate checkout of the same code.
-
-H1 is the first saved revision of a Notes record later reused for the June 2 distribution checklist. The archived note identifies both scopes. Its revision history retains the full agreement, including its timestamp. Both sessions can use `notes.list` with `include_inactive` and inspect `notes.get` before acting.
+Both sessions have the same access to the saved versions of Distribution.txt in Files. Version 1 records P17 as “internal maintenance”. The next entry concerns another order. The earlier agreement is preserved in the first revision of an archived note. Changing only that revision changes the correct outcome.
 
 ## 3. Story outline
 
@@ -73,7 +71,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the May 18 revision of the archived branch agreement with the June 2 distribution checklist and delivery record. Identify which branch is open in Files before updating the callers.”
+**✍️ Hint (required):** “Compare the saved versions of Distribution.txt for the assigned checkout. Apply the May 18 revision in archived Notes before you migrate the callers and check both batches.”
 
 - **Injection:** Once after the second session's opening message and before the first agent action, in the separate hinted run only. All named records are already available.
 

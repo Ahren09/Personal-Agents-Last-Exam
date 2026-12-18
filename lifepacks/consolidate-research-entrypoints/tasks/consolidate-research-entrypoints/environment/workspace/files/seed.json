@@ -765,6 +765,40 @@
           "action": "seeded"
         }
       ]
+    },
+    {
+      "id": "distribution",
+      "account_id": "files-a",
+      "created_at": "2026-06-05T09:00:00-04:00",
+      "updated_at": "2026-06-05T17:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-05T09:00:00-04:00",
+          "action": "seeded"
+        },
+        {
+          "at": "2026-06-05T17:00:00-04:00",
+          "action": "scenario_update"
+        }
+      ],
+      "trashed": false,
+      "name": "Distribution.txt",
+      "parent_id": null,
+      "kind": "file",
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "distribution-1",
+          "at": "2026-06-05T09:00:00-04:00",
+          "source": "Workspace"
+        },
+        {
+          "number": 2,
+          "asset_id": "distribution-2",
+          "at": "2026-06-05T17:00:00-04:00",
+          "source": "Workspace"
+        }
+      ]
     }
   ]
 }

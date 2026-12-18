@@ -77,6 +77,14 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "standing",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }

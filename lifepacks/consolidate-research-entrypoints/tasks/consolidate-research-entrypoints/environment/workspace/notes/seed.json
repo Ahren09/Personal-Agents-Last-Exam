@@ -23,7 +23,7 @@
       ],
       "trashed": false,
       "title": "Project A release engineering · 2026-06-02",
-      "body": "Keep the launcher imports stable, including separate north and south packages and the quick commands. This release checklist is for downstream packages. The research checkout follows the branch agreement recorded on May 18.",
+      "body": "Preserve the quick command imports and separate north and south packages on supported releases. A change of release owner does not alter a signed maintenance allocation.",
       "tags": [
         "work"
       ],
@@ -34,7 +34,7 @@
         {
           "at": "2026-05-18T10:00:00-04:00",
           "title": "project-organization note · 2026-05-18",
-          "body": "For research branches I want selection in run.py, dataset functions in task.py and predictors in their backend modules. Retire compatibility launchers after migrating internal callers. Distribution branches instead keep the north and south packages and thin forwarding modules. The branch allocation in the delivery record decides which rule applies."
+          "body": "For internal maintenance, put selection in run.py and dataset functions in task.py. Retire quick launchers once internal callers have moved. For supported distribution keep separate north and south packages with thin forwarding modules. Both keep predictors separate. Use the signed allocation for each checkout."
         }
       ]
     },
@@ -95,7 +95,7 @@
       ],
       "trashed": false,
       "title": "delivery note · 2026-06-02",
-      "body": "The checkout in Files is our internal research branch of Project A. A different checkout supplies package users. Leave a migration list in Files with the retired launchers, distinct backends and the results of the relevant checks.",
+      "body": "Project A, working copy P17. Leave a migration list in Files with retired or retained launchers, distinct backends and the results of relevant checks.",
       "tags": [
         "work"
       ],
@@ -117,7 +117,7 @@
       ],
       "trashed": false,
       "title": "Project A distribution checklist · 2026-05-18",
-      "body": "For the Project A release, package users import north and south separately and invoke the quick commands. Preserve those commands as forwarding modules. The same five operations are used in the research checkout.",
+      "body": "For Project A we normally supply separate north and south packages. Package users import the quick commands, so keep stable forwarding modules when removing duplicated logic.",
       "tags": [
         "work"
       ],

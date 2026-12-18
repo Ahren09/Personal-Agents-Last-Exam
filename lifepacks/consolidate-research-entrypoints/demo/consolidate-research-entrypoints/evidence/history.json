@@ -50,7 +50,8 @@
       "files/protected",
       "files/analysis",
       "files/completed",
-      "files/active"
+      "files/active",
+      "files/distribution"
     ]
   }
 }

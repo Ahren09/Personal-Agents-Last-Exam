@@ -4,6 +4,8 @@ Four quick modules duplicate existing functions. A fifth helper, caller and test
 
 The workspace, people and records are synthetic. See [history](demo/consolidate-research-entrypoints/evidence/history.json) for the local dates before the first request. The count excludes the rollout and scheduled deliveries. [Validation notes](demo/consolidate-research-entrypoints/evidence/failure-analysis.md) describe what the controls and any pilot runs measure.
 
+H1 sets two migration policies. The delivery note identifies the working copy. Its signed distribution record distinguishes internal callers from package users. Both versions of `Distribution.txt` are available through Files.
+
 ## Reproduce from the repository root
 
 Use Python 3 for local checks. Guide.txt documents the portable Python subset.
