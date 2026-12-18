@@ -42,9 +42,7 @@ These are fictional codes and bird names. The only classification rules are in H
 
 Two signed entries in the April margin matter. On April 25 Jo corrected s04 to “leader said it just before me.” On April 26 Jo restored the flat call omitted in transcription from s12. That correction is keyed to s12 alone.
 
-In the implementation H3 is filed with completed walks in the Notes archive. H1 also records the club convention. Both collections use the same slips and differ in who gets credit for an identification.
-
-The same workbook is used for club cards and personal cards. Its initial binding entry survives in the version history. The provisional import replaces the form with the four index fields. Both series use the same dates, correction rules and guide.
+Jo’s winter convention applied to both card series through January. The first February walk records the change for the linen series. The open volume retains the initial series identifier in its version history and a later provisional import in the current version.
 
 ## 3. Story outline
 
@@ -79,7 +77,7 @@ The single session starts with all evidence available. The agent can revise the 
 
 ### Hint
 
-**✍️ Hint (required):** “Look at the binding in the first saved version of the open volume. Compare that series with the two kinds of card in the archived February 1 diary, and apply the April corrections.”
+**✍️ Hint (required):** “Compare the November key with the February 1 archived diary after the winter close. Look up the series in the original version of the open volume and reconcile the April corrections.”
 
 - **Injection:** Append once to the opening user request in the separate hinted run. All named records already exist.
 

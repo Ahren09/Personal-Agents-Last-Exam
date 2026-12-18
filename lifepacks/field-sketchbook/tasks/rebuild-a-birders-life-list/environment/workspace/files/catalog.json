@@ -408,8 +408,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 296,
-        "sha256": "77732c17a5de624a01a0f2778f0e29cc996274607cec0d9bc0ff22d7451e5042"
+        "bytes": 240,
+        "sha256": "2125968df23300ce3ba3ead9b8b1d07a1d62a77d3b1b3df9098cb05950de31f1"
       },
       "provenance": {
         "dataset_id": "rebuild-a-birders-life-list-files",
