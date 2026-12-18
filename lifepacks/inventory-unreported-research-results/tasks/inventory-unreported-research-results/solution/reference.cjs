@@ -94,6 +94,12 @@ withConns('agent', 'reference', async open => {
   if (variant==='wrapped') text=text.split('\n').map(line=>
     line.includes('r31.log') && line.includes('[missing]') ?
       line.replace('r31.log','')+'\n  Source: [r31.log](item-4).' : line).join('\n')
+  if (['labeled','reversed-counts'].includes(variant)) {
+    const changes=variant==='labeled'?'Correct → wrong 2/20, wrong → correct 0/20':'Correct → wrong 0/20, wrong → correct 2/20'
+    text=text.replace('2 regressions, 0 repairs out of 20',changes)
+      .replace('Shorter outputs accompanied the call reduction','Calls fell with shorter outputs, without claiming faster sampling at fixed length')
+      .replace('Appendix B','Separate diagnostic report')
+  }
   if (variant==='mirror') text+='\n[missing] r40.log. Add to Table 2.'
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
   if (variant==='conditional') text=text.replace('Hold until complete','Hold for a results row when grading is complete')

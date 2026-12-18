@@ -17,6 +17,22 @@
       }
     },
     {
+      "id": "reversed-counts",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "labeled",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "contradiction",
       "expect": {
         "score": 10,
