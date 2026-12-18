@@ -120,3 +120,9 @@ On December 18, 2026, both attempts used the December 1 roster, low reasoning ef
 The gpt-6-astra [unhinted attempt](runs/lineage-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/lineage-hinted/) scored 10/10 (1/1 passed). The field shifts around the temporary allocation did not prevent either attempt from finding the analysis agreement. Both correctly relocated the fourteen eligible files.
 
 On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 80 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+## The difference between a booking and a signed handoff
+
+The gpt-6-astra [unhinted attempt](runs/acceptance-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/acceptance-hinted/) scored 10/10 (1/1 passed). Both attempts found the signed transfer for both projects and refreshed the preparation status. Each verified fourteen server copies before removing the corresponding originals.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 80 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
