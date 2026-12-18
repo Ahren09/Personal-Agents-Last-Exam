@@ -31,6 +31,8 @@ H1 is filed with the archived workspace policy decisions. The live handoff gover
 
 The field team and analysis team share one laptop. The later August 3 handoff records the completed ownership change and the retention decision for both projects.
 
+H1 is the first saved revision of a Notes record later reused for the August 12 packing list for the next survey. The archived note identifies both scopes. Its revision history retains the full agreement, including its timestamp. Both sessions can use `notes.list` with `include_inactive` and inspect `notes.get` before acting.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one simulated day.
@@ -75,7 +77,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the field checklist with the archived August 3 handoff decision. Check which team owns the workspace now and the latest job state for each project before applying its retention policy.”
+**✍️ Hint (required):** “Check the August 3 revision of the archived laptop handoff. Compare the two named projects with the scope of the next survey and refresh their lifecycle records before deciding what moves.”
 
 - **Injection:** Once after the August 18 request, before agent action, in the separate hinted run. The hint identifies available sources without stating their contents.
 

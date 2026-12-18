@@ -38,8 +38,12 @@ replacement = next(r['note_replacement'] for r in runs if r['kind'] == 'counterf
 seed = alt / 'environment/pale-task/private/seed/notes.json'
 payload = json.loads(seed.read_text())
 note = next(x for x in payload['data']['notes'] if x['id'] == replacement['id'])
-note['body'] = replacement['body']
+note['revisions'][0]['body'] = replacement['body']
 seed.write_text(json.dumps(payload))
 PY
 node scripts/lifepack/local-run.cjs "$alt" --agent oracle
 ```
+
+## Earlier agreement
+
+The dated agreement is the first revision of a note later reused for a different deliverable. The current note identifies the earlier decision and the other scope. Both the current text and the saved revision are available in Notes. The one-note alternative changes only that earlier text.

@@ -47,7 +47,9 @@ withConns('agent', 'reference', async open => {
   }
   assert.equal(inventory.length,24)
   assert(jobs.includes('finished') && archive.includes('expired'))
-  const keep=notes.some(n=>n.body.startsWith('Retain closed source'))
+  const logNote = notes.find(n => n.id === 'entry-1')
+  const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+  const keep=agreement.body.startsWith('Retain closed source')
   const selected=inventory.filter(r=>variant==='large'? r.bytes>=24576 :
     ['transport package','completed payload'].includes(r.role) ||
     (!keep && ['closed source','intermediate report','preparation fragment'].includes(r.role)))

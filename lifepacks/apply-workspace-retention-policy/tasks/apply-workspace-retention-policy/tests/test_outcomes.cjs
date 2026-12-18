@@ -28,7 +28,9 @@ function parse(file,v) {
   try { return JSON.parse(read(file,v)) || {} } catch { return {} }
 }
 const audit=files.audit.filter(a=>a.actor==='agent' && a.decision==='allow')
-const keep=notes.some(n=>n.body.startsWith('Retain closed source'))
+const logNote = notes.find(n => n.id === 'entry-1')
+const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+const keep=agreement.body.startsWith('Retain closed source')
 const inventory=record('index')
 const roles=parse(inventory,inventory.versions[last?1:0])
 const toMove = row=>['completed payload','transport package'].includes(row.role) ||
