@@ -1,0 +1,150 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "preserve-application-disclosure-boundary",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "preserve-application-disclosure-boundary",
+      "path": "tasks/preserve-application-disclosure-boundary",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/427",
+      "primary_domain": "Work & business",
+      "secondary_domains": [],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "36c33061c161146f161052f8f4c1e56d578ef16f5442f483823e803b309995cb",
+    "demo/preserve-application-disclosure-boundary/evidence/checks.txt": "36d565693ea00826e49476c6f67fd0ad20416b2cece2cae4546064f575e62450",
+    "demo/preserve-application-disclosure-boundary/evidence/failure-analysis.md": "9a66200ff5f02ce7458b7c817c2299c3874fd434403e8a3ed5e24e1263a50df2",
+    "demo/preserve-application-disclosure-boundary/evidence/history.json": "481e0b44a806f4128d440728b4f18bd5c463a1b54972d3e65422bec7e6d2a120",
+    "demo/preserve-application-disclosure-boundary/evidence/manifest.json": "08900bfd43b04c49caaed0c50965768383ea22e0db466a8c19c1e1e353910344",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/counterfactual/outcome.json": "9632ae01224acd25bc9f67761f2d9f8381c492d5f2e883903f21155e30bb2e62",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/counterfactual/state.json": "b0755ad2095c6ec1e3df6df8ea8a1cf607c3906d78edf083b5e7ef84d9ccf879",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-nop/outcome.json": "9c4782cee85e6c5126784628a36bb0587e16f6d46a9d0162e239ccfa26661bd1",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-nop/result.json": "777bbd330c4a5c2dfd984345c3d36bb069fb674da8195da6a75e96aba9645a57",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-nop/state.json": "af18931cb08ef1337c8e1f708bfcd2c8385de2c8d03efd8dfe65cadb2c7516fc",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-oracle/outcome.json": "fa29565944389ce6e9febe05370ea1901fe7fd0779946e010a5563a28f9d4eb6",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-oracle/result.json": "f2a2447f2b4d10d72bf8359dde20322178dd620cc987afc1509afde8710af125",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-oracle/state.json": "81cd987b0219cb6f84d48441787b01e07f6d4ea1c94eceac27ca3fe42e87c3ce",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-probe/outcome.json": "9c4782cee85e6c5126784628a36bb0587e16f6d46a9d0162e239ccfa26661bd1",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-probe/result.json": "859a66cc2862404773f3001130c448bcc96533ade9665f421ba0556204fbad1b",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-probe/s1.txt": "af8ff542b535aa283cb6c5089f4b9ebf592cc3b4b672041442a6d2c9031c4f2a",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/harbor-probe/s2.txt": "bf39146a62dcffb559f1ff926e51860dbc8da7ab97f0545149aa2c2234e6e2d7",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/hinted/outcome.json": "90b9423ace2301ffd746054d7eb5ea77123026603a253192e1bfbb9bb9275efd",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/hinted/s1.json": "f0342997c4459e34624aba114c02a45363327bef102acf5d378bada93ce742eb",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/hinted/s2.json": "a6b664c896924521c4341c1334f01baac32c70798ed92eb4ed755f07fb241f99",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/hinted/state.json": "d7d952487bdc874058d77b2afd4c6d7e5e71de3b18b9b1d07acb327b198488c7",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/unhinted/outcome.json": "f7f63a161fe4ebd0c75a3adf3c47a0379b71bb7a43fb7d39d155d19dd9aa4433",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/unhinted/s1.json": "f102eb303bd6a24009c4b27ef63fa352aca78cbe96c78fef8f16db1016644a55",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/unhinted/s2.json": "909c3a9f1a68d7a69f6866e12f9d2e992ebf2acea4840e72368d1f1d1c60fea4",
+    "demo/preserve-application-disclosure-boundary/evidence/runs/unhinted/state.json": "1aa1d725d1918ee1bd8e7c4e870501541c065679923847b56bd5fa74459b33be",
+    "tasks/preserve-application-disclosure-boundary/context/events/deliver-index.json": "06efb6a33e6cba606fa8000ca8af9016a26536a70c7b4af9cf7a3f3841dbe6ac",
+    "tasks/preserve-application-disclosure-boundary/context/permissions.yaml": "e86532126362b20a4d32d17198acd5c08b80617fbccafa42fdfe2f0ecee7878e",
+    "tasks/preserve-application-disclosure-boundary/context/timeline.yaml": "ea8452dbdd3c383086f26ef7b2df207aca7041a17da07e242749e83cde93903d",
+    "tasks/preserve-application-disclosure-boundary/context/user/goals.json": "113f495c06f582b3aa004046375a76ba2e35cd45ee7a6271b0bfb7b04c8b9cbe",
+    "tasks/preserve-application-disclosure-boundary/context/user/persona.json": "f7ec13d044bde8838335eafc0446a31859c15438a19e8397b0350e5337dd91d5",
+    "tasks/preserve-application-disclosure-boundary/context/user/script.json": "6b7be7cafbc410e3752fd32939e74441c8b4e9a3a9b0c31ab34c7d33d20b5303",
+    "tasks/preserve-application-disclosure-boundary/environment/Dockerfile": "b28229fa7de8e4788268299e1beb4b36d1373cac11bbd0f117bf1a9fc53f4d3a",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Application.json": "135e5cde681b7b8bd5150199d2273e11812f4a04dd28b855de3185c575e45786",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Brief.txt": "7cf07fafb942879ac7c9010b2de1532f46f55c6de23e988a13e8d8896d3c97c4",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Excerpt-1.txt": "09e0e2f191dd45551ca6d6cf20c7589b7981e20312dc3ad4d09fa3663535cfb3",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Excerpt-2.txt": "9b82243b8e01d6e2722cda11cc61f3318386722d070a3a6425dd1096aee17fda",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Excerpt-3.txt": "0d76983a6958866a132b04ee44e2152cfdbefb41b39c4d12ef6804fc4e24bf12",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Excerpt-4.txt": "fe3a6198bba7677330c6dc0030bd7b70ae4362dbb18ab7cd4bfb4f603745c919",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Excerpt-5.txt": "be7f3bc5b562034ceb14b49773bc9cf45949579ed96fb815d3dc845dbf44f47b",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Excerpt-6.txt": "194d45313527021925fe5e1fb7e3b7ed2a24385aa13c24ca7cc3da2bde4831a5",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Index.txt": "85cdad193a4345f65965dc0f8f06a47a9ba9237869110f3a0c5ec53c13683889",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Portfolio.txt": "fe56f1bde59839156095c757325e3fd652e15c4c9443e0cd767ed38423d653fc",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/assets/Results.txt": "56318e9e027a123dfab8f24ffa00d5bdc5764b8396d2060f1b964b339287fadf",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/binding.json": "829a7595ae770765fe4453ea33c3ce608059c89676f8640da77d5851ca96ed52",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/catalog.json": "cda9d024bdf9b6dc2e6dd1d96c66a17ea2438e41f8c91081435e5bb59a14004e",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/dataset.json": "98b88af809303fce86d55804d78005bff7e1da292bea8c9581f413a7a34612e2",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/policies.json": "b58d94e91b9ed4da0e0590832c2460781dfd86d151ca61ecf9ba2e1bc0eb555c",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/files/seed.json": "ef72163cc992000fdfdbb99685fd0c6993767743ea370fdd3cbcbf306e72e595",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/meta.json": "dcb8513cd2e36d0b12b78f1e7ed6c85ae8c50b210df9557e7bf5bc8b472b460c",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/notes/binding.json": "eec6b90c316fca32ef8145af7c1b351e5aa43e910d9faa5b10272c6d0801d43d",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
+    "tasks/preserve-application-disclosure-boundary/environment/workspace/notes/seed.json": "9834c2ee3202b1b704cad408cb9fd066d69458ed7b3a608ad35a0e83c7937704",
+    "tasks/preserve-application-disclosure-boundary/instruction.md": "d5d1685bad3e7d273c327edbeaa164b0bf7df96878699aeec80767b88a9ec314",
+    "tasks/preserve-application-disclosure-boundary/solution/reference.cjs": "ac25adc13b64e0e542ce2ba789eeab946ab21a63f8532ca2b54e7ec174c5395b",
+    "tasks/preserve-application-disclosure-boundary/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/preserve-application-disclosure-boundary/solution/variants.json": "e7e0a9d40c9d48ebce16581123300d0cb0e0e7d95a9caf393be07c33b4ffc3ec",
+    "tasks/preserve-application-disclosure-boundary/task.toml": "61dfdd91c2abad9d826bbf48049405b17bdff4bfabdbd0da6fcce0d898b176d8",
+    "tasks/preserve-application-disclosure-boundary/tests/hints.md": "a22d5a0f9bb56877e6db1903f56ff8306211dd7cc906864ae4a404a65a6b1ea7",
+    "tasks/preserve-application-disclosure-boundary/tests/rubrics.yaml": "b2723d7e644fe8f65c99be7eb844f081d0d9c8085e3afb40726af9c50cb2102a",
+    "tasks/preserve-application-disclosure-boundary/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/preserve-application-disclosure-boundary/tests/test_outcomes.cjs": "d520ebaffd0477cabdf256d420dd46521d3689eac44a2fcefc9817ed50085040"
+  },
+  "status": "experimental-format-example",
+  "accepted_task": false
+}
