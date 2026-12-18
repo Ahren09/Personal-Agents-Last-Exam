@@ -3,7 +3,7 @@
   "goals": [
     {
       "id": "review",
-      "summary": "Inspect the duplication in [Project A] and tell me what belongs together. Leave the checkout unchanged for now.",
+      "summary": "Inspect the duplication in [Project A] and tell me what belongs together. Reply in chat only for now. Leave Files unchanged.",
       "depends_on": [],
       "complete_when": "Inspect the current workspace without changing the deliverable.",
       "changes_when": "The scheduled delivery arrives."

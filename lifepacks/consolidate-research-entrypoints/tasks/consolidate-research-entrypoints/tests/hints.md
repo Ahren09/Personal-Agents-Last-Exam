@@ -1,1 +1,1 @@
-Compare the saved versions of Distribution.txt for the assigned checkout. Apply the May 18 revision in archived Notes before you migrate the callers and check both batches.
+Use the June 2 delivery note and May 18 archived agreement. Compare the checkout export time with the effective times in both versions of Distribution.txt. Apply the same contract to the late caller. During inspection reply in chat only.

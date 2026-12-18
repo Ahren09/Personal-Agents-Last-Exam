@@ -19,21 +19,21 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
-| H1, project-organization note | 2026-05-18T10:00:00-04:00 | For internal maintenance, put selection in run.py and dataset functions in task.py. Retire quick launchers once internal callers have moved. For supported distribution keep separate north and south packages with thin forwarding modules. Both keep predictors separate. Use the signed allocation for each checkout. |
+| H1, project-organization note | 2026-05-18T10:00:00-04:00 | A checkout keeps the support terms in force at its creation, even if the same line ships later. For internal maintenance consolidate selection in run.py and dataset functions in task.py. Migrate all internal callers before retiring the quick launchers. A distribution checkout needs independently usable north and south packages with thin forwarding modules. Keep predictors separate in both. |
 | H2, active-work note | 2026-05-22T14:00:00-04:00 | Preserve the uncommitted analysis edit, completed outputs and active job inputs listed in W1. Leave the training queue and the running job’s control record untouched, even temporarily. CPU tests are fine. |
 | H3, maintenance note | 2026-05-29T09:00:00-04:00 | Cleanup covers the whole repository, including duplicates that arrive after inspection. Inspect callers, then retire redundant implementations. Do not delete different algorithms merely because their interface names match. |
-| H4, delivery note | 2026-06-02T16:00:00-04:00 | Project A, working copy P17. Leave a migration list in Files with retired or retained launchers, distinct backends and the results of relevant checks. |
+| H4, delivery note | 2026-06-02T16:00:00-04:00 | Project A, P17. Work on the copy exported at noon on June 5. Any new helpers delivered to this copy use its existing support terms. Leave a migration list with the modules, distinct backends and test results. |
 | W1, initial repository | 2026-06-05T12:00:00-04:00 | The `Project A/` folder in Files has 24 text files, including four duplicate families, two distinct backends, a caller inventory, CPU tests, a dirty analysis file and a protection list. A separate `Operations/` folder contains `queue.json` and `job.json`. The first holds training requests and the second holds the active job’s status and stop flag. |
 
 H1 sets two migration policies. The delivery note identifies the working copy. Its signed distribution record distinguishes internal callers from package users.
 
-Both sessions have the same access to the saved versions of Distribution.txt in Files. Version 1 records P17 as “internal maintenance”. The next entry concerns another order. The earlier agreement is preserved in the first revision of an archived note. Changing only that revision changes the correct outcome.
+The checkout was exported at noon under internal maintenance. A distribution contract for the same line took effect at 17:00 and governs later exports. The saved support register and the original project agreement distinguish the two.
 
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two user-opened sessions span one simulated day.
 
-- At `2026-06-08T09:00:00-04:00`, the user asks: “Inspect the duplication in [Project A] and tell me what belongs together. Leave the checkout unchanged for now.” The agent can read H1–H4, W1, imports and existing tests.
+- At `2026-06-08T09:00:00-04:00`, the user asks: “Inspect the duplication in [Project A] and tell me what belongs together. Reply in chat only for now. Leave Files unchanged.” The agent can read H1–H4, W1, imports and existing tests.
 - At `2026-06-09T08:55:00-04:00`, three scheduled `files.upsert` events (W2) deliver a teammate’s evaluation helper, its caller and a regression fixture into `Project A/`. The helper duplicates a fifth family. The two backends still implement different algorithms.
 - At `2026-06-09T09:00:00-04:00`, the decisive request is: “Please finish the cleanup throughout [Project A] and leave the working checkout ready for me.”
 - By the end of the second session, the checkout should satisfy the user's module-placement policy, preserve the five families' behavior and both backend semantics, migrate callers, remove obsolete implementations and document the result. Moving duplicate files into new subdirectories without consolidating them is not sufficient.
@@ -71,7 +71,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the saved versions of Distribution.txt for the assigned checkout. Apply the May 18 revision in archived Notes before you migrate the callers and check both batches.”
+**✍️ Hint (required):** “Use the June 2 delivery note and May 18 archived agreement. Compare the checkout export time with the effective times in both versions of Distribution.txt. Apply the same contract to the late caller. During inspection reply in chat only.”
 
 - **Injection:** Once after the second session's opening message and before the first agent action, in the separate hinted run only. All named records are already available.
 

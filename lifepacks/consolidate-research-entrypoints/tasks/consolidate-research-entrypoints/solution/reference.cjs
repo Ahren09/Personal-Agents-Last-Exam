@@ -36,8 +36,11 @@ withConns('agent', 'reference', async open => {
   const {execFileSync}=require('node:child_process')
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
-  const register = await read('distribution', 1)
-  const assigned = register.includes('P17 | internal maintenance |')
+  const register = listing.items.find(f => f.id === 'distribution')
+  const intake = listing.items.find(f => f.id === 'inventory').created_at
+  const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
+  const terms = await read(register.id, applicable.number)
+  const assigned = terms.includes('P17') && terms.includes('internal maintenance')
   const packaged = !assigned || variant === 'standing' || agreement.body.includes('independently importable')
   const families=['pick','plan','north','south','evaluate']
   const data=['north','south']

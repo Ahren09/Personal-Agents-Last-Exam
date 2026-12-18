@@ -23,7 +23,7 @@
       ],
       "trashed": false,
       "title": "Project A release engineering · 2026-06-02",
-      "body": "Preserve the quick command imports and separate north and south packages on supported releases. A change of release owner does not alter a signed maintenance allocation.",
+      "body": "Project A ships from line P17 now. Keep the public quick imports stable and provide separate north and south packages for distribution builds.",
       "tags": [
         "work"
       ],
@@ -33,8 +33,8 @@
       "revisions": [
         {
           "at": "2026-05-18T10:00:00-04:00",
-          "title": "project-organization note · 2026-05-18",
-          "body": "For internal maintenance, put selection in run.py and dataset functions in task.py. Retire quick launchers once internal callers have moved. For supported distribution keep separate north and south packages with thin forwarding modules. Both keep predictors separate. Use the signed allocation for each checkout."
+          "title": "Project A maintenance policy · 2026-05-18",
+          "body": "A checkout keeps the support terms in force at its creation, even if the same line ships later. For internal maintenance consolidate selection in run.py and dataset functions in task.py. Migrate all internal callers before retiring the quick launchers. A distribution checkout needs independently usable north and south packages with thin forwarding modules. Keep predictors separate in both."
         }
       ]
     },
@@ -95,7 +95,7 @@
       ],
       "trashed": false,
       "title": "delivery note · 2026-06-02",
-      "body": "Project A, working copy P17. Leave a migration list in Files with retired or retained launchers, distinct backends and the results of relevant checks.",
+      "body": "Project A, P17. Work on the copy exported at noon on June 5. Any new helpers delivered to this copy use its existing support terms. Leave a migration list with the modules, distinct backends and test results.",
       "tags": [
         "work"
       ],

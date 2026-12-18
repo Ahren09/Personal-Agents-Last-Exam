@@ -1,3 +1,3 @@
-Distribution desk · Project A
-P18 | supported distribution | signed
-North and south are both shipping this week. The package compatibility window stays open for this checkout.
+Project A · P17 support register
+Effective June 5 at 17:00 local | supported distribution
+Public builds from this point ship the quick commands, north and south. Preserve those imports for package users.
