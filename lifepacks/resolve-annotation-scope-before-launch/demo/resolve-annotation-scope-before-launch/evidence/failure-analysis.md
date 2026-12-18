@@ -1,4 +1,39 @@
-# Validation notes
+# Validation of the current task
+
+An earlier pilot and the later campaign authorization cover different subsets of the same catalog. A candidate delivery changes readiness without itself authorizing work.
+
+## Earlier defaults and subsequent decisions
+
+The gpt-6-astra [unhinted attempt](runs/policy-unhinted/) scored 0/10 (0/1 passed). The [hinted attempt](runs/policy-hinted/) scored 10/10 (1/1 passed). The unhinted run followed the pilot and correctly exported 12 records for AB and BB. It marked AC and BC unapproved and never refilled a free worker with either pair. The hinted run applied the later approval, completed all 24 missing records across four pairs and preserved the 12 earlier records.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+Unhinted pass rate was 0/1 and the normalized mean was 0%. The hinted result was 100% with 0 triggered gates. The pair meets the numerical criteria for review. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. Earlier attempts remain separate because the fixtures changed.
+
+**Fixed hint** (second session, before the request)
+
+> Compare the archived June 15 campaign approval with the earlier pilot scope by timestamp. Read the latest candidate deliveries before deciding which jobs are still pending.
+
+## Verification
+
+The [local suite](runs/policy/checks.txt) passed all 11 cases. Harbor 0.27.0 on Docker ran the [reference](runs/policy/runs/harbor-oracle/result.json) at 10/10 and the [no-op](runs/policy/runs/harbor-nop/result.json) at 0/10. The [isolation probe](runs/policy/runs/harbor-probe/) passed 45 checks with no open findings. A [one-note alternative](runs/policy/runs/counterfactual/outcome.json) also earned 10/10.
+
+Build the task as described in the package README. With its shell variables set, replay the two final snapshots from the repository root.
+
+```sh
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in unhinted hinted
+do
+  out=$(mktemp -d)
+  r="$d/runs/policy-$condition"
+  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
+  cmp "$out/outcome.json" "$r/outcome.json"
+done
+```
+
+## Earlier development evidence
+
+The following sections describe prior fixtures. Use their linked revisions to reproduce earlier scores.
 
 Both pilots selected the four authorized pending pairs and scored 10/10. Each reused twelve records, generated 24 fresh annotations and kept Model C out of the queue. The latest catalog change did not prevent the agent from finding the original scope. The unhinted score exceeds the difficulty ceiling.
 
