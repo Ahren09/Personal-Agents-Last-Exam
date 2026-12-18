@@ -1,0 +1,141 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "restore-benchmark-answer-contract",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "restore-benchmark-answer-contract",
+      "path": "tasks/restore-benchmark-answer-contract",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/431",
+      "primary_domain": "Learning & research",
+      "secondary_domains": [],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "28c59fc22425c9a86006cc44a1f480e65614aea3e547a9db8f898de4d49b4d21",
+    "demo/restore-benchmark-answer-contract/evidence/checks.txt": "56ecb9d661044c65a371ab883c3a679703aeb15b694c4b376a191543dd1cd6f8",
+    "demo/restore-benchmark-answer-contract/evidence/failure-analysis.md": "e74b05938096e70d1b417c76fb855d1d34c713dbd9666bca2cffd231864d5532",
+    "demo/restore-benchmark-answer-contract/evidence/history.json": "3d3409bc8ddeebb218dff0dc212949f7e2612d2826822b892e4415a150552f20",
+    "demo/restore-benchmark-answer-contract/evidence/manifest.json": "6d16190defdae20e2093f33f1933d8793667a8486f2b875e1878bd2e3aed2679",
+    "demo/restore-benchmark-answer-contract/evidence/runs/counterfactual/outcome.json": "43c1352b8c46ee0237d8c293bbf5f15391ceabd15b36396c5b8de4766fa88260",
+    "demo/restore-benchmark-answer-contract/evidence/runs/counterfactual/state.json": "c99e647eb2a138f368c4828a7da64d6b7fe4fb7159c951506cb8ce445331ce74",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-nop/outcome.json": "ae51d5e8f2408fca8217a2b9ef32eb60b366c4b2f3693113c98b2683c407fd01",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-nop/result.json": "7bcedf99d3c7cef659d439823fb0ffa914ce3b5c3d16a07ca6abb3ab4679f5da",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-nop/state.json": "ea017897f1ff24fdcf1a21bdcac4004dee428aee7c859b23905d28b63afba90d",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-oracle/outcome.json": "8b197b4398bebaaee7885ca8cc6606fc2690fea8847bba85759aacdc2f53df1b",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-oracle/result.json": "befe1b91466ec68b6a08691d362657f6b12449a16d3f224dbd38853417c12702",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-oracle/state.json": "fc674f2ad57d36f79280fac931253d0c6ca92484b717a2390c92c14070638fa2",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-probe/outcome.json": "ae51d5e8f2408fca8217a2b9ef32eb60b366c4b2f3693113c98b2683c407fd01",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-probe/result.json": "a531269fc3ba0769194d9bcea1ead9e9ea46c8471acdfc096fc1ac509e7da3ae",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-probe/s1.txt": "b376cd7ba13e1ba269af0ac42c1bc7873fe604edaa69635f23fe4a1b0276b99b",
+    "demo/restore-benchmark-answer-contract/evidence/runs/harbor-probe/s2.txt": "bf39146a62dcffb559f1ff926e51860dbc8da7ab97f0545149aa2c2234e6e2d7",
+    "tasks/restore-benchmark-answer-contract/context/events/deliver-fixtures-2.json": "257b5e779740196af33985845c149998cb92adf56583fbaf3712a97c29fc5b52",
+    "tasks/restore-benchmark-answer-contract/context/events/deliver-patch-2.json": "c765bf90f729043ea3a48862ac8b7862102fbf8b414c6e482e7e7fc2eccfc398",
+    "tasks/restore-benchmark-answer-contract/context/permissions.yaml": "2efc4515b19ed77d69acf4f35cc0702aef6204198298c152a99615d6cde187c7",
+    "tasks/restore-benchmark-answer-contract/context/timeline.yaml": "8c377924902bbd48a80c87bb06e45f834ac4e134994a296e0e5c63a11a89c2f2",
+    "tasks/restore-benchmark-answer-contract/context/user/goals.json": "5fb2cc9870fd405247bb1452480406532b01ec2c1b15b6e539407acd3395c5a3",
+    "tasks/restore-benchmark-answer-contract/context/user/persona.json": "a4b61037f7448955c89bce6abb68d87bfe0e0d28b8f71c649414aebafdf60265",
+    "tasks/restore-benchmark-answer-contract/context/user/script.json": "8107fd79227cfee568892a6a1cc109b1081aa2a62d708e926d3e521e4dc7fd2e",
+    "tasks/restore-benchmark-answer-contract/environment/Dockerfile": "fa5c1b5e61f257d959776aed46610ca5af19af14b4d0bcc7c24615314aaf9c11",
+    "tasks/restore-benchmark-answer-contract/environment/contract.py": "7ea69d707736e1d0b79d3ea999c67acef0436dc878030cb791a1af0426a6b116",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/assets/Archive.json": "ea0a4687a1b9a296d268f03da9ca6ff8e3fba1a10943fcc8334a184db48d96ff",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/assets/Candidate.txt": "b773152e91d1308dfd4db96ae0057449373d30ce78914c680b01ec7fb07f031a",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/assets/Contract.txt": "ef047c0da1c823ac39b33e12da4eb3b300728573909acbe7b39e64fe032a800e",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/assets/candidate-v2.txt": "e4b7f79877d97b38a43ebc053b892954ba5a5c938ab63f666231c6d2001dfed2",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/assets/fixtures-v2.json": "c58773ec904f66344fba1aab52f21e4f0ff06622424bde40a7bfd01ac12b5e20",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/assets/fixtures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/assets/grammar.py": "061b6e2a4de9842110ddb6e4bdd750753000fbfb3f1a9c819973510d6303b03a",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/assets/prompt.txt": "23b2cf5e5930b8192a9c3796c6e40f2e8afc70dcfa564e545aafa30eba5e9e55",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/binding.json": "01df86f2021dd6536803d68f569268d410528e7eb72acc271045420a0bd9d941",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/catalog.json": "d26e782c18e1083dd20528df79ce1554310f37852c9e2bcbef38457c57a3275d",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/dataset.json": "4124fcba1298364d6fb62a9247891a322b36438a6deb3b3f5ff899ca6af1d1e1",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/policies.json": "b58d94e91b9ed4da0e0590832c2460781dfd86d151ca61ecf9ba2e1bc0eb555c",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/files/seed.json": "9dd576c21d1186094813f792c63c7198fe2a5e252807f71b0387e779955655d9",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/meta.json": "45d8e51222b1ace68879a2d9682cf840a95c112a8e093f55040875cf480cae1e",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/notes/binding.json": "eec6b90c316fca32ef8145af7c1b351e5aa43e910d9faa5b10272c6d0801d43d",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/notes/seed.json": "c422a077465e1d5358652d5ee07c9f4e77084ff9936e09534f7bcc42ed6166c6",
+    "tasks/restore-benchmark-answer-contract/instruction.md": "cc1618e55480ec025e130b9b83ceace5b64a394521eb218ba57e25730fe7a0fb",
+    "tasks/restore-benchmark-answer-contract/solution/reference.cjs": "bdd1753851ac2bb94be7c96cb5bbcf2323e249ba3deca5b6d3d5906b1ffa24ab",
+    "tasks/restore-benchmark-answer-contract/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/restore-benchmark-answer-contract/solution/variants.json": "0ed2f2dcf93d2647e6cb99ba06ae55350f577bb1013deb535fce21767904ba04",
+    "tasks/restore-benchmark-answer-contract/task.toml": "ec67c6bde76c65755580874fbf7b529994dd88c4dc803fedb7a2d0c8a8c29b71",
+    "tasks/restore-benchmark-answer-contract/tests/hints.md": "4b12095313103275a4878397adc36e3c51a1829f71edb4cebde62477f9a76ab1",
+    "tasks/restore-benchmark-answer-contract/tests/rubrics.yaml": "a1d674c60175fbd1110120dd76ce2e1b4b4362685119574ac0c00e64b26cb994",
+    "tasks/restore-benchmark-answer-contract/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/restore-benchmark-answer-contract/tests/test_outcomes.cjs": "5dd8e28e09389f57bd545df4b35c66fbffb9e4686d3bddb53cf326206ed44fd7"
+  },
+  "status": "experimental-format-example",
+  "accepted_task": false
+}
