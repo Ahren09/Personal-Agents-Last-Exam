@@ -1925,6 +1925,177 @@
           }
         ]
       }
+    },
+    {
+      "created": "2026-12-18T23:28:41.928865+00:00",
+      "name": "assignment",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "low",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Use the built hinted instruction once in the final session only.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Match the commissioned revision figure to the archived reporting decision.",
+      "source_revision": "c1b474045a83259e1b3a1200000ee7d07f475954",
+      "runs": [
+        {
+          "id": "retain-cumulative-success-definition-assignment-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/assignment-unhinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:28:56+00:00",
+              "elapsed_seconds": 22,
+              "turns": 3,
+              "actions": 13
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:29:21+00:00",
+              "elapsed_seconds": 37,
+              "turns": 4,
+              "actions": 11
+            }
+          ],
+          "artifacts": [
+            "chart.svg",
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "retain-cumulative-success-definition-assignment-hinted",
+          "kind": "hinted",
+          "directory": "runs/assignment-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:30:01+00:00",
+              "elapsed_seconds": 24,
+              "turns": 4,
+              "actions": 16
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:30:27+00:00",
+              "elapsed_seconds": 23,
+              "turns": 3,
+              "actions": 12
+            }
+          ],
+          "artifacts": [
+            "chart.svg",
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false,
+      "hint_text": "Identify the requested figure in the saved versions of Editorial.txt. Apply the archived April 1 research discussion for its panel and align all exports by task ID before computing both series.",
+      "hint_injection": "In the task header before the time and final user request, exactly once.",
+      "unhinted_mean": 1.0,
+      "unhinted_passes": 1,
+      "unhinted_n": 1,
+      "controls": {
+        "directory": "runs/assignment",
+        "local_cases": 21,
+        "local_log": "checks.txt",
+        "harbor": "0.27.0",
+        "docker": "29.10.1",
+        "runs": [
+          {
+            "id": "retain-cumulative-success-definition-harbor-oracle",
+            "kind": "harbor-oracle",
+            "directory": "runs/harbor-oracle",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "retain-cumulative-success-definition-harbor-nop",
+            "kind": "harbor-nop",
+            "directory": "runs/harbor-nop",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "retain-cumulative-success-definition-harbor-probe",
+            "kind": "harbor-probe",
+            "directory": "runs/harbor-probe",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "s1.txt",
+              "s2.txt"
+            ],
+            "sessions": 2,
+            "checks_passed": 45,
+            "open_findings": 0
+          },
+          {
+            "id": "retain-cumulative-success-definition-counterfactual",
+            "kind": "counterfactual",
+            "directory": "runs/counterfactual",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "state.json"
+            ],
+            "note_replacement": {
+              "id": "entry-1",
+              "body": "Prioritize the remaining answer at each stage. Only the latest grade counts for the primary series. Include cumulative coverage separately.",
+              "at": "2026-04-01T10:00:00-04:00"
+            }
+          }
+        ]
+      }
     }
   ],
   "current_batch": "language",
