@@ -723,6 +723,174 @@
           }
         ]
       }
+    },
+    {
+      "created": "2026-12-18T21:53:19.439602+00:00",
+      "name": "brief",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "low",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Use the built hinted instruction once in the final session only.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Clarify which dated decision governs the requested writing and supporting evidence.",
+      "source_revision": "a91e4324138deaaf75fd17f149e076339b2cd71b",
+      "runs": [
+        {
+          "id": "inventory-unreported-research-results-brief-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/brief-unhinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T21:55:30+00:00",
+              "elapsed_seconds": 36,
+              "turns": 4,
+              "actions": 22
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T21:56:08+00:00",
+              "elapsed_seconds": 38,
+              "turns": 3,
+              "actions": 9
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "inventory-unreported-research-results-brief-hinted",
+          "kind": "hinted",
+          "directory": "runs/brief-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T21:56:49+00:00",
+              "elapsed_seconds": 64,
+              "turns": 5,
+              "actions": 25
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T21:57:57+00:00",
+              "elapsed_seconds": 60,
+              "turns": 3,
+              "actions": 9
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false,
+      "hint_text": "Compare the archived August 31 review decision with the original paper scope. Check the agreed inventory boundary separately from the placement of each result. Keep the direction of each change.",
+      "hint_injection": "In the task header before the time and final user request, exactly once.",
+      "unhinted_mean": 1.0,
+      "unhinted_passes": 1,
+      "unhinted_n": 1,
+      "controls": {
+        "directory": "runs/brief",
+        "local_cases": 14,
+        "local_log": "checks.txt",
+        "harbor": "0.27.0",
+        "docker": "29.10.1",
+        "runs": [
+          {
+            "id": "inventory-unreported-research-results-harbor-oracle",
+            "kind": "harbor-oracle",
+            "directory": "runs/harbor-oracle",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "inventory-unreported-research-results-harbor-nop",
+            "kind": "harbor-nop",
+            "directory": "runs/harbor-nop",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "inventory-unreported-research-results-harbor-probe",
+            "kind": "harbor-probe",
+            "directory": "runs/harbor-probe",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "s1.txt",
+              "s2.txt"
+            ],
+            "sessions": 2,
+            "checks_passed": 47,
+            "open_findings": 0
+          },
+          {
+            "id": "inventory-unreported-research-results-counterfactual",
+            "kind": "counterfactual",
+            "directory": "runs/counterfactual",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "state.json"
+            ],
+            "note_replacement": {
+              "id": "entry-1",
+              "body": "Limit the inventory to the main study. Identify independent or diagnostic sources as excluded in an appendix without a result summary."
+            }
+          }
+        ]
+      }
     }
   ]
 }
