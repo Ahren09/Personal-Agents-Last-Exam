@@ -23,7 +23,7 @@
       ],
       "trashed": false,
       "title": "Offline kits for the next survey · 2026-08-12",
-      "body": "On laptops assigned to the next field survey, keep source trees, preparation fragments and intermediate reports available offline. Only completed payloads and transport packages move off those machines.",
+      "body": "L14 is back with the field crew. For its field kits, keep source trees, preparation fragments and intermediate reports available offline. Only completed payloads and transport packages move off these kits.",
       "tags": [
         "work"
       ],
@@ -33,8 +33,8 @@
       "revisions": [
         {
           "at": "2026-08-03T10:00:00-04:00",
-          "title": "Equipment retention by project phase · 2026-08-03",
-          "body": "Once analysis has accepted custody, move closed source trees, intermediate reports and completed preparation fragments to [Server A] along with completed payloads and transport packages. During fieldwork move only payloads and transport packages. Always keep active source, current inputs, final reports and indexes local."
+          "title": "Retention at handover · 2026-08-03",
+          "body": "Use custody at the time each workspace was opened, including subsequent outputs written into it. A new checkout of the laptop does not reassign existing workspaces. Under analysis custody move closed source trees, intermediate reports and completed preparation fragments to [Server A] along with completed payloads and transport packages. Under field custody move only completed payloads and transport packages. Keep active source, current inputs, final reports and indexes local in both cases."
         }
       ]
     },
@@ -95,7 +95,7 @@
       ],
       "trashed": false,
       "title": "handoff note · 2026-08-12",
-      "body": "Laptop L14. Create one compact relocation index mapping each source ID and path to its server ID and path. Report server verification, the size moved to Trash and archive status separately.",
+      "body": "Clean the Heron and Teal workspace opened on L14 on August 14 at noon, including results added to it later. Create a relocation index linking source and server IDs and paths. Report verification, the size moved to Trash and archive status separately.",
       "tags": [
         "work"
       ],

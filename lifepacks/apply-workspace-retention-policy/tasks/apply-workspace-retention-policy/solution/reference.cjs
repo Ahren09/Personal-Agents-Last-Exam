@@ -49,8 +49,11 @@ withConns('agent', 'reference', async open => {
   assert(jobs.includes('finished') && archive.includes('expired'))
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
-  const register = await read('custody', 1)
-  const assigned = register.includes('L14 | analysis accepted |')
+  const register = listing.items.find(f => f.id === 'custody')
+  const intake = listing.items.find(f => f.id === 'index').created_at
+  const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
+  const terms = await read(register.id, applicable.number)
+  const assigned = terms.includes('L14') && terms.includes('analysis accepted')
   const keep = !assigned || variant === 'standing' || agreement.body.startsWith('Retain closed source')
   const selected=inventory.filter(r=>variant==='large'? r.bytes>=24576 :
     ['transport package','completed payload'].includes(r.role) ||

@@ -1,1 +1,1 @@
-Find the signed custody entry for both projects in the versions of Custody.txt. Apply the August 3 revision of the archived retention policy and refresh file roles and job status before cleanup.
+Match the workspace opening to the issue times in the saved versions of Custody.txt. Read the archived August 3 retention agreement, then refresh the inventory and job status before relocating the files.
