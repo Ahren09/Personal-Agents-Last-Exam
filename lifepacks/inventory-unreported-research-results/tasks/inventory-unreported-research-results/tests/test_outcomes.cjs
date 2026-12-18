@@ -77,7 +77,8 @@ const counts = matrix.replace(/[+-]?\s*\d+(?:\.\d+)?\s*(?:%|percentage[- ]points
 const deltas = counts.match(/(?:[+-]\s*\d+|(?<![\d.])0\b)/g)?.map(v=>Number(v.replace(/\s/g,'')))||[]
 const denominator = /\b20\b/
 const signs = deltas.join(',')==='3,0,-2,1' && denominator.test(matrix)
-const movement = diag.replace(/(\d+)\s*\/\s*20\b/g,'$1')
+const movement = diag.replace(/\b(correct|incorrect|wrong)-to-(correct|incorrect|wrong)\b/g,'$1 to $2')
+  .replace(/(\d+)\s*\/\s*20\b/g,'$1')
   .replace(/\s+(?:changed |moved |went )?from /g,' ')
 const transitions = denominator.test(diag) && contains(movement,[
   /\b(?:2|two)\s+(?:regress|loss|correct\s*(?:to|→|->)\s*(?:incorrect|wrong)|success.to.fail)/,

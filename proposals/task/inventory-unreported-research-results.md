@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 The archived scope decision applies to the requested inventory. The manuscript index and active handoff describe current paper coverage. Source labels alone do not decide what belongs in this inventory.
 
-The morning paper review note describes a narrower inventory. The later discussion expands coverage to the independent work while keeping manuscript placement separate.
+The paper review starts with a main-study inventory. The later review decides what the separate inventory should cover, independently of placement in the draft.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the two August 31 decisions in Notes, including archived discussions. Check the scope of the later inventory request before matching the report files to the paper.”
+**✍️ Hint (required):** “Compare the archived August 31 review decision with the original paper scope. Check the agreed inventory boundary separately from the placement of each result. Keep the direction of each change.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

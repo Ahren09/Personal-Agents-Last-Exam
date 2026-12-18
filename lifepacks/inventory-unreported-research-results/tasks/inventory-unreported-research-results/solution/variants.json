@@ -17,6 +17,14 @@
       }
     },
     {
+      "id": "hyphenated",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "annotated",
       "expect": {
         "score": 10,

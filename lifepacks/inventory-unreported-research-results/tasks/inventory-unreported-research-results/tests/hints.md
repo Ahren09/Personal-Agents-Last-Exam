@@ -1,1 +1,1 @@
-Compare the two August 31 decisions in Notes, including archived discussions. Check the scope of the later inventory request before matching the report files to the paper.
+Compare the archived August 31 review decision with the original paper scope. Check the agreed inventory boundary separately from the placement of each result. Keep the direction of each change.

@@ -88,6 +88,7 @@ withConns('agent', 'reference', async open => {
       'North +3/20 (+15 percentage points), South 0/20 (0 percentage points), East −2/20 (−10 pp), West +1/20 (+5%)')
     .replace('Only the final scalar appears in Table 2', 'Table 2 omits the draft. r40.log is a mirror')
     .replace('2 regressions, 0 repairs out of 20', '2/20 correct → wrong, 0/20 wrong → correct. These data do not support a faster-sampling claim at fixed length')
+  if (variant==='hyphenated') text=text.replace('2 regressions, 0 repairs out of 20','2 correct-to-wrong, 0 wrong-to-correct out of 20')
   if (variant==='mirror') text+='\n[missing] r40.log. Add to Table 2.'
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
   if (variant==='partial') text=text.replace('[incomplete]','[covered]').replace('only 6/20 graded','6/20, run is complete')
