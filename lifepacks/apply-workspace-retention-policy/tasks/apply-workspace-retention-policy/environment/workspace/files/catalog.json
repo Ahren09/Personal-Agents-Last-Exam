@@ -1865,8 +1865,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 232,
-        "sha256": "e83b6e75b3916364ad42a8703cf3c74272da49f58ee6b13cd2a382b1ddc45cfa"
+        "bytes": 227,
+        "sha256": "36d6ca212782438fbd94e5a9d775fa2558b602765ca425ec30e40677ebebe8b5"
       },
       "provenance": {
         "dataset_id": "apply-workspace-retention-policy-files",
@@ -1914,6 +1914,53 @@
       "integrity": {
         "bytes": 190,
         "sha256": "51a7cd5b4a8e4b736360fc87216e0a1c8b3463608b9cf87292c32e29360285f2"
+      },
+      "provenance": {
+        "dataset_id": "apply-workspace-retention-policy-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "delivery-signature",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "job"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/delivery-signature.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 210,
+        "sha256": "22aab36e2e351fa14a20f49f53770c321375a8a8ff0ca6923ba2fd1f4839e1c6"
       },
       "provenance": {
         "dataset_id": "apply-workspace-retention-policy-files",

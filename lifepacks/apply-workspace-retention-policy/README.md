@@ -4,7 +4,7 @@ The final handoff must reflect the six late arrivals and the expired archive aut
 
 The workspace, people and records are synthetic. See [history](demo/apply-workspace-retention-policy/evidence/history.json) for the local dates before the first request. The count excludes the rollout and scheduled deliveries. [Validation notes](demo/apply-workspace-retention-policy/evidence/failure-analysis.md) describe what the controls and any pilot runs measure.
 
-Both projects share one workspace. The original job sheet dates its opening during a temporary transfer to analysis. The field team has custody before and after. H1 also covers the later preparation fragments. All three versions of `Custody.txt` are available through Files.
+The equipment window reserves the workspace. W2 brings the signed transfer for both projects and the final job status in two versions of the same job sheet. H1 governs retention after transfer. All three versions of `Custody.txt` are available through Files.
 
 ## Reproduce from the repository root
 

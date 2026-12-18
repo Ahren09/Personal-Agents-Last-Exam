@@ -1,1 +1,1 @@
-Check the workspace opening stamp in the original Jobs.txt and the entire custody history, including the intervening issue of Custody.txt. Apply the archived August 3 rule to both projects, then refresh jobs and roles.
+Use the August 3 archived retention agreement. Match the original opening to the equipment register and inspect the intermediate Jobs.txt handoff as well as the current job state. Refresh the file roles before relocation.
