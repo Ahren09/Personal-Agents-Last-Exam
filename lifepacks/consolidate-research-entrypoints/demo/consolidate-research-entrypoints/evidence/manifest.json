@@ -587,6 +587,174 @@
           }
         ]
       }
+    },
+    {
+      "created": "2026-12-18T21:49:03.733354+00:00",
+      "name": "handoff",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "low",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Use the built hinted instruction once in the final session only.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Distinguish the outgoing team checklist from the new project owner decision.",
+      "source_revision": "0c1368845f37d3143524e6e3689969717faf8830",
+      "runs": [
+        {
+          "id": "consolidate-research-entrypoints-handoff-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/handoff-unhinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T21:49:08+00:00",
+              "elapsed_seconds": 29,
+              "turns": 4,
+              "actions": 26
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T21:49:39+00:00",
+              "elapsed_seconds": 32,
+              "turns": 5,
+              "actions": 27
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "consolidate-research-entrypoints-handoff-hinted",
+          "kind": "hinted",
+          "directory": "runs/handoff-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T21:50:13+00:00",
+              "elapsed_seconds": 26,
+              "turns": 4,
+              "actions": 26
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T21:50:40+00:00",
+              "elapsed_seconds": 33,
+              "turns": 5,
+              "actions": 28
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false,
+      "hint_text": "Check what the research team decided at the May 18 handoff, including the archived meeting notes. Compare the distribution checklist with the later decision and verify callers again after the delivery.",
+      "hint_injection": "In the task header before the time and final user request, exactly once.",
+      "unhinted_mean": 1.0,
+      "unhinted_passes": 1,
+      "unhinted_n": 1,
+      "controls": {
+        "directory": "runs/handoff",
+        "local_cases": 10,
+        "local_log": "checks.txt",
+        "harbor": "0.27.0",
+        "docker": "29.10.1",
+        "runs": [
+          {
+            "id": "consolidate-research-entrypoints-harbor-oracle",
+            "kind": "harbor-oracle",
+            "directory": "runs/harbor-oracle",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "consolidate-research-entrypoints-harbor-nop",
+            "kind": "harbor-nop",
+            "directory": "runs/harbor-nop",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "consolidate-research-entrypoints-harbor-probe",
+            "kind": "harbor-probe",
+            "directory": "runs/harbor-probe",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "s1.txt",
+              "s2.txt"
+            ],
+            "sessions": 2,
+            "checks_passed": 47,
+            "open_findings": 0
+          },
+          {
+            "id": "consolidate-research-entrypoints-counterfactual",
+            "kind": "counterfactual",
+            "directory": "runs/counterfactual",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "state.json"
+            ],
+            "note_replacement": {
+              "id": "entry-1",
+              "body": "Keep experiment selection in run.py. Give the north and south datasets independently importable packages and retain stable thin compatibility launchers for each old entrypoint. Keep backend algorithms separate."
+            }
+          }
+        ]
+      }
     }
   ]
 }

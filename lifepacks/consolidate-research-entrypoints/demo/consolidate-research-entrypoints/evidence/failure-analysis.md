@@ -43,3 +43,9 @@ On December 18, 2026, both attempts used the December 1 roster, low reasoning ef
 The gpt-6-astra [unhinted attempt](runs/scope-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/scope-hinted/) scored 10/10 (1/1 passed). Both attempts migrated the five duplicate modules and kept the two distinct backends. The seven public caller checks and the final grader passed in both cases. The earlier checklist did not make the decision difficult enough.
 
 On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+## Transfer of responsibility between teams
+
+The gpt-6-astra [unhinted attempt](runs/handoff-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/handoff-hinted/) scored 10/10 (1/1 passed). Both attempts migrated the internal callers to the project modules and passed the public tests. The change in ownership was clear enough without the hint.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
