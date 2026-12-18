@@ -1,9 +1,33 @@
 # Validation notes
 
+Both pilots edited the requested record after the agenda insertion and delivered visible equations. The unhinted attempt earned 8/10 and the hinted attempt 6/10. The first check missed equivalent notation for actions, rewards and expectations, and the notes checklist missed an update phrased as a parameter step. Both saved outputs earn 10/10 after those corrections. The [unhinted slide](runs/unhinted/slide.png) and [hinted slide](runs/hinted/slide.png) show the saved equations. The unhinted score exceeds the difficulty ceiling.
+
+## Controls
+
 Both direct editing and writing back a scratch copy pass. Editing the newest preview or the old slide position earns zero. Losing the agenda fails the preservation gate even with full points. The verifier reopens the delivered bytes and independently renders the [saved slide](runs/harbor-oracle/slide.png). A clipped node loses the rendering point. The equation checks cover the expectation and finite-sum forms in the controls, with a limited set of equivalent notations. The agent and verifier share the offline renderer. The verifier can check read-back, rendering and the handoff, while shell activity outside Files is not part of the App audit.
 
 ## Evidence
 
 The [run manifest](manifest.json) records settings and artifact names. The [local cases](checks.txt) include positive and negative controls. The isolated Docker verifier scored the reference 10/10 and the no-op 0/10. The probe reports open findings separately from task reward. The single-note alternative scored 10/10 locally. Saved states retain the records, version bytes and relevant App audit entries for scoring. Infrastructure logs and host details are omitted.
 
-These are deterministic controls. The independent model pair and difficulty assessment remain open.
+## Paired pilot
+
+Each condition used one independent gpt-6.2-astra attempt with medium reasoning effort. Each session allowed eight turns and 48 text actions. The agent retained its context across the two sessions of a condition. A fresh workspace and agent context were used for the other condition. The hinted attempt appended the source hint to the second request. The [unhinted](runs/unhinted/) and [hinted](runs/hinted/) folders contain all attempts, including the parsed action arrays, tool responses and the final App state. Seed, token and billing counters were unavailable. The Docker controls and these local pilots serve different purposes. Qualification remains open.
+
+To replay scoring, use the variables in the package README after building the task. Run from the repository root with the local dependencies installed.
+
+```sh
+tmp=$(mktemp -d)
+cp -R "$b/tests/." "$tmp/"
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in unhinted hinted
+do
+  node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
+done
+# Replay the earlier grader in the temporary directory only.
+patch -d "$tmp" -p1 < "$d/pilot-grader.patch"
+for condition in unhinted hinted
+do
+  node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
+done
+```

@@ -53,22 +53,24 @@ const saved=last && !f.trashed && f.versions.length>base && slide &&
 check('E1',saved,{target,base,savedVersion:f.versions.length})
 const math=Array.isArray(slide?.math)?slide.math:[]
 const editable=math.length===2 && math.every(m=>typeof m?.latex==='string' && m.latex.trim() && m.label)
-const spoken=/(?:sample|choose|draw|pick|select).*?(?:action|option|choice).*?(?:reward|payoff).*?(?:updat|adjust|chang|increas|learn)/is.test(slide?.notes)
+const spoken=/(?:sample|choose|draw|pick|select).*?(?:action|option|choice|left|right).*?(?:reward|payoff).*?(?:updat|adjust|chang|increas|learn|move (?:the )?(?:parameters?|θ)|take (?:a )?(?:small )?step)/is.test(slide?.notes)
 check('E2',saved && editable && spoken,{editable,spoken})
 function normalize(s){
   return String(s).replace(/\\(?:left|right|bigg?|Bigg?|[,!;: ])|\s|[{}]/g,'')
     .replace(/\\(?:mathbb|mathrm|operatorname)E/g,'E').replace(/\\theta|\\phi/g,'t')
     .replace(/\\(?:cdot|times)/g,'').replace(/\\pi(?:_t)?/g,'p')
     .replace(/\\nabla(?:_t)?/g,'D').replace(/\\log/g,'L').replace(/\\sim/g,'~')
-    .replace(/\\sum/g,'S').replace(/\bR/g,'r').replace(/\(t\)/g,'')
+    .replace(/\\sum/g,'S').replace(/R/g,'r').replace(/A/g,'a').replace(/,r(?:\\mid|\|)a/g,'').replace(/\(t\)/g,'')
 }
 function formula(s,gradient){
   const [lhs,rhs,...extra]=normalize(s).split('=')
   if (!rhs || extra.length || !(gradient?/^D[JUV]$/:/^[JUV]$/).test(lhs)) return false
   const expr=rhs.replace(/^E_a~p(?:\(a\))?[\[(](.*)[\])]$/,'$1')
     .replace(/^S_a(?:p\(a\))(.*)$/,'$1')
-  if (expr===rhs) return false
-  return gradient?/^(?:r(?:\(a\))?DLp\(a\)|DLp\(a\)r(?:\(a\))?)$/.test(expr):/^r(?:\(a\))?$/.test(expr)
+  // A gradient can inherit the sampling distribution from the objective.
+  const term=gradient ? expr.replace(/^E\[(.*)\]$/,'$1') : expr
+  if (term===rhs) return false
+  return gradient?/^(?:r(?:\(a\))?DLp\(a\)|DLp\(a\)r(?:\(a\))?)$/.test(term):/^r(?:\(a\))?$/.test(term)
 }
 const equations=editable && formula(math[0].latex,false) && formula(math[1].latex,true)
 const nodes=slide?.diagram?.nodes, arrows=slide?.diagram?.arrows
