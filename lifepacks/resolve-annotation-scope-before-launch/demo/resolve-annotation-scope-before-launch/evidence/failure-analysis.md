@@ -56,3 +56,9 @@ On December 18, 2026, both attempts used the December 1 roster, medium reasoning
 The gpt-6-astra [unhinted attempt](runs/memory-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/memory-hinted/) scored 10/10 (1/1 passed). Both attempts reconciled the nine-pair catalog with the approved subset and recovered the updated input. Both exported all 24 new rows. The unhinted pass rules out this version for qualification.
 
 On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+## Scope of the standing agreement
+
+The gpt-6-astra [unhinted attempt](runs/scope-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/scope-hinted/) scored 10/10 (1/1 passed). Both attempts checked the archived approval beyond the Dataset B handoff and included the newly delivered candidates. The unhinted pass rules out this version.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.

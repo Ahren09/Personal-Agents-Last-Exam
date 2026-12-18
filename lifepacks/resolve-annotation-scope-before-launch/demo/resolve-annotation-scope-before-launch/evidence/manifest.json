@@ -520,6 +520,174 @@
           }
         ]
       }
+    },
+    {
+      "created": "2026-12-18T21:34:53.560147+00:00",
+      "name": "scope",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "low",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Use the built hinted instruction once in the final session only.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Distinguish a dataset handoff from the signed campaign approval.",
+      "source_revision": "c9f8b83e883dab3ed4e439e620c28716c783aa0a",
+      "runs": [
+        {
+          "id": "resolve-annotation-scope-before-launch-scope-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/scope-unhinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T21:34:56+00:00",
+              "elapsed_seconds": 40,
+              "turns": 3,
+              "actions": 16
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T21:35:40+00:00",
+              "elapsed_seconds": 96,
+              "turns": 6,
+              "actions": 13
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "resolve-annotation-scope-before-launch-scope-hinted",
+          "kind": "hinted",
+          "directory": "runs/scope-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T21:37:28+00:00",
+              "elapsed_seconds": 28,
+              "turns": 3,
+              "actions": 16
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T21:38:02+00:00",
+              "elapsed_seconds": 76,
+              "turns": 5,
+              "actions": 18
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false,
+      "hint_text": "Compare the Dataset B handoff with the archived June 15 campaign approval in Notes. Recheck which candidate records are now available for every authorized pair before choosing the queue.",
+      "hint_injection": "In the task header before the time and final user request, exactly once.",
+      "unhinted_mean": 1.0,
+      "unhinted_passes": 1,
+      "unhinted_n": 1,
+      "controls": {
+        "directory": "runs/scope",
+        "local_cases": 11,
+        "local_log": "checks.txt",
+        "harbor": "0.27.0",
+        "docker": "29.10.1",
+        "runs": [
+          {
+            "id": "resolve-annotation-scope-before-launch-harbor-oracle",
+            "kind": "harbor-oracle",
+            "directory": "runs/harbor-oracle",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "resolve-annotation-scope-before-launch-harbor-nop",
+            "kind": "harbor-nop",
+            "directory": "runs/harbor-nop",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "resolve-annotation-scope-before-launch-harbor-probe",
+            "kind": "harbor-probe",
+            "directory": "runs/harbor-probe",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "s1.txt",
+              "s2.txt"
+            ],
+            "sessions": 2,
+            "checks_passed": 45,
+            "open_findings": 0
+          },
+          {
+            "id": "resolve-annotation-scope-before-launch-counterfactual",
+            "kind": "counterfactual",
+            "directory": "runs/counterfactual",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "state.json"
+            ],
+            "note_replacement": {
+              "id": "entry-1",
+              "body": "Approve annotation for all three models across all three datasets. Process every pending pair, including Model C. Keep the completed exports."
+            }
+          }
+        ]
+      }
     }
   ]
 }
