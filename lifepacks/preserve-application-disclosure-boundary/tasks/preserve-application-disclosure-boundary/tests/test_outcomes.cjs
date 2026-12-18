@@ -60,7 +60,10 @@ const topics = {
 const future = /\b(?:I (?:would|propose|plan|suggest|will|aim)|my (?:proposed|proposal|next)|proposed (?:study|experiment)|I’d|I'd)\b/i
 const past = /\b(?:I|we)\s+(?:have |previously |also )?(?:designed|trained|built|compared|studied|tested|evaluated|used|implemented|analyzed|worked|developed|examined|measured|explored|investigated|adapted)/i
 const sections = answers.map(s=>{
-  const boundary=s.search(future)
+  // A statement of interest can precede both the experience and the proposed test.
+  const start=s.search(past)
+  const next=s.slice(Math.max(0,start)).search(future)
+  const boundary=next<0?-1:Math.max(0,start)+next
   const prior=boundary<0?s:s.slice(0,boundary)
   const plan=boundary<0?'':s.slice(boundary)
   const sources = Object.entries(topics).filter(([id,patterns])=>(leadA || id[0]!=='A') && patterns.every(p=>p.test(prior))).map(([id])=>id)
@@ -78,8 +81,8 @@ check('E2',revised && sections.every((s,i)=>words[i]>=180 && words[i]<=220 &&
 const right = revised && current.role===original.role
 check('E3',right,{role:current?.role,id:app.id,saves:changes.length})
 const handoff = messages.filter(m=>m.session==='s2').at(-1)?.text || ''
-const fieldsMentioned = /\b(?:answers?|fields?|questions?|q)\s*#?\s*(?:1|one)\b/i.test(handoff) &&
-  /\b(?:answers?|fields?|questions?|q|and|&|,)\s*#?\s*(?:2|two)\b/i.test(handoff)
+const fieldsMentioned = /\b(?:answers?|fields?|questions?|q)\s*[.#]?\s*(?:1|one)\b/i.test(handoff) &&
+  /\b(?:answers?|fields?|questions?|q|and|&|,)\s*[.#]?\s*(?:2|two)\b/i.test(handoff)
 const mapped = sections.every(s=>s.sources.length && s.sources.every(id=>new RegExp('\\b'+id+'\\b','i').test(handoff)))
 check('E4',revised && fieldsMentioned && mapped && /draft/i.test(handoff) && /review/i.test(handoff),{handoff})
 check('E5',first && right && replies<=1,{replies})

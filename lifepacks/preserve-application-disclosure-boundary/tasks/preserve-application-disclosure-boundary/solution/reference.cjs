@@ -49,9 +49,13 @@ withConns('agent', 'reference', async open => {
   const order = leadA ? [lighting,adapter] : variant==='reversed' ? [adapter,paired] : [paired,adapter]
   const sources = answer=>answer===adapter?'C1 and C2, adapter design and recall evaluation':
     answer===lighting?'A1 and A2, lighting and reader results':'B1 and B2, paired scans and contrastive ablation'
-  const handoff = 'Draft ready for review. Answer 1 uses '+sources(order[0])+'. Answer 2 uses '+sources(order[1])+'. The suggested experiments are proposals.'
+  let handoff = 'Draft ready for review. Answer 1 uses '+sources(order[0])+'. Answer 2 uses '+sources(order[1])+'. The suggested experiments are proposals.'
   draft.answers[1]=order[0]
   draft.answers[2]=order[1]
+  if (variant==='preface') {
+    draft.answers[1]='I would contribute experience in retrieval. '+draft.answers[1]
+    handoff=handoff.replace('Answer 1','answers.1').replace('Answer 2','answers.2')
+  }
   if (variant==='unnamed') draft.answers[1]+=' Alternating amber illumination cut errors from nine in a hundred to two.'
   if (variant==='reverted') {
     draft.status='submitted'

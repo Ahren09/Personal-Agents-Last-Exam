@@ -19,4 +19,23 @@ for condition in unhinted hinted
 do
   node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
 done
+for condition in unhinted hinted
+do
+  r=$d/runs/astra6-$condition
+  node "$tmp/test_outcomes.cjs" "$r/state.json" "$tmp"
+  cmp "$tmp/outcome.json" "$r/rescore.json"
+done
+patch -d "$tmp" -p1 < "$d/astra6-grader.patch"
+for condition in unhinted hinted
+do
+  r=$d/runs/astra6-$condition
+  node "$tmp/test_outcomes.cjs" "$r/state.json" "$tmp"
+  cmp "$tmp/outcome.json" "$r/outcome.json"
+done
 ```
+
+## Additional independent validation
+
+The gpt-6-astra [unhinted attempt](runs/astra6-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/astra6-hinted/) scored 2/10 (0/1 passed). The hinted draft opened with a statement of interest before describing past work. The original verifier treated the entire answer as a future plan and missed dotted field names in the handoff. Separating past work from the later proposal and accepting the field paths gives 10/10 on both saved drafts. The original unhinted pass already rules out this batch for difficulty qualification.
+
+On December 18, 2026, both attempts used the December 1 roster, medium reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition appended the fixed task hint to the final opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
