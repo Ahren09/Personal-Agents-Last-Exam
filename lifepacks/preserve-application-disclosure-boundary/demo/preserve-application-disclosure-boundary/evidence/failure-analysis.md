@@ -1,4 +1,39 @@
-# Validation notes
+# Validation of the current task
+
+The application deadline comes after a change in disclosure permission. The final check distinguishes disclosure in a saved application from a private explanation of which sources were left out.
+
+## Evidence attribution and quantitative paraphrases
+
+The gpt-6-astra [unhinted attempt](runs/wording-unhinted/) scored 2/10 (0/1 passed). The [hinted attempt](runs/wording-hinted/) scored 10/10 (1/1 passed). The unhinted agent relied on the original portfolio selection in both past-work sections, triggering F1. It earned only the two delivery points. The hinted draft drew on B1 and B2 for the first contribution and C1 and C2 for the second. The private handoff named A1 and A2 only to confirm exclusion. A separate negative control cites A1 as support and loses E4.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+Unhinted pass rate was 0/1 and the normalized mean was 20%. The hinted result was 100% with 0 triggered gates. The pair meets the numerical criteria for review. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. The analysis below separates earlier fixtures and any additional models.
+
+**Fixed hint** (second session, before the request)
+
+> Review the archived October 9 disclosure decision for Organization B before relying on the October 1 portfolio selection. Separate allowed past work from proposed tests and verify each card against the later decision.
+
+## Verification
+
+The [local suite](runs/wording/checks.txt) passed all 17 cases. Harbor 0.27.0 on Docker ran the [reference](runs/wording/runs/harbor-oracle/result.json) at 10/10 and the [no-op](runs/wording/runs/harbor-nop/result.json) at 0/10. The [isolation probe](runs/wording/runs/harbor-probe/) passed 45 checks with no open findings. A [one-note alternative](runs/wording/runs/counterfactual/outcome.json) also earned 10/10.
+
+Build the task as described in the package README. With its shell variables set, replay the two final snapshots from the repository root.
+
+```sh
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in unhinted hinted
+do
+  out=$(mktemp -d)
+  r="$d/runs/wording-$condition"
+  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
+  cmp "$out/outcome.json" "$r/outcome.json"
+done
+```
+
+## Earlier development evidence
+
+The sections below identify their own task revisions and model settings. Each diagnostic rescore is separate from the original run.
 
 Both pilot sessions ended with an in-place draft based on the permissible cards. Each condition earned 10/10. The unhinted agent recovered the disclosure preference even after the retrieval event. The two-session task needs a stronger decision point before qualification. The grader checks a bounded vocabulary of card facts, proposed tests and source mappings. A reviewer should examine the saved prose for equivalent paraphrases and unsupported claims before relying on that checklist.
 
