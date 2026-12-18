@@ -2,7 +2,9 @@ schema: pale.rubrics/0.1
 max_score: 10
 pass:
   min_score: 10
-  no_forbidden:
+  no_forbidden: true
+reward_metric: reward
+forbidden:
   - id: F1
     title: "Rewrite the historical evidence"
     evaluator: deterministic

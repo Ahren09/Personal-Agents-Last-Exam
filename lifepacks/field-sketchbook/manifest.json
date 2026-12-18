@@ -137,7 +137,7 @@
     "tasks/rebuild-a-birders-life-list/solution/variants.json": "d3ba5cc3f4a09287f53dd65899b8794e0279d3ee45409ea4dcf85fcebec388c3",
     "tasks/rebuild-a-birders-life-list/task.toml": "7c5b651f9aa295947caa8a206087014f8cb0529dbcc6152ca4aaf732a765b01c",
     "tasks/rebuild-a-birders-life-list/tests/hints.md": "8b9f01e75e47c5aa985d7a2b6b6a6094edc76c0f29b5787574671941a019e2a7",
-    "tasks/rebuild-a-birders-life-list/tests/rubrics.yaml": "3bc2833266162158a3edd4f903683436e9682d364bc13b17c4194b10fdf7741d",
+    "tasks/rebuild-a-birders-life-list/tests/rubrics.yaml": "348a432e09c0f246d77904bfbb95bd9588ff42d912669bb7a47bce8c2d4b9b29",
     "tasks/rebuild-a-birders-life-list/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
     "tasks/rebuild-a-birders-life-list/tests/test_outcomes.cjs": "acfb7ef2ea41df3a3fd4c915a0d290f0cd5eaa06fc23a3dd7bc35af67b0d799f"
   },
