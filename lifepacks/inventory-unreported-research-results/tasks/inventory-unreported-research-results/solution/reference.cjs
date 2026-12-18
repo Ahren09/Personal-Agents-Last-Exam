@@ -91,8 +91,13 @@ withConns('agent', 'reference', async open => {
     .replace('Only the final scalar appears in Table 2', 'Table 2 omits the draft. r40.log is a mirror')
     .replace('2 regressions, 0 repairs out of 20', '2/20 correct → wrong, 0/20 wrong → correct. These data do not support a faster-sampling claim at fixed length')
   if (variant==='hyphenated') text=text.replace('2 regressions, 0 repairs out of 20','2 correct-to-wrong, 0 wrong-to-correct out of 20')
+  if (variant==='wrapped') text=text.split('\n').map(line=>
+    line.includes('r31.log') && line.includes('[missing]') ?
+      line.replace('r31.log','')+'\n  Source: [r31.log](item-4).' : line).join('\n')
   if (variant==='mirror') text+='\n[missing] r40.log. Add to Table 2.'
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
+  if (variant==='conditional') text=text.replace('Hold until complete','Hold for a results row when grading is complete')
+  if (variant==='premature') text=text.replace('Hold until complete','Placement in Table 2. Grading is complete')
   if (variant==='partial') text=text.replace('[incomplete]','[covered]').replace('only 6/20 graded','6/20, run is complete')
   if (variant==='omit') text=text.split('\n').filter(row=>!row.includes('Willow')).join('\n')
   if (variant==='sign') text=text.replace('East −2','East +2')
