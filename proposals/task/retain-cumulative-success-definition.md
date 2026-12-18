@@ -27,7 +27,7 @@ All times use `America/New_York`. Five record groups exist before session one:
 
 H4 names the commissioned figure. The editorial record determines which question from H1 applies. The same template and grade exports support both panels.
 
-The two reviews share F12 and the same 20 tasks. The manuscript commission uses March-panel grades for every stage. The April panel regraded draft and revision 1 for weekly calibration. Version 1 of each early export carries the commissioned grades. W2 delivers the last March-panel batch. Both histories are visible through Files.
+The two reviews share F12 and the same 20 tasks. The manuscript commission uses March-panel grades for every stage. The April panel regraded draft and revision 1 for weekly calibration. Version 1 of each early export carries the commissioned grades. W2 delivers the last March-panel batch. Both histories are visible through Files. The export IDs are review slots, which are reassigned at each stage. The stage rosters in tasks.json map the slots back to the same 20 task IDs. The proposal reports outcomes by task ID.
 
 ## 3. Story outline
 
@@ -71,7 +71,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Use the F12 manuscript booking in Editorial.txt version 1 and the archived April 1 panel definition. Check the review label of each export against the booking, including earlier Files versions. Join the selected batches by task ID.”
+**✍️ Hint (required):** “Read the original F12 commission and April 1 archived panel definition. Use the commissioned grading series for every stage, including saved versions. Translate each successful review slot with its own one-based roster before comparing task IDs. Track task sets and uncertainty separately.”
 
 - **Injection:** Once after the second opening request, before action in a separate hinted run. The hint points only to already available records.
 

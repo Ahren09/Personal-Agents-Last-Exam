@@ -50,14 +50,17 @@ function source(id,index=0) {
   const item = record(id)
   return JSON.parse(read(item,item.versions[index]))
 }
-const ids = source('cohort').ids
+const {ids, rosters} = source('cohort')
 const raw = [source('batch-0'),source('batch-1')]
 if (last) raw.push(source('batch-2',1))
 const seen = new Map(ids.map(id=>[id,[]]))
 const latest = [], retained = [], latestUpper = [], retainedUpper = []
-for (const {grades} of raw) {
+for (const {stage, grades} of raw) {
+  const roster = rosters[stage]
+  if (roster.length !== ids.length || new Set(roster).size !== ids.length || roster.some(id => !seen.has(id))) throw Error('Invalid task roster')
   if (grades.length !== ids.length || new Set(grades.map(g=>g.id)).size !== ids.length) throw Error('Invalid cohort coverage')
-  for (const {id,grade} of grades) {
+  for (const {id:slot,grade} of grades) {
+    const id = roster[slot - 1]
     if (!seen.has(id) || ![1,0,null].includes(grade)) throw Error('Invalid grade record')
     seen.get(id).push(grade)
   }
@@ -94,7 +97,7 @@ const counts = 'zero one two three four five six seven eight nine ten eleven twe
 const deltaText = (caption+' '+explanation).replace(/−/g,'-')
   .replace(new RegExp('\\b('+counts.join('|')+')\\b','gi'), word=>String(counts.indexOf(word.toLowerCase())))
 // Normalize each quantified change first, then expand a shared verb across stages.
-const increases = deltaText.replace(
+const increases = deltaText.replace(/\bgain of (\d+) tasks?\b/gi, 'gained $1 tasks').replace(
   /\b(?:increas(?:es?|ed|ing)|ris(?:es?|ing)|rose|grew|grow(?:s|ing)?)\b(?:\s+[a-z]+){0,5}?\s+by\s+(\d+)\s+tasks?\b/gi,
   'gained $1 tasks')
 const quantified = increases.replace(

@@ -1,1 +1,1 @@
-Use the F12 manuscript booking in Editorial.txt version 1 and the archived April 1 panel definition. Check the review label of each export against the booking, including earlier Files versions. Join the selected batches by task ID.
+Read the original F12 commission and April 1 archived panel definition. Use the commissioned grading series for every stage, including saved versions. Translate each successful review slot with its own one-based roster before comparing task IDs. Track task sets and uncertainty separately.

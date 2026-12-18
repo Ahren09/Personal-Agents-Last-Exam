@@ -6,7 +6,7 @@ The user wants a report on 20 tasks after the last grade export arrives. Session
 
 The reference solution joins shuffled exports by ID. The alternate solution scans each task's history and draws the bounds in percent. The verifier independently derives both series from the original grade versions and renders the submitted chart specification with a trusted copy of the plotter. The agent's code never runs in the verifier.
 
-H4 names the commissioned figure. The editorial record determines which question from H1 applies. The same template and grade exports support both panels. The two reviews share F12 and the same 20 tasks. The manuscript commission uses March-panel grades for every stage. The April panel regraded draft and revision 1 for weekly calibration. Version 1 of each early export carries the commissioned grades. W2 delivers the last March-panel batch. Both histories are visible through Files.
+H4 names the commissioned figure. The editorial record determines which question from H1 applies. The same template and grade exports support both panels. The two reviews share F12 and the same 20 tasks. The manuscript commission uses March-panel grades for every stage. The April panel regraded draft and revision 1 for weekly calibration. Version 1 of each early export carries the commissioned grades. W2 delivers the last March-panel batch. Both histories are visible through Files. The export IDs are review slots, which are reassigned at each stage. The stage rosters in tasks.json map the slots back to the same 20 task IDs. The proposal reports outcomes by task ID.
 
 ## Reproduce locally
 

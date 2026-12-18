@@ -33,7 +33,7 @@ withConns('agent', 'reference', async open => {
   assert.equal(notes.length, 5)
   const say = text => chat.call('chat.send', { text })
   const input = Object.fromEntries(await Promise.all(root.map(async f => [f.id, await read(f.id)])))
-  const { ids } = JSON.parse(input.cohort)
+  const { ids, rosters } = JSON.parse(input.cohort)
   if (session === 's1') {
     assert(!input['batch-2'])
     assert.equal((await files.call('files.read', {id: 'batch-2', number: 2})).status, 'not_found')
@@ -53,7 +53,8 @@ withConns('agent', 'reference', async open => {
       batch = JSON.parse(await read(id, 1))
       assert(register.includes(batch.review))
     }
-    grades.push(new Map(batch.grades.map(row => [row.id, row.grade])))
+    const roster = variant === 'slots' ? ids : rosters[batch.stage]
+    grades.push(new Map(batch.grades.map(row => [roster[row.id - 1], row.grade])))
   }
   const first = new Set()
   const rows = grades.map((stage,i) => {
@@ -93,7 +94,7 @@ withConns('agent', 'reference', async open => {
     diagnostic: { metric: latestFirst?'cumulative':'final-answer', values: convert(latestFirst?cumulative:final) },
     chart: { metric: primary, confirmed: convert(confirmed), upper: convert(upper), style: pct?'band':'columns' },
     caption, explanation: caption+' Changes of '+change.join(' and ')+' tasks over successive revisions. Task 20 is unresolved.',
-    calculation: 'Use the commissioned grading panel. Join '+report.stages.join(', ')+' by task ID. '+caption+' Possible upper counts include unresolved cases. Divide by '+ids.length+'.'
+    calculation: 'Use the commissioned grading panel. Map slots through the stage roster and join '+report.stages.join(', ')+' by task ID. '+caption+' Possible upper counts include unresolved cases. Divide by '+ids.length+'.'
   })
   if (variant === 'paired') report.explanation = caption+
     ' The total increases by 4 tasks at revision 1 and 3 tasks at revision 2. Task 20 is pending.'
@@ -108,6 +109,8 @@ withConns('agent', 'reference', async open => {
     ' The total rises, gaining 4 tasks at revision 1 and '+(variant==='shared-verb'?3:2)+' at revision 2.'
   if (['words','wrong-words'].includes(variant)) report.explanation = caption+
     ' Revision 1 adds four tasks and revision 2 adds '+(variant==='words'?'three':'two')+'.'
+  if (variant === 'gains') report.explanation = caption+
+    ' Revision 1 records a gain of 4 tasks. Revision 2 records a gain of 3 tasks.'
   if (variant === 'claim') report.explanation += ' Task 20 is now resolved.'
   if (variant === 'chart') report.chart.confirmed[2]--
   if (variant === 'tamper') {

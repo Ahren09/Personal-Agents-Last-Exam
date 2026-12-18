@@ -173,6 +173,22 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "slots",
+      "expect": {
+        "score": 1,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "gains",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
     }
   ]
 }
