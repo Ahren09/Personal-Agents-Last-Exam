@@ -60,7 +60,7 @@ function normalize(s){
     .replace(/\\(?:mathbb|mathrm|operatorname)E/g,'E').replace(/\\theta|\\phi/g,'t')
     .replace(/\\(?:cdot|times)/g,'').replace(/\\pi(?:_t)?/g,'p')
     .replace(/\\nabla(?:_t)?/g,'D').replace(/\\log/g,'L').replace(/\\sim/g,'~')
-    .replace(/\\sum/g,'S').replace(/R/g,'r').replace(/A/g,'a').replace(/,r(?:\\mid|\|)a/g,'').replace(/\(t\)/g,'')
+    .replace(/\\sum/g,'S').replace(/R/g,'r').replace(/A/g,'a').replace(/,r(?:~p\((?:\\mid|\|)a\)|(?:\\mid|\|)a)/g,'').replace(/\(t\)/g,'')
 }
 function formula(s,gradient){
   const [lhs,rhs,...extra]=normalize(s).split('=')

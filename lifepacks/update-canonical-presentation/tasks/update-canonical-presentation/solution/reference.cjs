@@ -54,6 +54,10 @@ withConns('agent', 'reference', async open => {
     {label:'Expected reward',latex:alt?String.raw`J = \sum_a \pi_\theta(a) r(a)`:String.raw`J(\theta) = \mathbb{E}_{a \sim \pi_\theta}[r(a)]`},
     {label:'Policy gradient',latex:alt?String.raw`\nabla J = \sum_a \pi_\theta(a) \nabla \log \pi_\theta(a) r(a)`:String.raw`\nabla_\theta J(\theta) = \mathbb{E}_{a \sim \pi_\theta}[r(a) \nabla_\theta \log \pi_\theta(a)]`}
   ]
+  if(variant==='conditional') {
+    for (const item of slide.math) item.latex=item.latex
+      .replace('\\pi_\\theta}', '\\pi_\\theta,r\\sim p(\\cdot\\mid a)}').replace('r(a)','r')
+  }
   slide.diagram={
     nodes:[{id:'a',label:'Sample an action'},{id:'r',label:'Observe its reward'},{id:'u',label:'Update the policy'}],
     arrows:[['a','r'],['r','u']]

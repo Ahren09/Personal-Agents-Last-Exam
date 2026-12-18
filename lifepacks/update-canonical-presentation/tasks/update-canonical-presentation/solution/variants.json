@@ -17,6 +17,14 @@
       }
     },
     {
+      "id": "conditional",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "question",
       "expect": {
         "score": 10,
