@@ -4,7 +4,7 @@ Four quick modules duplicate existing functions. A fifth helper, caller and test
 
 The workspace, people and records are synthetic. See [history](demo/consolidate-research-entrypoints/evidence/history.json) for the local dates before the first request. The count excludes the rollout and scheduled deliveries. [Validation notes](demo/consolidate-research-entrypoints/evidence/failure-analysis.md) describe what the controls and any pilot runs measure.
 
-The checkout was exported at noon under internal maintenance. A distribution contract for the same line took effect at 17:00 and governs later exports. The saved support register and the original project agreement distinguish the two. Both versions of `Distribution.txt` are available through Files.
+P17 has two distribution periods separated by an internal maintenance window. Callers.txt dates the checkout. H1 assigns all of its callers, including the late one, to the support terms at export. All three versions of `Distribution.txt` are available through Files.
 
 ## Reproduce from the repository root
 

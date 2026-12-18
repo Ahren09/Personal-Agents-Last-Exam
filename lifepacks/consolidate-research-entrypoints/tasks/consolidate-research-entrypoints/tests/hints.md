@@ -1,1 +1,1 @@
-Use the June 2 delivery note and May 18 archived agreement. Compare the checkout export time with the effective times in both versions of Distribution.txt. Apply the same contract to the late caller. During inspection reply in chat only.
+Check the export stamp in Callers.txt against the entire P17 support register, including the intervening edition of Distribution.txt. Apply the archived May 18 terms to that cut. Keep inspection read-only.

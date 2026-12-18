@@ -1160,8 +1160,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 269,
-        "sha256": "d81babf52c337f4ea4ea76085b1ec742ab8eb7fe296ec8f8d193f77c1c6c1c92"
+        "bytes": 314,
+        "sha256": "415800a3d06358f73ff1fa9fbbd06be94ffd9ab021d6ff69ed6156678dd13c7c"
       },
       "provenance": {
         "dataset_id": "consolidate-research-entrypoints-files",
@@ -1536,8 +1536,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 169,
-        "sha256": "3cbab48fef77fc385a9978eb003bbbe10430bd56c51bc79fca49fe7633412d87"
+        "bytes": 171,
+        "sha256": "e967e438e6ab803401413452b295f0fcddb17646e5b9671cf130e917b3b34588"
       },
       "provenance": {
         "dataset_id": "consolidate-research-entrypoints-files",
@@ -1583,8 +1583,55 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 205,
-        "sha256": "4430f126d1991d2943067cfa6817632e0825d337914cde53ab5be2f05322dc5d"
+        "bytes": 243,
+        "sha256": "0c296fd8ac3260cc28a85545638c9caa1055b4ff3263944131d4cb9c6b5f11b5"
+      },
+      "provenance": {
+        "dataset_id": "consolidate-research-entrypoints-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "distribution-3",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "distribution"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/distribution-3.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 227,
+        "sha256": "37c85e2911d0aa18aa59f39e9518b5423b66383444ad55d6997fa98f89fa1ba3"
       },
       "provenance": {
         "dataset_id": "consolidate-research-entrypoints-files",

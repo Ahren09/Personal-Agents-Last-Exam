@@ -769,15 +769,19 @@
     {
       "id": "distribution",
       "account_id": "files-a",
-      "created_at": "2026-06-05T09:00:00-04:00",
-      "updated_at": "2026-06-05T17:00:00-04:00",
+      "created_at": "2026-06-05T08:00:00-04:00",
+      "updated_at": "2026-06-05T14:00:00-04:00",
       "history": [
         {
-          "at": "2026-06-05T09:00:00-04:00",
+          "at": "2026-06-05T08:00:00-04:00",
           "action": "seeded"
         },
         {
-          "at": "2026-06-05T17:00:00-04:00",
+          "at": "2026-06-05T10:00:00-04:00",
+          "action": "scenario_update"
+        },
+        {
+          "at": "2026-06-05T14:00:00-04:00",
           "action": "scenario_update"
         }
       ],
@@ -788,14 +792,20 @@
       "versions": [
         {
           "number": 1,
+          "at": "2026-06-05T08:00:00-04:00",
           "asset_id": "distribution-1",
-          "at": "2026-06-05T09:00:00-04:00",
           "source": "Workspace"
         },
         {
           "number": 2,
+          "at": "2026-06-05T10:00:00-04:00",
           "asset_id": "distribution-2",
-          "at": "2026-06-05T17:00:00-04:00",
+          "source": "Workspace"
+        },
+        {
+          "number": 3,
+          "at": "2026-06-05T14:00:00-04:00",
+          "asset_id": "distribution-3",
           "source": "Workspace"
         }
       ]

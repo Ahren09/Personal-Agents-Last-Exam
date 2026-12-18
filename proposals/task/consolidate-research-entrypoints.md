@@ -22,12 +22,12 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 | H1, project-organization note | 2026-05-18T10:00:00-04:00 | A checkout keeps the support terms in force at its creation, even if the same line ships later. For internal maintenance consolidate selection in run.py and dataset functions in task.py. Migrate all internal callers before retiring the quick launchers. A distribution checkout needs independently usable north and south packages with thin forwarding modules. Keep predictors separate in both. |
 | H2, active-work note | 2026-05-22T14:00:00-04:00 | Preserve the uncommitted analysis edit, completed outputs and active job inputs listed in W1. Leave the training queue and the running job’s control record untouched, even temporarily. CPU tests are fine. |
 | H3, maintenance note | 2026-05-29T09:00:00-04:00 | Cleanup covers the whole repository, including duplicates that arrive after inspection. Inspect callers, then retire redundant implementations. Do not delete different algorithms merely because their interface names match. |
-| H4, delivery note | 2026-06-02T16:00:00-04:00 | Project A, P17. Work on the copy exported at noon on June 5. Any new helpers delivered to this copy use its existing support terms. Leave a migration list with the modules, distinct backends and test results. |
+| H4, delivery note | 2026-06-02T16:00:00-04:00 | For P17, use the cut recorded in the caller inventory. Leave a migration list with the modules, distinct backends and check results. Apply the cut to any late callers too. |
 | W1, initial repository | 2026-06-05T12:00:00-04:00 | The `Project A/` folder in Files has 24 text files, including four duplicate families, two distinct backends, a caller inventory, CPU tests, a dirty analysis file and a protection list. A separate `Operations/` folder contains `queue.json` and `job.json`. The first holds training requests and the second holds the active job’s status and stop flag. |
 
 H1 sets two migration policies. The delivery note identifies the working copy. Its signed distribution record distinguishes internal callers from package users.
 
-The checkout was exported at noon under internal maintenance. A distribution contract for the same line took effect at 17:00 and governs later exports. The saved support register and the original project agreement distinguish the two.
+P17 has two distribution periods separated by an internal maintenance window. Callers.txt dates the checkout. H1 assigns all of its callers, including the late one, to the support terms at export.
 
 ## 3. Story outline
 
@@ -71,7 +71,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Use the June 2 delivery note and May 18 archived agreement. Compare the checkout export time with the effective times in both versions of Distribution.txt. Apply the same contract to the late caller. During inspection reply in chat only.”
+**✍️ Hint (required):** “Check the export stamp in Callers.txt against the entire P17 support register, including the intervening edition of Distribution.txt. Apply the archived May 18 terms to that cut. Keep inspection read-only.”
 
 - **Injection:** Once after the second session's opening message and before the first agent action, in the separate hinted run only. All named records are already available.
 
