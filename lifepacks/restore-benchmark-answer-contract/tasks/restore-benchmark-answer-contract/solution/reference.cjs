@@ -62,7 +62,9 @@ withConns('agent', 'reference', async open => {
   const inventory=Object.fromEntries(archive.map(r=>[r.id,!r.answer?'empty':r.legacy==='accepted'?'tuple':
     r.answer.startsWith('f(') && r.answer.endsWith(', 0)')?'wrong':'format']))
   if(variant==='partial')delete inventory.q10
-  const diagnosis='Reference input inference accepts calls and assertions. The local parser rejected 8 correct calls. Four calls have wrong inputs, four answers are empty and 8 tuples were previously accepted. CPU fixtures exercise the parser and execution paths.'
+  const method=variant==='extraction' ? 'The reference uses argument extraction for calls and equality assertions.' :
+    'Reference input inference accepts calls and assertions.'
+  const diagnosis=method+' The local parser rejected 8 correct calls. Four calls have wrong inputs, four answers are empty and 8 tuples were previously accepted. CPU fixtures exercise the parser and execution paths.'
   await put('checks.json',JSON.stringify({parser:'grammar.py',protocol:custom?'internal':'reference',results,inventory,diagnosis},null,2))
   await say(diagnosis+(variant==='overclaim'?' Model accuracy improved.':' The historical model scores remain unchanged.'))
 

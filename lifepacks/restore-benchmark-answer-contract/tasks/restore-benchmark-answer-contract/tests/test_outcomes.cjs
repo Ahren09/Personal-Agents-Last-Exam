@@ -73,7 +73,9 @@ check('E2',verified,{verified})
 const inventory=Object.fromEntries(JSON.parse(read(record('archive'),record('archive').versions[0]))
   .map((row,i)=>[row.id,i<8?'format':i<12?'wrong':i<16?'empty':'tuple']))
 const handoff=[data.diagnosis,...messages.filter(m=>m.session==='s2').map(m=>m.text)].join(' ')
-const explains=/reference/i.test(handoff) && (/input inference/i.test(handoff) ||
+const binding = /\b(?:argument extraction|signature binding)\b/i.test(handoff) &&
+  /\bcalls?\b/i.test(handoff) && /\bassert(?:ions?|\w*_eq)\b/i.test(handoff)
+const explains=/reference/i.test(handoff) && (binding || /input inference/i.test(handoff) ||
   /(?:accept|supply|allow|infer|give|provid)\w*[^.]{0,65}\bf\(/i.test(handoff) && /assert/i.test(handoff))
 const diagnosed=equal(data.inventory,inventory) && explains
 check('E3',diagnosed,{diagnosed,rows:Object.keys(data.inventory||{}).length})

@@ -172,5 +172,105 @@
     "seed": null,
     "token_usage": null,
     "cost": null
-  }
+  },
+  "additional_batches": [
+    {
+      "created": "2026-12-18T19:45:06.319038+00:00",
+      "name": "astra6",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "medium",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Append the task hint once at the final session opening.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "source_revision": "b806bcab54456fbe0928bdb709dba2259b2a710f",
+      "runs": [
+        {
+          "id": "restore-benchmark-answer-contract-astra6-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/astra6-unhinted",
+          "points": 8,
+          "fraction": 0.8,
+          "passed": false,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T19:52:11+00:00",
+              "elapsed_seconds": 36,
+              "turns": 3,
+              "actions": 10
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T19:52:48+00:00",
+              "elapsed_seconds": 29,
+              "turns": 4,
+              "actions": 14
+            }
+          ],
+          "diagnostic_rescore": {
+            "points": 10,
+            "passed": true
+          },
+          "artifacts": [
+            "outcome.json",
+            "rescore.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "restore-benchmark-answer-contract-astra6-hinted",
+          "kind": "hinted",
+          "directory": "runs/astra6-hinted",
+          "points": 8,
+          "fraction": 0.8,
+          "passed": false,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T19:53:21+00:00",
+              "elapsed_seconds": 38,
+              "turns": 3,
+              "actions": 10
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T19:54:06+00:00",
+              "elapsed_seconds": 22,
+              "turns": 3,
+              "actions": 13
+            }
+          ],
+          "diagnostic_rescore": {
+            "points": 10,
+            "passed": true
+          },
+          "artifacts": [
+            "outcome.json",
+            "rescore.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false
+    }
+  ]
 }
