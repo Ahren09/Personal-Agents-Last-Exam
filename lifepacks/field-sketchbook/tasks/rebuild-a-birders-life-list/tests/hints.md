@@ -1,1 +1,1 @@
-Jo's Notes entries from November 3 and February 1, the March walk file and the April margin entries are available.
+Check Jo’s archived February 1 walk diary for the distinction between the two books. Then reconcile the April margin entries with the original slips.

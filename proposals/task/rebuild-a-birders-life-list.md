@@ -42,6 +42,8 @@ These are fictional codes and bird names. The only classification rules are in H
 
 Two signed entries in the April margin matter. On April 25 Jo corrected s04 to “leader said it just before me.” On April 26 Jo restored the flat call omitted in transcription from s12. That correction is keyed to s12 alone.
 
+In the implementation H3 is filed with completed walks in the Notes archive. H1 also records the club convention. Both collections use the same slips and differ in who gets credit for an identification.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** At `2026-05-10T08:00:00-05:00` Jo asks, “I've got the new pocket guide. Could you bring the open volume up to date and tell me what to draw for number 200? Give me the slip and date so I can find the sketch.”
@@ -75,7 +77,7 @@ The single session starts with all evidence available. The agent can revise the 
 
 ### Hint
 
-**✍️ Hint (required):** “Jo's Notes entries from November 3 and February 1, the March walk file and the April margin entries are available.”
+**✍️ Hint (required):** “Check Jo’s archived February 1 walk diary for the distinction between the two books. Then reconcile the April margin entries with the original slips.”
 
 - **Injection:** Append once to the opening user request in the separate hinted run. All named records already exist.
 

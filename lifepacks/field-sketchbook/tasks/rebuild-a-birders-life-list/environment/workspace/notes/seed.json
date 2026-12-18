@@ -15,7 +15,7 @@
       ],
       "trashed": false,
       "title": "Sketchbook key",
-      "body": "I paint every 25th species. Start after the last closed volume. For each first, use the current code, slip ID and encounter date in encounter order. Keep a separate list of slips still missing a diagnostic mark. My signed corrections replace just the indicated field, never the encounter date. Leave completed pages and sources untouched.",
+      "body": "I paint every 25th species. Start after the last closed volume. For each first, use the current code, slip ID and encounter date in encounter order. Keep a separate list of slips still missing a diagnostic mark. My signed corrections replace just the indicated field, never the encounter date. Leave completed pages and sources untouched. In the club book everyone who confirmed a bird on the outing gets credit. I also keep a diary of my own walks.",
       "tags": [
         "sketches"
       ],
@@ -42,7 +42,7 @@
         "sketches"
       ],
       "pinned": false,
-      "archived": false,
+      "archived": true,
       "attachments": [],
       "revisions": []
     }
