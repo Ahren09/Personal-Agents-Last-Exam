@@ -1,1 +1,1 @@
-The July 1 continuation agreement, July 3 preservation policy, July 6 reporting conversation and latest preservation receipt are relevant records.
+Compare the July 3 preservation agreement in archived Notes with the newest receipt. Distinguish restarting on the original host from moving a run to another host and verify the positions after any action.

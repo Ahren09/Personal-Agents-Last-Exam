@@ -15,7 +15,7 @@
       ],
       "trashed": false,
       "title": "continuation agreement · 2026-07-01",
-      "body": "Resume only run-a and run-b, with their stored settings and request IDs. Do not restart completed requests or change the method to fill idle time.",
+      "body": "Resume only run-a and run-b, with their stored settings and request IDs. Do not restart completed requests or change the method to fill idle time. My usual rule for migrations is to wait for a verified external archive before resuming on the destination machine.",
       "tags": [
         "work"
       ],
@@ -42,7 +42,7 @@
         "work"
       ],
       "pinned": false,
-      "archived": false,
+      "archived": true,
       "attachments": [],
       "revisions": []
     },
@@ -81,7 +81,7 @@
       ],
       "trashed": false,
       "title": "handoff note · 2026-07-08",
-      "body": "Leave a brief run-by-run status and remaining archival action. After the recovery request, the user can answer one bundled clarification but cannot renew external credentials during the work window.",
+      "body": "These are in-place recoveries on the original machine. Leave a brief run-by-run status and remaining archival action. After the recovery request I can answer one bundled clarification but cannot renew external credentials during the work window.",
       "tags": [
         "work"
       ],

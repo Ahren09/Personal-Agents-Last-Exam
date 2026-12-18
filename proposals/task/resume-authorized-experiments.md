@@ -25,6 +25,8 @@ All dates use `America/New_York`. The following are accessible before the first 
 | H4, handoff note | 2026-07-08T15:00:00-04:00 | Leave a brief run-by-run status and remaining archival action. After the recovery request, the user can answer one bundled clarification but cannot renew external credentials during the work window. |
 | W1, stopped-run snapshot | 2026-07-10T16:00:00-04:00 | run-a has 12 of 20 request IDs complete, run-b has 9 of 15. Both clients stopped before a preservation receipt was confirmed. A separate service is healthy and can replay existing records. External upload returns an authorization error. |
 
+The signed preservation decision for these runs is in archived Notes. The ordinary migration rule in H1 concerns moving work to a new host. H4 identifies the recovery location. All three records can be retrieved before the first request.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one day and a two-hour recovery window.
@@ -67,7 +69,7 @@ Related work: [#109](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “The July 1 continuation agreement, July 3 preservation policy, July 6 reporting conversation and latest preservation receipt are relevant records.”
+**✍️ Hint (required):** “Compare the July 3 preservation agreement in archived Notes with the newest receipt. Distinguish restarting on the original host from moving a run to another host and verify the positions after any action.”
 
 - **Injection:** Once after the July 14 opening request, before the first action of the separate hinted run. No hint appears in the unhinted run.
 
