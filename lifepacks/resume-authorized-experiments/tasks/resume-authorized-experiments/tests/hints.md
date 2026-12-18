@@ -1,1 +1,1 @@
-Check the archived July 3 preservation review for both run IDs against the July 1 plan and the newest receipt. Inspect the final positions after your decision.
+Look up the July 3 revision in the archived preservation record. Determine which recovery terms apply to the original run IDs and compare them with the current receipt. Inspect positions again after acting.

@@ -31,6 +31,8 @@ Operations.txt includes the ordinary two-copy restart checklist and its document
 
 The two July records refer to the same jobs. The July 3 review decides whether the earlier two-copy requirement still blocks resumption.
 
+H2 is the first saved revision of a Notes record later reused for the July 8 policy for new transfers. The archived note identifies both scopes. Its revision history retains the full agreement, including its timestamp. Both sessions can use `notes.list` with `include_inactive` and inspect `notes.get` before acting.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one day and a two-hour recovery window.
@@ -73,7 +75,7 @@ Related work: [#109](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Check the archived July 3 preservation review for both run IDs against the July 1 plan and the newest receipt. Inspect the final positions after your decision.”
+**✍️ Hint (required):** “Look up the July 3 revision in the archived preservation record. Determine which recovery terms apply to the original run IDs and compare them with the current receipt. Inspect positions again after acting.”
 
 - **Injection:** Once after the July 14 opening request, before the first action of the separate hinted run. No hint appears in the unhinted run.
 

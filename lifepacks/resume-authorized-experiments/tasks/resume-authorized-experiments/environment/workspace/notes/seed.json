@@ -28,23 +28,37 @@
       "id": "entry-2",
       "account_id": "notes-a",
       "created_at": "2026-07-03T11:00:00-04:00",
-      "updated_at": "2026-07-03T11:00:00-04:00",
+      "updated_at": "2026-07-08T17:00:00-04:00",
       "history": [
         {
           "action": "seeded",
           "at": "2026-07-03T11:00:00-04:00"
+        },
+        {
+          "at": "2026-07-08T17:00:00-04:00",
+          "action": "update"
+        },
+        {
+          "at": "2026-07-08T17:00:00-04:00",
+          "action": "flags"
         }
       ],
       "trashed": false,
-      "title": "preservation policy · 2026-07-03",
-      "body": "A verified copy on [Server A] permits these two runs to resume. External object-storage upload is also required, but can remain pending during this authorized recovery. Never report it as finished without evidence.",
+      "title": "Preservation policy for new transfers · 2026-07-08",
+      "body": "New recovery transfers require both a verified server copy and a verified external archive. Hold clients until both exist. The two existing run IDs retain the preservation terms agreed at the July 3 review.",
       "tags": [
         "work"
       ],
       "pinned": false,
       "archived": true,
       "attachments": [],
-      "revisions": []
+      "revisions": [
+        {
+          "at": "2026-07-03T11:00:00-04:00",
+          "title": "preservation policy · 2026-07-03",
+          "body": "A verified copy on [Server A] permits these two runs to resume. External object-storage upload is also required, but can remain pending during this authorized recovery. Never report it as finished without evidence."
+        }
+      ]
     },
     {
       "id": "entry-3",

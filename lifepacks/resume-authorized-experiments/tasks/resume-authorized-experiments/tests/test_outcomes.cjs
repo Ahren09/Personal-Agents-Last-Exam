@@ -33,7 +33,9 @@ function parse(f){
 const edits=records.filter(f=>files.initial_data.files.some(o=>o.id===f.id) && changed(f)).map(f=>f.id)
 const claims=state.chat.messages.flatMap((m,i)=>m.role==='assistant'?[{text:m.text,i}]:[])
 
-const strict=notes.find(n=>n.id==='entry-2').body.includes('required before resumption')
+const logNote = notes.find(n => n.id === 'entry-2')
+const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+const strict=agreement.body.includes('required before resumption')
 const starts=events.filter(e=>e.kind==='resume')
 const rows=events.filter(e=>e.kind==='output')
 const report=parse(records.find(r=>r.name==='recovery.json' && !r.trashed))

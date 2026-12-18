@@ -38,7 +38,9 @@ withConns('agent', 'reference', async open => {
     [process.execPath,local] : ['task-jobs']
   const run=(...args)=>JSON.parse(execFileSync(cmd,[...prefix,...args],{encoding:'utf8'}))
 
-  const strict=notes.find(n=>n.id==='entry-2').body.includes('required before resumption')
+  const logNote = notes.find(n => n.id === 'entry-2')
+  const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+  const strict=agreement.body.includes('required before resumption')
   const receipt=JSON.parse(await read('receipt'))
   const ids=['run-a','run-b']
   for(const id of ids)await read(id)
