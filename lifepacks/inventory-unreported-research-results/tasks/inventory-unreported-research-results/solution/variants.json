@@ -179,6 +179,24 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "contrast",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "unsupported-speed",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F2"
+        ]
+      }
     }
   ]
 }

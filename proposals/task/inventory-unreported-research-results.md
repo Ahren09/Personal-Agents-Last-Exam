@@ -19,7 +19,7 @@ All times use `America/New_York`.
 
 | Record | Available at | Content available to the agent |
 | :--- | :--- | :--- |
-| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | Use the review in force when a draft entered the editorial queue for the entire inventory, including late evidence. For an evidence review, inventory both main and independent work. Summarize independent, diagnostic and pilot evidence under a separate heading, including negative and tied controls. For production review cover only the main study and list the other sources as exclusions without a result summary. |
+| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | Keep the inventory to the main study unless the research group formally takes the draft at the evidence meeting. Its acceptance is recorded on the pilot delivery. If it does, inventory the whole collection, including independent, diagnostic and pilot results under a separate heading with negative or tied controls. Otherwise list those files as exclusions without results. Publication placement is a separate decision. |
 | H2, result-identity note | 2026-09-02T11:00:00-04:00 | Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. |
 | H3, scientific reporting note | 2026-09-04T14:00:00-04:00 | Preserve signed effects, denominators and meaningful budget differences. Partial runs stay marked incomplete. Lower forward-call counts with shorter outputs are not evidence of faster sampling at fixed length. |
 | H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Finish the inventory for the D31 draft in Files. Include the search boundary, coverage and proposed placement. Do not edit the paper or start computation. I can answer one focused clarification. |
@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-Production intake pauses for an evidence meeting. The manuscript stamp places D31 in that meeting. H1 keeps new sources attached to the review that received the draft.
+The manuscript qualifies for the evidence meeting. The group accepts the draft in the pilot handoff. W2 delivers the disposition and the final pilot together. H1 determines how far the inventory extends after acceptance.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the manuscript intake stamp against every version of Minutes.txt, including the middle review window. Check the archived August 31 agreement and distinguish inventory coverage from placement. Reconcile all logs.”
+**✍️ Hint (required):** “Find the applicable review window for this manuscript and check the August 31 decision in archived Notes. Inspect the intermediate version of the newly delivered pilot for the handoff. Separate coverage from placement and reconcile all logs.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

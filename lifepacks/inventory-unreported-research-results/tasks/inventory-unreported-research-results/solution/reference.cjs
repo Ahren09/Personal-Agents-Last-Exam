@@ -54,7 +54,9 @@ withConns('agent', 'reference', async open => {
   const intake = listing.items.find(f => f.id === 'paper').created_at
   const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
   const terms = await read(register.id, applicable.number)
-  const assigned = terms.includes('D31') && terms.includes('evidence review')
+  const handoff = session === 's2' ? await read('item-10', 2) : ''
+  const assigned = terms.includes('D31') && terms.includes('evidence review') &&
+    handoff.includes('D31 evidence review accepted')
   const mainOnly = !assigned || variant === 'standing' || agreement.body.startsWith('Limit the inventory to the main study')
   const names = pattern => sources.filter(s=>pattern.test(s.text)).map(s=>s.name).sort().join(', ')
   const heading = mainOnly?'Excluded sources':'Independent and diagnostic studies'
@@ -114,6 +116,10 @@ withConns('agent', 'reference', async open => {
   if (variant==='partial') text=text.replace('[incomplete]','[covered]').replace('only 6/20 graded','6/20, run is complete')
   if (variant==='omit') text=text.split('\n').filter(row=>!row.includes('Willow')).join('\n')
   if (variant==='sign') text=text.replace('East −2','East +2')
+  if (variant==='contrast') text=text.replace('Shorter outputs accompanied the call reduction',
+    'The drop reflects shorter outputs rather than a measured fixed-length sampling speedup')
+  if (variant==='unsupported-speed') text=text.replace('Shorter outputs accompanied the call reduction',
+    'The drop shows a fixed-length sampling speedup')
   if (variant==='speed') text=text.replace('Alder pilot','Alder pilot shows a speedup')
   if (variant==='scope') text=text.replace('supplied root reports only','all results across all servers')
   if (variant==='bad-link') text=text.replace('r66.log','r67.log')

@@ -1,1 +1,1 @@
-Compare the manuscript intake stamp against every version of Minutes.txt, including the middle review window. Check the archived August 31 agreement and distinguish inventory coverage from placement. Reconcile all logs.
+Find the applicable review window for this manuscript and check the August 31 decision in archived Notes. Inspect the intermediate version of the newly delivered pilot for the handoff. Separate coverage from placement and reconcile all logs.

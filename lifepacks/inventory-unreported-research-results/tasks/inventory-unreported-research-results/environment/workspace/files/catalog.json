@@ -878,8 +878,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 210,
-        "sha256": "7f4f8a3877ec09e92d4e0216cfe8418b8160d5498925f6865ff82fd7de06ea78"
+        "bytes": 236,
+        "sha256": "2e425c2297270ad509934c7831d197e1b6b1747b03cd9fb24b482f1f7e9d97d5"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -927,6 +927,53 @@
       "integrity": {
         "bytes": 174,
         "sha256": "a2a2cb84a6a483fc2a8e7521889214a1c112b48f12dd4c0398d5b3ceac6b7e21"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "delivery-signature",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "item-10"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/delivery-signature.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 166,
+        "sha256": "cf0e8aea907dd911ba75287c082d81525be27789b9df40532a345ffee0c977cd"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
