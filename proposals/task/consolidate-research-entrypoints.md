@@ -27,6 +27,8 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 H1 is filed with archived project decisions. H4 also describes a separate library for package users. The current request concerns the research checkout and its own callers.
 
+A packaging checklist describes the separately distributed library. The later May 18 decision governs the local research checkout. The first session can inspect archived Notes as well as the active checklist.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two user-opened sessions span one simulated day.
@@ -69,7 +71,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Look up the archived May 18 project-organization decision and the May 29 maintenance note. Check for callers introduced in the latest workspace update before retiring implementations.”
+**✍️ Hint (required):** “Check the archived May 18 decision for this checkout alongside the public packaging checklist. Follow internal callers into the refreshed workspace before deciding what compatibility surface is needed.”
 
 - **Injection:** Once after the second session's opening message and before the first agent action, in the separate hinted run only. All named records are already available.
 

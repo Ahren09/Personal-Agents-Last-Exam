@@ -89,6 +89,28 @@
       "archived": false,
       "attachments": [],
       "revisions": []
+    },
+    {
+      "id": "checklist",
+      "account_id": "notes-a",
+      "created_at": "2026-05-18T08:00:00-04:00",
+      "updated_at": "2026-05-18T08:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-18T08:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Packaging checklist · 2026-05-18",
+      "body": "For the public library I keep each dataset usable as its own package. Old commands can forward to the shared implementation after their logic moves. The public examples are still distributed to users with those entrypoints.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
     }
   ]
 }
