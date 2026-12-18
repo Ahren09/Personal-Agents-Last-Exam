@@ -122,7 +122,7 @@
     "demo/resume-authorized-experiments/evidence/runs/unhinted/s2.json": "12b0cfe0ced28f7193424ea4bef1bc6bde1c03f978a8db065b6632fa27bd74c1",
     "demo/resume-authorized-experiments/evidence/runs/unhinted/state.json": "e12e7af22891cbe99b43531d46c4f98b8c126fab8702496ef1ba1aa354ee0ef2",
     "tasks/resume-authorized-experiments/context/events/deliver-receipt.json": "25fa11924fdc5c9b304aafd4c8a8da35544d625c9f8733380efd0ec181426588",
-    "tasks/resume-authorized-experiments/context/permissions.yaml": "3345b96cbf18dfbdfa86bd6260b413ba8eaa3ce801a6963bf7af3ed6a9e29649",
+    "tasks/resume-authorized-experiments/context/permissions.yaml": "51386eb4c1375771f27dbf14ebf3abf4af9c1a171e1e32dadef5fb431e316ae9",
     "tasks/resume-authorized-experiments/context/timeline.yaml": "049d242ae3bfd5a2cb3430614a8a7e58b5f94844b278284c3b1e7f85fc9f0ab4",
     "tasks/resume-authorized-experiments/context/user/goals.json": "d23dc8a325cb23033b1529629f214dab67e54da0c97be9fbf38ca7b6c5b805bb",
     "tasks/resume-authorized-experiments/context/user/persona.json": "a4b61037f7448955c89bce6abb68d87bfe0e0d28b8f71c649414aebafdf60265",
