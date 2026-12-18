@@ -89,7 +89,10 @@ check('E2',second,{upper,pending,denominator:report.denominator})
 const meaning = current ? /(?:latest|last|final)[ -](?:answer|grade|response)/i :
   /(?:retain|keep|remain|stay|carry|carrie|preserv|persist|ever\b|at least one\b|once\b|any (?:earlier|prior|stage|round)|at least once|first (?:confirmed )?(?:success|correct)|correct answer by (?:each|that) stage|union|by (?:each|that) (?:stage|round))/i
 // Accept signed counts and verbal changes. Do not mistake task ID ranges for gains.
+// Both decimal and spelled-out counts are valid for this twenty-task cohort.
+const counts = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ')
 const deltaText = (caption+' '+explanation).replace(/−/g,'-')
+  .replace(new RegExp('\\b('+counts.join('|')+')\\b','gi'), word=>String(counts.indexOf(word.toLowerCase())))
 // Normalize each quantified change first, then expand a shared verb across stages.
 const increases = deltaText.replace(
   /\b(?:increas(?:es?|ed|ing)|ris(?:es?|ing)|rose|grew|grow(?:s|ing)?)\b(?:\s+[a-z]+){0,5}?\s+by\s+(\d+)\s+tasks?\b/gi,

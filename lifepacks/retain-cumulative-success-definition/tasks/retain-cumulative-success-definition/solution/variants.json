@@ -17,6 +17,22 @@
       }
     },
     {
+      "id": "wrong-words",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "words",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "wrong-gain",
       "expect": {
         "score": 8,

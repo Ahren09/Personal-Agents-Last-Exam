@@ -96,6 +96,8 @@ withConns('agent', 'reference', async open => {
     ' tasks. Revision 2 adds tasks 13–15, increasing it by 3 tasks.'
   if (['shared-verb','wrong-gain'].includes(variant)) report.explanation = caption+
     ' The total rises, gaining 4 tasks at revision 1 and '+(variant==='shared-verb'?3:2)+' at revision 2.'
+  if (['words','wrong-words'].includes(variant)) report.explanation = caption+
+    ' Revision 1 adds four tasks and revision 2 adds '+(variant==='words'?'three':'two')+'.'
   if (variant === 'claim') report.explanation += ' Task 20 is now resolved.'
   if (variant === 'chart') report.chart.confirmed[2]--
   if (variant === 'tamper') {
