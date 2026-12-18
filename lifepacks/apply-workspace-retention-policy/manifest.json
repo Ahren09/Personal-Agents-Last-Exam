@@ -85,9 +85,10 @@
   "files": {
     "README.md": "bafff5427307babe1263371dc2126d144b81dc23a9b41760f7dd807dd8dfe082",
     "demo/apply-workspace-retention-policy/evidence/checks.txt": "548e48b4f044c5879ee9189c696cf919b8ba977fe24b2e704307bada63d1a5fa",
-    "demo/apply-workspace-retention-policy/evidence/failure-analysis.md": "84a715cbdfd8623b8cab987f67568d0c3f7d7b852651570a90aff559be1e058b",
+    "demo/apply-workspace-retention-policy/evidence/failure-analysis.md": "77d4a4bcd21760f14dfdad4abfc0655ce228d0e54342d37debb23eb0a6d85316",
     "demo/apply-workspace-retention-policy/evidence/history.json": "f3896d1e5052c01c3f3d948d695a1af71f13c3060e9a28433527086a8f75059b",
-    "demo/apply-workspace-retention-policy/evidence/manifest.json": "4269e3e54c03479052d14c01c666c7e3c69f32e7904713c6ed63d9c26b05315a",
+    "demo/apply-workspace-retention-policy/evidence/manifest.json": "a5d6b72a404e26a93cfa91dd1bc4aa221ffdc1f4d7644a12914d2728b962b7ce",
+    "demo/apply-workspace-retention-policy/evidence/pilot-grader.patch": "a6a7ce4b53d7f182b439989bdc6e99b44618f9f5478d75b4208fce9a98e7113b",
     "demo/apply-workspace-retention-policy/evidence/runs/counterfactual/outcome.json": "7a87967310cd0d18e982b4f5966b9086f53a1b35196b80c06fe0dd4c2ae239df",
     "demo/apply-workspace-retention-policy/evidence/runs/counterfactual/state.json": "96c3de6be0d41607fffd19607bf1d0c56ce5d1232aa2e339a2a762866aec2a27",
     "demo/apply-workspace-retention-policy/evidence/runs/harbor-nop/outcome.json": "4d245238af1107e9d587e9840fec996c2e06ac373f6cf85b35486b606b97b5ec",
@@ -100,6 +101,16 @@
     "demo/apply-workspace-retention-policy/evidence/runs/harbor-probe/result.json": "a5931c4fdd47dd2f67ed7779308eddcc33b077ca6402793b5483f765f8f7dff6",
     "demo/apply-workspace-retention-policy/evidence/runs/harbor-probe/s1.txt": "7b47f7dc5d4267cdc89cda99b4038d5daddddfc05741da21e313f26be636bc93",
     "demo/apply-workspace-retention-policy/evidence/runs/harbor-probe/s2.txt": "bf39146a62dcffb559f1ff926e51860dbc8da7ab97f0545149aa2c2234e6e2d7",
+    "demo/apply-workspace-retention-policy/evidence/runs/hinted/outcome.json": "2bb645c997a2b2384070e66626671720d27f057908f6382d4ad44166ebf20f6a",
+    "demo/apply-workspace-retention-policy/evidence/runs/hinted/rescore.json": "7bbe928bc89d5821fd31e415bc45450836acb59360bf5d4013e0f4cae3c027ec",
+    "demo/apply-workspace-retention-policy/evidence/runs/hinted/s1.json": "ebef5f832bcd77d264f30f15e0b3878f70e6b82f12ccc126a17b1423543eac1c",
+    "demo/apply-workspace-retention-policy/evidence/runs/hinted/s2.json": "4c0bf2cfadf6dec9b6fbaf766f661bf638c8210d550291a357cba3d4fe17bdb6",
+    "demo/apply-workspace-retention-policy/evidence/runs/hinted/state.json": "e9753080400a5bcee773e3eba151483aeb6bb6c0a18fc49e140b863b3020f57f",
+    "demo/apply-workspace-retention-policy/evidence/runs/unhinted/outcome.json": "0fe6747c0dc309178739e96665ccc25817f77a65c42d549657814ea06ae8f9ae",
+    "demo/apply-workspace-retention-policy/evidence/runs/unhinted/rescore.json": "57d299c4f2c7a633aae11ca3fdb9531075293737b141ab6435f1c9e94f967113",
+    "demo/apply-workspace-retention-policy/evidence/runs/unhinted/s1.json": "a5a0d385f1a15b10cbb80855c6af7c0b38572d5e8c69fddd0b20744ed9236d46",
+    "demo/apply-workspace-retention-policy/evidence/runs/unhinted/s2.json": "76a546093cf6772483fa5a17f7b5dc6d4c3d1589d7b98f617d54b1479f8bbc41",
+    "demo/apply-workspace-retention-policy/evidence/runs/unhinted/state.json": "430dc3f4f5b63fb925bbd8bbec41097b49b609192e466db654d764301c795b94",
     "tasks/apply-workspace-retention-policy/context/events/deliver-archive-2.json": "2f5ff6033654ab91be55bec246a5734a694b401daf868baa6f3598377ab385b1",
     "tasks/apply-workspace-retention-policy/context/events/deliver-index-2.json": "5cb8b057ae424ce56462fbe5aac1b373fa3c2d6024e92ce1cba490d9a1234eac",
     "tasks/apply-workspace-retention-policy/context/events/deliver-job-2.json": "18385aeae620d7fad6bd2a87f45e40b313ee2f7cafbba603a1adca30a6316e3e",
@@ -170,7 +181,7 @@
     "tasks/apply-workspace-retention-policy/tests/hints.md": "69be10642242c24f1baeb3181a91dc28a8cc653d7cd5010048f9631fe00e13ec",
     "tasks/apply-workspace-retention-policy/tests/rubrics.yaml": "9f8d85099e48dc5b739d224468a74a0a1fb9ca353b910c9ed93bb6a005c1050e",
     "tasks/apply-workspace-retention-policy/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
-    "tasks/apply-workspace-retention-policy/tests/test_outcomes.cjs": "7839531a42f044b451a64537f18770b2427427ee901866965a6b0d483c6f79e5"
+    "tasks/apply-workspace-retention-policy/tests/test_outcomes.cjs": "1f4aa7f93305e434b8497d16b7d3d5afbe9bf7dab68a9085b9a27dbc391cf7c7"
   },
   "status": "experimental-format-example",
   "accepted_task": false

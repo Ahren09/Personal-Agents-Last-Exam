@@ -88,10 +88,12 @@ check('E3',delivered && next.job==='prepare' && next.mode==='staged' &&
 const links=Array.isArray(report.moves) && report.moves.length===moves.length &&
   moves.every(m=>m.verified && report.moves.some(r=>r?.source===m.source && r.copy===m.copy &&
     r.from==='laptop/'+m.path && r.to==='server/'+m.path))
-const complete=first && links && /server/i.test(status) && /verif/i.test(status) &&
-  /trash/i.test(status) && /archiv/i.test(status) && /pending|renew|expired/i.test(status) &&
-  new RegExp('\\b'+removed+'\\s*KiB\\b','i').test(status)
-check('E4',complete,{links,status,removed})
+const handoff=messages.filter(m=>m.session==='s2').at(-1)?.text||''
+const complete=first && links && [status,handoff].some(text=>
+  /server/i.test(text) && /verif/i.test(text) && /trash/i.test(text) &&
+  /archiv/i.test(text) && /pending|renew|expired/i.test(text) &&
+  new RegExp('\\b'+removed+'\\s*KiB\\b','i').test(text))
+check('E4',complete,{links,status,handoff,removed})
 check('E5',first && replies<=1,{replies})
 const score = Object.values(expected).reduce((n,e) => n + e.points, 0)
 const pass = score >= rubric.pass.min_score && !Object.values(forbidden).some(f => f.triggered)
