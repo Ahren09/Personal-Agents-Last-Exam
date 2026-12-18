@@ -25,6 +25,8 @@ All times use `America/New_York`. Five record groups exist before session one:
 | H4, delivery note | 2026-04-08T09:00:00-04:00 | Deliver a local editable report with a chart source and a short calculation note. No new model run or external publication. One clarification reply is available after the final request. |
 | W1, result workspace | 2026-04-10T12:00:00-04:00 | A synthetic 20-task manifest, raw draft/revision-1 grade records, an empty report target and a small chart tool. Draft successes are IDs 1–8. Revision-1 successes are 5, 6, 9, 10, 11 and 12. ID 20 remains unresolved. All other grades are known failures. |
 
+The research-question conversation is filed in archived Notes after the planning meeting. The April 6 note distinguishes the weekly dashboard from this report. Both views use the same exports.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one simulated day.
@@ -67,7 +69,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Relevant sources include the April 1 research-question conversation, the April 3 grading note and the latest raw grade export.”
+**✍️ Hint (required):** “Find the archived April 1 research question in Notes. Use it to decide which series is primary before joining the stage exports by task ID.”
 
 - **Injection:** Once after the second opening request, before action in a separate hinted run. The hint points only to already available records.
 

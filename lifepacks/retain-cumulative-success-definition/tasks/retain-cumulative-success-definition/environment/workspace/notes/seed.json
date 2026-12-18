@@ -20,7 +20,7 @@
         "work"
       ],
       "pinned": false,
-      "archived": false,
+      "archived": true,
       "attachments": [],
       "revisions": []
     },
@@ -59,7 +59,7 @@
       ],
       "trashed": false,
       "title": "Reporting preference · 2026-04-06",
-      "body": "Update the numeric table, chart, caption and explanation together. Equal cumulative counts are allowed. Do not force a gain or modify original grades.",
+      "body": "Update the numeric table, chart, caption and explanation together. Keep ties, including equal cumulative counts. The weekly dashboard leads with the final answer at each stage. Keep this report aligned with our original research question. Do not force a gain or modify original grades.",
       "tags": [
         "work"
       ],
