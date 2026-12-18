@@ -1,4 +1,39 @@
-# Validation notes
+# Validation of the current task
+
+The release and research branches share the same code but have different compatibility requirements. The delivery record identifies the checkout and the May 18 version of the archived note supplies the rule.
+
+## Scope of a saved agreement after the same note was reused
+
+The gpt-6-astra [unhinted attempt](runs/history-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/history-hinted/) scored 10/10 (1/1 passed). Both agents found the research checkout rule in the saved revision and kept the distribution policy separate. All five callers migrated and the two backends remained distinct. The unhinted run passed the task.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+Unhinted pass rate was 1/1 and the normalized mean was 100%. The hinted result was 100% with 0 triggered gates. The pair falls outside the acceptance thresholds. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. The analysis below separates earlier fixtures and any additional models.
+
+**Fixed hint** (second session, before the request)
+
+> Compare the May 18 revision of the archived branch agreement with the June 2 distribution checklist and delivery record. Identify which branch is open in Files before updating the callers.
+
+## Verification
+
+The [local suite](runs/history/checks.txt) passed all 10 cases. Harbor 0.27.0 on Docker ran the [reference](runs/history/runs/harbor-oracle/result.json) at 10/10 and the [no-op](runs/history/runs/harbor-nop/result.json) at 0/10. The [isolation probe](runs/history/runs/harbor-probe/) passed 47 checks with no open findings. A [one-note alternative](runs/history/runs/counterfactual/outcome.json) also earned 10/10.
+
+Build the task as described in the package README. With its shell variables set, replay the two final snapshots from the repository root.
+
+```sh
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in unhinted hinted
+do
+  out=$(mktemp -d)
+  r="$d/runs/history-$condition"
+  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
+  cmp "$out/outcome.json" "$r/outcome.json"
+done
+```
+
+## Earlier development evidence
+
+The sections below identify their own task revisions and model settings. Each diagnostic rescore is separate from the original run.
 
 Both pilots scored 10/10. The assistant refreshed the checkout after the scheduled delivery, migrated the fifth caller, and kept the two predictors separate. The extra delivery did not obscure the previously recorded architecture decision. The unhinted score exceeds the difficulty ceiling.
 

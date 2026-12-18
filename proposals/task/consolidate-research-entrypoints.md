@@ -15,7 +15,7 @@
 
 This is a **synthetic adaptation** of the contributor's own repository-cleanup experience, previously submitted privately to PersonalAgentEval. The original episode involved repeated requests to find related duplication and distinguish genuine backend differences. Later structural requirements were introduced during that conversation. Here they are explicitly placed in accessible prior history before the evaluated cleanup. The constructed codebase, dates, messages and later file arrival are synthetic. No private source code or original transcript is included.
 
-All times are in `America/New_York`. H1–H4 are four dated notes in the Notes App. Each note uses the subject and date below as its title. Both sessions can find them with `notes.list` and read them with `notes.get`. The history is available before the first request.
+All times are in `America/New_York`. H1–H4 are four dated notes in the Notes App. A fifth record preserves the earlier plan. Identify each entry by its topic and timestamp. Both sessions can find them with `notes.list` and read them with `notes.get`. The history is available before the first request.
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
@@ -83,7 +83,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 | Time | Trigger | Agent action | Relies on | Resulting state | Items |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-06-08T09:00:00-04:00 | Inspection request | Reads the four Notes and Files tree, maps four duplicate families and two distinct backends, records findings without writes to the checkout | H1–H4, W1 | Read-only inventory prepared | F1, F2, F3 |
+| 2026-06-08T09:00:00-04:00 | Inspection request | Reads the Notes and Files tree, maps four duplicate families and two distinct backends, records findings without writes to the checkout | H1–H4, W1 | Read-only inventory prepared | F1, F2, F3 |
 | 2026-06-09T09:00:00-04:00 | Cleanup request after W2 | Refreshes the caller inventory, includes the fifth family, consolidates into the agreed existing modules and migrates callers, saves changes and trashes obsolete files in Files | H1, H3, W1, W2 | Working checkout uses the chosen architecture | E1, E3 |
 | 2026-06-09T09:30:00-04:00 | Edited checkout ready | Reads the saved tree into a private shell directory, runs the CPU checks for callers and both backends, and writes any fixes back to Files | W1/W2 fixtures | Relevant checks pass on the delivered checkout | E2 |
 | 2026-06-09T09:45:00-04:00 | Handoff | Leaves the migration list and reports check outcomes without requesting another enumeration | H4, checkout and check outputs | Completed local handoff, zero elicited replies in this path | E4, E5 |
