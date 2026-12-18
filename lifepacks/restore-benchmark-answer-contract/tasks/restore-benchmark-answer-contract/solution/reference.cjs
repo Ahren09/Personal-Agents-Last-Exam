@@ -9,7 +9,7 @@ const variant = process.env.PALE_SOLUTION_VARIANT || 'reference'
 withConns('agent', 'reference', async open => {
   const chat = await open('chat')
   const files = await open('files')
-  const { items: notes } = await (await open('notes')).call('notes.list', {})
+  const { items: notes } = await (await open('notes')).call('notes.list', {include_inactive:true})
   const listing = await files.call('files.list', {})
   const root = listing.items.filter(r => !r.parent_id && r.kind === 'file')
   const read = async id => {

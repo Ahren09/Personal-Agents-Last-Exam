@@ -1,1 +1,1 @@
-Relevant records are the October 2 protocol decision, October 5 scope note, October 7 grading contract and the latest contract fixtures.
+Check the October 2 archived protocol decision for this project before applying the pending proposal. Compare the chosen input syntax with the fixture contract, including assertion grading.

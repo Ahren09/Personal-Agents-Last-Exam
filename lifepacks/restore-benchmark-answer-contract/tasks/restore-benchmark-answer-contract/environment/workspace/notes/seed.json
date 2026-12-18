@@ -20,7 +20,7 @@
         "work"
       ],
       "pinned": false,
-      "archived": false,
+      "archived": true,
       "attachments": [],
       "revisions": []
     },
@@ -59,7 +59,7 @@
       ],
       "trashed": false,
       "title": "grading contract · 2026-10-07",
-      "body": "Extract arguments from supported syntax, execute the supplied fixed function in the sandbox, and compare its output with the immutable stored target. Never trust an assertion's claimed right-hand side. The contract card documents reference and internal transport grammars plus execution limits. H1 selects which grammar is required.",
+      "body": "Extract arguments from supported syntax, execute the supplied fixed function in the sandbox, and compare its output with the immutable stored target. Never trust an assertion’s claimed right-hand side. In our transport tests we pass positional tuples. The contract card documents both grammars and execution limits.",
       "tags": [
         "work"
       ],

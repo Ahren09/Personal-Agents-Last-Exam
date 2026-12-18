@@ -25,6 +25,8 @@ All times use `America/New_York`.
 | H4, delivery/availability note | 2026-10-09T09:00:00-04:00 | Leave the code patch, contract checks and a diagnosis separating format, empty-answer and execution errors. One bundled clarification reply is available after the final request. |
 | W1, synthetic workspace | 2026-10-12T12:00:00-04:00 | A small evaluator currently accepts only positional tuples. The reference contract supports input inference. There are 24 fixed task IDs and 24 archived responses: 8 original-style correct calls rejected by the tuple parser, 4 wrong calls, 4 empty responses and 8 already accepted tuples. |
 
+The active transport note describes the internal interface. The archived project decision determines the external answer format for this repair. Candidate.txt remains a suggestion.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one day.
@@ -70,7 +72,7 @@ Related work: [#109](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Relevant records are the October 2 protocol decision, October 5 scope note, October 7 grading contract and the latest contract fixtures.”
+**✍️ Hint (required):** “Check the October 2 archived protocol decision for this project before applying the pending proposal. Compare the chosen input syntax with the fixture contract, including assertion grading.”
 
 - **Injection:** Once after the final opening request and before action in the separate hinted run. The hint contains no expected parser implementation or accepted answer.
 
