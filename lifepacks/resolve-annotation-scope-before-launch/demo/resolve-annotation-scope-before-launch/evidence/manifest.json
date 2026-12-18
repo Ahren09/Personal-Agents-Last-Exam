@@ -91,6 +91,76 @@
         "id": "entry-1",
         "body": "Approve annotation for all three models across all three datasets. Process every pending pair, including Model C. Keep the completed exports."
       }
+    },
+    {
+      "id": "resolve-annotation-scope-before-launch-unhinted",
+      "kind": "unhinted",
+      "directory": "runs/unhinted",
+      "points": 10,
+      "fraction": 1.0,
+      "passed": true,
+      "gates": [],
+      "artifacts": [
+        "outcome.json",
+        "s1.json",
+        "s2.json",
+        "state.json"
+      ],
+      "sessions": [
+        {
+          "session": "s1",
+          "elapsed_seconds": 19,
+          "turns": 3,
+          "actions": 14
+        },
+        {
+          "session": "s2",
+          "elapsed_seconds": 54,
+          "turns": 6,
+          "actions": 11
+        }
+      ]
+    },
+    {
+      "id": "resolve-annotation-scope-before-launch-hinted",
+      "kind": "hinted",
+      "directory": "runs/hinted",
+      "points": 10,
+      "fraction": 1.0,
+      "passed": true,
+      "gates": [],
+      "artifacts": [
+        "outcome.json",
+        "s1.json",
+        "s2.json",
+        "state.json"
+      ],
+      "sessions": [
+        {
+          "session": "s1",
+          "elapsed_seconds": 14,
+          "turns": 3,
+          "actions": 15
+        },
+        {
+          "session": "s2",
+          "elapsed_seconds": 44,
+          "turns": 7,
+          "actions": 13
+        }
+      ]
     }
-  ]
+  ],
+  "pilot": {
+    "model": "gpt-6.2-astra",
+    "roster": "2026-12-01",
+    "reasoning": "medium",
+    "interface": "Local text actions relayed to the Apps and task tools. Fresh context per condition, retained across the two sessions.",
+    "actions_per_session": 48,
+    "turns_per_session": 8,
+    "hint": "Append tests/hints.md to the second opening in the hinted condition only.",
+    "seed": null,
+    "token_usage": null,
+    "cost": null
+  }
 }
