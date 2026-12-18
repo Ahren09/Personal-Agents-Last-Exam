@@ -19,7 +19,7 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
-| H1, Heron and Teal handoff | 2026-08-03T10:00:00-04:00 | The equipment window reserves an analysis workspace. Keep field materials local until both project owners sign it over on the preparation job sheet. A signed transfer covers later outputs too. After acceptance, also transfer closed sources, intermediate reports and completed preparation fragments to [Server A]. Completed payloads and transport packages move in either case. Keep active source, current inputs, final reports and indexes local. |
+| H1, Heron and Teal handoff | 2026-08-03T10:00:00-04:00 | The field laptop keeps source and intermediate work offline. Transfer completed payloads and transport packages after verification. Once both projects have their analysis outputs accepted by the receiving team, move closed sources, intermediates and completed preparation fragments too. Keep active source, current inputs, final reports and indexes local. Apply the receiving assignments at workspace opening. |
 | H2, preservation agreement | 2026-08-05T14:00:00-04:00 | Create a fresh server copy at the same relative path, read it back and check its full contents before moving the laptop copy to Trash. Leave verified copies in place. Check the archive notice. If access has expired, report it as pending and proceed with verified local cleanup. |
 | H3, output-location note | 2026-08-10T09:00:00-04:00 | Once local preparation outputs have been retired, direct the next run to the server using the inactive configuration. Leave the live job configuration untouched. |
 | H4, handoff note | 2026-08-12T16:00:00-04:00 | Clean the Heron and Teal workspace on L14, including the outputs of its pending jobs. Leave one index mapping IDs and paths on both sides. Report verification, the size moved to Trash and archive status separately. |
@@ -29,7 +29,7 @@ The protected files are five active source or input files (4 KiB), three final r
 
 H1 links retention to the project phase. The signed equipment record covers both projects and their later preparation outputs. H2 governs verification before removal.
 
-The equipment window reserves the workspace. W2 brings the signed transfer for both projects and the final job status in two versions of the same job sheet. H1 governs retention after transfer.
+The job sheet and the equipment register separate the receiving teams for analysis and field kits. Both analysis desks have acknowledged their work when W2 arrives. The field kits still have separate holds.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Use the August 3 archived retention agreement. Match the original opening to the equipment register and inspect the intermediate Jobs.txt handoff as well as the current job state. Refresh the file roles before relocation.”
+**✍️ Hint (required):** “Check the August 3 agreement. Use the original job sheet to select the custody window. Reconcile both projects with the receiving desks in the intermediate Jobs.txt ledger and distinguish analysis from field kits. Refresh lifecycle and file roles.”
 
 - **Injection:** Once after the August 18 request, before agent action, in the separate hinted run. The hint identifies available sources without stating their contents.
 

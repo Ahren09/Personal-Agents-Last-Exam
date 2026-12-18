@@ -1,1 +1,6 @@
-L14 analysis accepted both projects. The Heron and Teal owners signed over the workspace opened at noon on August 14. Include the preparation outputs when the pending job finishes. The live job stays in place.
+Preparation intake ledger, L14. Latest status per project and work type.
+Teal | field kit | Harbour | held
+Heron | analysis | Estuary | received
+Heron | field kit | Harbour | held
+Teal | analysis | Reed | received
+The job summary follows after preparation closes.

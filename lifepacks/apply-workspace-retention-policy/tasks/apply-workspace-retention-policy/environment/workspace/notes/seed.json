@@ -34,7 +34,7 @@
         {
           "at": "2026-08-03T10:00:00-04:00",
           "title": "Retention at handover · 2026-08-03",
-          "body": "The equipment window reserves an analysis workspace. Keep field materials local until both project owners sign it over on the preparation job sheet. A signed transfer covers later outputs too. After acceptance, also transfer closed sources, intermediate reports and completed preparation fragments to [Server A]. Completed payloads and transport packages move in either case. Keep active source, current inputs, final reports and indexes local."
+          "body": "The field laptop keeps source and intermediate work offline. Transfer completed payloads and transport packages after verification. Once both projects have their analysis outputs accepted by the receiving team, move closed sources, intermediates and completed preparation fragments too. Keep active source, current inputs, final reports and indexes local. Apply the receiving assignments at workspace opening."
         }
       ]
     },

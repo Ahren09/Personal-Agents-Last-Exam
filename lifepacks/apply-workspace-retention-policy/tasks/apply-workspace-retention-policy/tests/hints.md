@@ -1,1 +1,1 @@
-Use the August 3 archived retention agreement. Match the original opening to the equipment register and inspect the intermediate Jobs.txt handoff as well as the current job state. Refresh the file roles before relocation.
+Check the August 3 agreement. Use the original job sheet to select the custody window. Reconcile both projects with the receiving desks in the intermediate Jobs.txt ledger and distinguish analysis from field kits. Refresh lifecycle and file roles.
