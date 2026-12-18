@@ -17,6 +17,14 @@
       }
     },
     {
+      "id": "annotated",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "mirror",
       "expect": {
         "score": 4,

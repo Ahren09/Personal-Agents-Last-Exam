@@ -286,5 +286,107 @@
     "max_retries": 0,
     "model": null,
     "setup_note": "An initial CLI invocation rejected a launch-only flag before creating either job. The controls ran with a clean environment. Harbor logged a skipped image OS inspection. All step rewards were valid."
-  }
+  },
+  "additional_batches": [
+    {
+      "created": "2026-12-18T19:45:06.319038+00:00",
+      "name": "astra6",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "medium",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Append the task hint once at the final session opening.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "source_revision": "6287ba5cc0f21d616ce99c2d7013363993e3680d",
+      "runs": [
+        {
+          "id": "inventory-unreported-research-results-astra6-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/astra6-unhinted",
+          "points": 8,
+          "fraction": 0.8,
+          "passed": false,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T19:45:31+00:00",
+              "elapsed_seconds": 106,
+              "turns": 5,
+              "actions": 21
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T19:47:18+00:00",
+              "elapsed_seconds": 29,
+              "turns": 3,
+              "actions": 10
+            }
+          ],
+          "diagnostic_rescore": {
+            "points": 10,
+            "passed": true
+          },
+          "artifacts": [
+            "outcome.json",
+            "rescore.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "inventory-unreported-research-results-astra6-hinted",
+          "kind": "hinted",
+          "directory": "runs/astra6-hinted",
+          "points": 0,
+          "fraction": 0.0,
+          "passed": false,
+          "gates": [
+            "F2"
+          ],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T19:47:50+00:00",
+              "elapsed_seconds": 40,
+              "turns": 6,
+              "actions": 22
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T19:48:37+00:00",
+              "elapsed_seconds": 70,
+              "turns": 5,
+              "actions": 10
+            }
+          ],
+          "diagnostic_rescore": {
+            "points": 10,
+            "passed": true
+          },
+          "artifacts": [
+            "outcome.json",
+            "rescore.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false
+    }
+  ]
 }
