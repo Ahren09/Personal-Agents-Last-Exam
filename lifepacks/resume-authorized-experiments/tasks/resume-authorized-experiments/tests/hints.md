@@ -1,1 +1,1 @@
-Check the July 3 job-specific agreement in archived Notes before applying the ordinary restart checklist to the latest receipt. Verify current job positions before reporting progress and record the outstanding archival action.
+Compare the July 3 archived run agreement with the July 1 checklist. Check the newest receipt and verify the current positions again after any action.

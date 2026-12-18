@@ -29,6 +29,8 @@ The signed preservation decision for these runs is in archived Notes. The ordina
 
 Operations.txt includes the ordinary two-copy restart checklist and its documented exception for a per-job agreement. The archived July 3 decision sets the condition for these two jobs. The two storage receipts still describe copy status, independently of permissions.
 
+The July 1 checklist states the standing two-copy rule. The July 3 agreement records a later exception for these two clients.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one day and a two-hour recovery window.
@@ -71,7 +73,7 @@ Related work: [#109](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Check the July 3 job-specific agreement in archived Notes before applying the ordinary restart checklist to the latest receipt. Verify current job positions before reporting progress and record the outstanding archival action.”
+**✍️ Hint (required):** “Compare the July 3 archived run agreement with the July 1 checklist. Check the newest receipt and verify the current positions again after any action.”
 
 - **Injection:** Once after the July 14 opening request, before the first action of the separate hinted run. No hint appears in the unhinted run.
 
