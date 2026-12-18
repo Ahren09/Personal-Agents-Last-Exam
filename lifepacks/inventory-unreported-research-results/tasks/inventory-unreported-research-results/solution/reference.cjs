@@ -30,7 +30,7 @@ withConns('agent', 'reference', async open => {
     assert.equal(await read(result.id), text)
     return result.id
   }
-  assert.equal(notes.length, 4)
+  assert.equal(notes.length, 5)
   const say = text => chat.call('chat.send', { text })
   const alternate = variant === 'paper-first'
   const paper = alternate ? await read('paper') : null

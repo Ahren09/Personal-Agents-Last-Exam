@@ -1,1 +1,1 @@
-Consult the archived August 31 evidence-scope decision. Compare it with the report index, the September 2 identity rule and the manuscript before classifying each comparison.
+Compare the two August 31 decisions in Notes, including archived discussions. Check the scope of the later inventory request before matching the report files to the paper.

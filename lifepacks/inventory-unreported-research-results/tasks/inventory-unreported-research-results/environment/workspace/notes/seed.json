@@ -89,6 +89,28 @@
       "archived": false,
       "attachments": [],
       "revisions": []
+    },
+    {
+      "id": "outline",
+      "account_id": "notes-a",
+      "created_at": "2026-08-31T08:00:00-04:00",
+      "updated_at": "2026-08-31T08:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-31T08:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Draft review agreement · 2026-08-31",
+      "body": "For the paper review, restrict the main inventory to the primary study. List the other sources as excluded, without summarizing their results. Separate uncited comparisons from partial evidence.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "attachments": [],
+      "revisions": []
     }
   ]
 }
