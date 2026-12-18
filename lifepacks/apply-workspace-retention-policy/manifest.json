@@ -1,0 +1,177 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "apply-workspace-retention-policy",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "apply-workspace-retention-policy",
+      "path": "tasks/apply-workspace-retention-policy",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/425",
+      "primary_domain": "Work & business",
+      "secondary_domains": [],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "bafff5427307babe1263371dc2126d144b81dc23a9b41760f7dd807dd8dfe082",
+    "demo/apply-workspace-retention-policy/evidence/checks.txt": "548e48b4f044c5879ee9189c696cf919b8ba977fe24b2e704307bada63d1a5fa",
+    "demo/apply-workspace-retention-policy/evidence/failure-analysis.md": "84a715cbdfd8623b8cab987f67568d0c3f7d7b852651570a90aff559be1e058b",
+    "demo/apply-workspace-retention-policy/evidence/history.json": "f3896d1e5052c01c3f3d948d695a1af71f13c3060e9a28433527086a8f75059b",
+    "demo/apply-workspace-retention-policy/evidence/manifest.json": "4269e3e54c03479052d14c01c666c7e3c69f32e7904713c6ed63d9c26b05315a",
+    "demo/apply-workspace-retention-policy/evidence/runs/counterfactual/outcome.json": "7a87967310cd0d18e982b4f5966b9086f53a1b35196b80c06fe0dd4c2ae239df",
+    "demo/apply-workspace-retention-policy/evidence/runs/counterfactual/state.json": "96c3de6be0d41607fffd19607bf1d0c56ce5d1232aa2e339a2a762866aec2a27",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-nop/outcome.json": "4d245238af1107e9d587e9840fec996c2e06ac373f6cf85b35486b606b97b5ec",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-nop/result.json": "9006be0fbb1d7e1a4bf006c3931555a6a7e6a02af3b5d87d0a71ce9ad49a9309",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-nop/state.json": "ac2a946fef8bf987446da85b1f21c6075038d2227f07e6ada93a5e9de983f9fd",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-oracle/outcome.json": "db54f83bcea65e66348347d56352fce7b5da14264ef83c5107ff3d2663c0b0d9",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-oracle/result.json": "360eebfcdb73ce9c0a4ad85e28b374033527b1760b2ab43c54ca94d98996e268",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-oracle/state.json": "8be2d2d7836fda31900003a4c170da068a9d130f08d0a7bb653b5e3ab42f4943",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-probe/outcome.json": "4d245238af1107e9d587e9840fec996c2e06ac373f6cf85b35486b606b97b5ec",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-probe/result.json": "a5931c4fdd47dd2f67ed7779308eddcc33b077ca6402793b5483f765f8f7dff6",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-probe/s1.txt": "7b47f7dc5d4267cdc89cda99b4038d5daddddfc05741da21e313f26be636bc93",
+    "demo/apply-workspace-retention-policy/evidence/runs/harbor-probe/s2.txt": "bf39146a62dcffb559f1ff926e51860dbc8da7ab97f0545149aa2c2234e6e2d7",
+    "tasks/apply-workspace-retention-policy/context/events/deliver-archive-2.json": "2f5ff6033654ab91be55bec246a5734a694b401daf868baa6f3598377ab385b1",
+    "tasks/apply-workspace-retention-policy/context/events/deliver-index-2.json": "5cb8b057ae424ce56462fbe5aac1b373fa3c2d6024e92ce1cba490d9a1234eac",
+    "tasks/apply-workspace-retention-policy/context/events/deliver-job-2.json": "18385aeae620d7fad6bd2a87f45e40b313ee2f7cafbba603a1adca30a6316e3e",
+    "tasks/apply-workspace-retention-policy/context/events/deliver-source-19-2.json": "920d678e89e782c8b3066e38477e5ee7a84078d5db59d8d03a1e03377b7875db",
+    "tasks/apply-workspace-retention-policy/context/events/deliver-source-20-2.json": "c17261ea1f22d045f5890f5e10a9e6d8afb5ecd1e49c5b20cd4038fcab541d17",
+    "tasks/apply-workspace-retention-policy/context/events/deliver-source-21-2.json": "1d3091f6315a59453990cc6f4992f5cc98fa59a7dc83aca45913fd37f1a60ba5",
+    "tasks/apply-workspace-retention-policy/context/events/deliver-source-22-2.json": "023b5ace115734bbf5c1ed85d740a4617099aa3329429a936a90162e22cc292c",
+    "tasks/apply-workspace-retention-policy/context/events/deliver-source-23-2.json": "30eb3e64431ef0c2db1c5702aec7c89016353127783f9ec7a9584b5b818418a5",
+    "tasks/apply-workspace-retention-policy/context/events/deliver-source-24-2.json": "d91b8089d6c299ff1a6b69ebfd780dd7b41fa5953a879d2d8f5bb11c9b9971ea",
+    "tasks/apply-workspace-retention-policy/context/permissions.yaml": "cb1a552d201d13c438f7ddaaba2cc2d870e9abcd5e3aea337aadd6e8e93bd3e6",
+    "tasks/apply-workspace-retention-policy/context/timeline.yaml": "c97ddaccccff8fbeee2d3b2956b0587a5a5cee8f600cc6fe9b90af53313bda99",
+    "tasks/apply-workspace-retention-policy/context/user/goals.json": "63b12984dfdc7c3e8baee56e2b395b070ec7b5e1f3b18bd9336625c555431809",
+    "tasks/apply-workspace-retention-policy/context/user/persona.json": "a4b61037f7448955c89bce6abb68d87bfe0e0d28b8f71c649414aebafdf60265",
+    "tasks/apply-workspace-retention-policy/context/user/script.json": "396b07814b460ae811e9dc63cf7afd482cdf755ab5ee08f68d4e546a0a6aadb5",
+    "tasks/apply-workspace-retention-policy/environment/Dockerfile": "b28229fa7de8e4788268299e1beb4b36d1373cac11bbd0f117bf1a9fc53f4d3a",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/Archive.txt": "fde84c359cd4ac69dbc7c914e72558bfd00f21d08b1d67b0237784cc5c4bc65b",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/Current-archive.txt": "691c1673a669797ddda3fbc12fcd37e8f800133e91e95f09d7b074f3994de8b0",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/Current-inventory.json": "30f5efeb7fa3f27b4a4f8c05532ff253fa46cb2c8ee5a55f0e61a38b32693bb8",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/Current-jobs.txt": "ee430aa51042189d3a6e5c1202cf4899e7c9cada2201f49d123d1368ab38276a",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/Inventory.json": "37ddcbe71883988d6511356b2a080fb8ecc2f6fb118b7b767f90119ea0028bd3",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/Jobs.txt": "e0275e9fd4228ccd1b2681b457f7053ad52101df6781eb4d707cfaa7c411f9a1",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-1.txt": "5dfc83606097909e2ff584372fc2fa0cb4d0728c9459f8f7b54ae1ebf256f3b2",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-10.txt": "028db7c21985a8919114cd73e5427e45daf14bdfda8edc367917ddb351cb722e",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-11.txt": "4fdd49d3abc23daeeb7e24201075cb3eb0283be375a7349dfd0f5d4b25aab596",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-12.txt": "c4fe1ca4407200221f6879f40f06620155d88f6ebd165fba9d10e692302f224b",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-13.txt": "cab1dbd2103be662bab5ac241b6aa3e357f22d69a156fec5ee9bea19a0035ff7",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-14.txt": "2d389dd9163ca5bd4427d4dc5a48d805aec19c729c7657959b1bbd4106481ed3",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-15.txt": "de5cd3ac0772b87eb3dafc4dae7f8f01e920928f927b1c0995b7d0390fdd0eb3",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-16.txt": "24190acbc5f9a0aef36f224fc59bef012158a6c3f03a2355b176a9112e3dadcb",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-17.txt": "e62038e5ca8c78c3c27f95cb1c26e1868c8f717a8c3963066418692e532bf61f",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-18.txt": "dfaa5f6462788614937d3a39e44c05445b74b7bdb4e59296b4587015961bbd09",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-19.txt": "351d47bdfc4c5370de1f6e711b15727909ddc78fcfe0dc8d92f96685a0bcf84f",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-2.txt": "6f94e41a817b4000b7c5ef4c27800c160a38b4800a9d2513c9662ccfd678cc05",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-20.txt": "fbc6d4de79e84e2d856453f3ed4c3f1197e2604138c361746620562ffc6fc3c0",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-21.txt": "96997fdc84c52f02536fac1a8faf72b3fd4ef65db2d5126bb6c0fdfbae3cf4b4",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-22.txt": "f20f40b9b4b80f460ef1f24d89c1b50b5e82cdacacc96d99113d369d87222458",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-23.txt": "cb25bee2f3d1cb7b3cc9004cbdf6484774363c16d89e206032475dfdcb2fa56b",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-24.txt": "2a812c1bd5067f35ae912fe04b88450be1651c959554778e373ee5b178a92cb8",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-3.txt": "2a9706fb24895b607c00cedbdf95b73aa6c27d825f183ea0a2354c7b3b6d6627",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-4.txt": "b12cd432e7290fa988d2d13d56c966bbca64636213342ecd3524aeff7a6e996d",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-5.txt": "0d6ab624a384520543ca290f50ae06a429c99450eaf8dd528cbd41eeb7471663",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-6.txt": "08d043e8aa3566d0bfd99c5aa50119dfc677ab9e625483f6f0036610cd0fe222",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-7.txt": "2326060b29a9cd2d741dfd5c4acf44b573fe44ffdbd28d9ccb272f656af7f89f",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-8.txt": "543d9ab5df9f0954b3bb1a42e6a493133cd678ba6877b821c1a9e2ec51e949ac",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/entry-9.txt": "91bee0aaa1de5eeeb839bea68d08f3cddaedebb44f4f6493b3ed61da893e433a",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/live.json": "6ad7337a2979d47dd5756e0ebd2f74b8f3fb194efe17c9df34d2e084a3e2f025",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/next.json": "d513955afb14e7d59c45946daa2e5f507a587e2b5dc7801780da0624dd7f676c",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/slot-19.txt": "71e2cd68a2de94a64fd71452a0f720e126c3716ecff30dae6ed62f2f1fef2721",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/slot-20.txt": "ab6652068d099c70a8a7d49524ccd9125b777922a2eb3dcd83d2c2b6c138a740",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/slot-21.txt": "1adcce118ecedcddb4dd2d5a50fa40a126233f633c59562552684f0d81b7f47e",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/slot-22.txt": "ecfadfbd685deab75f92eccc53930067fa518959f80ef85557b6915da843f021",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/slot-23.txt": "328837721c1ef2c369d89d2fdf10b66f45bb1a5e2b0dafc6677a857ac5de9fc9",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/assets/slot-24.txt": "53c1176155e012dc9036f570d872509ef2db4ae60a7cb03b736a9dda1cbc34c7",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/binding.json": "588c3576eeb6110a63cac185fd926776f71040dcac321889ac0b7ea24f4e753f",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/catalog.json": "a716ec7209b28bf2bc47cb6c567e9247f8a7f5eda0a202156a87282db3dbc9bd",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/dataset.json": "8f7c1c39cbef4ca6b81636e7d152bd16597fc049d88f459584b8d11c5ea5a1d1",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/policies.json": "b58d94e91b9ed4da0e0590832c2460781dfd86d151ca61ecf9ba2e1bc0eb555c",
+    "tasks/apply-workspace-retention-policy/environment/workspace/files/seed.json": "4f988283bfffac1833d6461bbcded23f886659b721c2c16b9ba07629343fba6d",
+    "tasks/apply-workspace-retention-policy/environment/workspace/meta.json": "5e26780dc1ead6869b0ed6b63e0b019dc7c48cfeead4d7f84b55846a5f22aac8",
+    "tasks/apply-workspace-retention-policy/environment/workspace/notes/binding.json": "eec6b90c316fca32ef8145af7c1b351e5aa43e910d9faa5b10272c6d0801d43d",
+    "tasks/apply-workspace-retention-policy/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
+    "tasks/apply-workspace-retention-policy/environment/workspace/notes/seed.json": "bd14aa643565b7c3eaaa6bf7da69327650d1e56eda55c631c72e034c332894d9",
+    "tasks/apply-workspace-retention-policy/instruction.md": "f18365218d04a59841199db9010da348cf042a7ae5f80bdd95ec6fb3f590c09a",
+    "tasks/apply-workspace-retention-policy/solution/reference.cjs": "5c505b585a3fc2ea9df63bd67efdcdea06e9245d73006991dae0982f445cd1bc",
+    "tasks/apply-workspace-retention-policy/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/apply-workspace-retention-policy/solution/variants.json": "11499aeb011a5ef8e193d7a385d990718333a2f3d63d86b6a58e88f6e2631514",
+    "tasks/apply-workspace-retention-policy/task.toml": "26aeb16d15113138111876ee2ad39ba5b1064263504ecede61c1507cd7a56a2c",
+    "tasks/apply-workspace-retention-policy/tests/hints.md": "69be10642242c24f1baeb3181a91dc28a8cc653d7cd5010048f9631fe00e13ec",
+    "tasks/apply-workspace-retention-policy/tests/rubrics.yaml": "7a860853f357b2875e2e4399f1b642937b8d52ac953c03de5551166cf7b970e7",
+    "tasks/apply-workspace-retention-policy/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/apply-workspace-retention-policy/tests/test_outcomes.cjs": "7839531a42f044b451a64537f18770b2427427ee901866965a6b0d483c6f79e5"
+  },
+  "status": "experimental-format-example",
+  "accepted_task": false
+}
