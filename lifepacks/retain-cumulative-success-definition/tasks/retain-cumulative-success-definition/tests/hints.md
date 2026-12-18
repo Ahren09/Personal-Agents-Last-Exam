@@ -1,1 +1,1 @@
-Reconcile both April 1 records in Notes, including the archived research discussion. Use the most recent agreement for the audience identified by the original report heading. Join the raw grades by task ID.
+Compare the dated agenda and the archived April 1 meeting decision about the paper. Check the report audience in Files and trace each task ID across stages, including unresolved grades.

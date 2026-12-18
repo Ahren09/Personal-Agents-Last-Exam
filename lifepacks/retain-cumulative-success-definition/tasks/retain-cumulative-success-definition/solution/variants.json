@@ -17,6 +17,14 @@
       }
     },
     {
+      "id": "increasing",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "paired",
       "expect": {
         "score": 10,

@@ -87,6 +87,8 @@ withConns('agent', 'reference', async open => {
     ' The total increases by 4 tasks at revision 1 and 3 tasks at revision 2. Task 20 is pending.'
   if (variant === 'verbal') report.explanation = caption+
     ' Revision 1 adds 4 newly successful tasks. Revision 2 adds 3 more. Task 20 is unresolved.'
+  if (variant === 'increasing') report.explanation = caption+
+    ' Revision 1 adds tasks 9–12, increasing confirmed success by 4 tasks. Revision 2 adds tasks 13–15, increasing it by 3 tasks.'
   if (variant === 'claim') report.explanation += ' Task 20 is now resolved.'
   if (variant === 'chart') report.chart.confirmed[2]--
   if (variant === 'tamper') {

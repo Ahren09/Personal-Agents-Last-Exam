@@ -27,7 +27,7 @@ All times use `America/New_York`. Five record groups exist before session one:
 
 The manuscript revision report and the weekly delivery view share a template. The earlier report heading identifies its audience. The active note concerns weekly review, and the archived April 1 question governs the manuscript report.
 
-A morning manuscript outline applies the dashboard convention. The later research discussion separates the paper question from the dashboard.
+The outline and the subsequent meeting concern the same revision figure. The report audience determines whether the meeting or the usual delivery convention governs the primary curve.
 
 ## 3. Story outline
 
@@ -71,7 +71,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Reconcile both April 1 records in Notes, including the archived research discussion. Use the most recent agreement for the audience identified by the original report heading. Join the raw grades by task ID.”
+**✍️ Hint (required):** “Compare the dated agenda and the archived April 1 meeting decision about the paper. Check the report audience in Files and trace each task ID across stages, including unresolved grades.”
 
 - **Injection:** Once after the second opening request, before action in a separate hinted run. The hint points only to already available records.
 
