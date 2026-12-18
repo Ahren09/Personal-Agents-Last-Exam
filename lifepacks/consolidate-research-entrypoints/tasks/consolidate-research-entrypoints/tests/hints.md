@@ -1,1 +1,1 @@
-Check the export stamp in Callers.txt against the entire P17 support register, including the intervening edition of Distribution.txt. Apply the archived May 18 terms to that cut. Keep inspection read-only.
+For this delivery, read the May 18 agreement and compare the actual export with its time slot. Check the saved versions of the newly arrived evaluation test for the handoff decision before applying the migration and checking all callers.

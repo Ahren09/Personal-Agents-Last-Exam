@@ -1,2 +1,2 @@
 P17 · release desk, June 5
-10:00 | internal maintenance. Temporary branch allocation for P17 exports from 10:00 to 14:00 local. All consumers on these cuts are covered by the caller inventory. Package clients use the unmodified release line.
+10:00 | internal maintenance. P17 can transfer to internal consumers from 10:00 to 14:00. The evaluation team has requested this checkout. Keep compatibility through acceptance.

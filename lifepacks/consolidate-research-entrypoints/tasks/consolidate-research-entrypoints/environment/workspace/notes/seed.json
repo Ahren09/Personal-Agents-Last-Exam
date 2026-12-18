@@ -34,7 +34,7 @@
         {
           "at": "2026-05-18T10:00:00-04:00",
           "title": "Project A maintenance policy · 2026-05-18",
-          "body": "A checkout keeps the support terms in force at its creation, even if the same line ships later. For internal maintenance consolidate selection in run.py and dataset functions in task.py. Migrate all internal callers before retiring the quick launchers. A distribution checkout needs independently usable north and south packages with thin forwarding modules. Keep predictors separate in both."
+          "body": "An internal maintenance slot is provisional. Keep release compatibility until the test handoff records acceptance of this checkout by the internal team. Its signed handoff stays effective after the test is cleaned up. Then put selection in run.py and dataset functions in task.py, move internal callers and retire the quick launchers. Otherwise keep separate north and south packages and thin forwarding modules. Preserve both predictors."
         }
       ]
     },

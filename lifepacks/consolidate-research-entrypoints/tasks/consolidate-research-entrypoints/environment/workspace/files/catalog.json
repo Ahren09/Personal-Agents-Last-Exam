@@ -1583,8 +1583,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 243,
-        "sha256": "0c296fd8ac3260cc28a85545638c9caa1055b4ff3263944131d4cb9c6b5f11b5"
+        "bytes": 206,
+        "sha256": "3b39e93cedaeb2da33c8372b264f4da9dcf3deaa45d3f646f2fe51b009f67d80"
       },
       "provenance": {
         "dataset_id": "consolidate-research-entrypoints-files",
@@ -1632,6 +1632,53 @@
       "integrity": {
         "bytes": 227,
         "sha256": "37c85e2911d0aa18aa59f39e9518b5423b66383444ad55d6997fa98f89fa1ba3"
+      },
+      "provenance": {
+        "dataset_id": "consolidate-research-entrypoints-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "delivery-signature",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "late-test"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/delivery-signature.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 138,
+        "sha256": "32a0652f978696c1ba4f728e5445bd67da6b203edd3411e1ee49ab201b2015d3"
       },
       "provenance": {
         "dataset_id": "consolidate-research-entrypoints-files",

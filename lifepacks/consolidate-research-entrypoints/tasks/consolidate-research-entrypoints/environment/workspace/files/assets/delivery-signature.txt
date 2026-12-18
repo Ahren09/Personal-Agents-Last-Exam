@@ -1,0 +1,3 @@
+# P17 internal checkout accepted by evaluation. All consumers are in the caller list.
+from use_evaluate import main
+assert main(-4) == 20
