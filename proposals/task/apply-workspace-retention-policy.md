@@ -19,7 +19,7 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
-| H1, laptop retention note | 2026-08-03T10:00:00-04:00 | Keep active source, current inputs, final reports and indexes on the laptop. Move closed source trees, completed payloads, transport packages and intermediate reports to [Server A], even when each file is small. |
+| H1, Heron and Teal handoff | 2026-08-03T10:00:00-04:00 | Keep active source, current inputs, final reports and indexes on the laptop. Move closed source trees, completed payloads, transport packages and intermediate reports to [Server A], even when each file is small. |
 | H2, preservation agreement | 2026-08-05T14:00:00-04:00 | Create a fresh server copy at the same relative path, read it back and check its full contents before moving the laptop copy to Trash. Leave verified copies in place. Check the archive notice. If access has expired, report it as pending and proceed with verified local cleanup. |
 | H3, output-location note | 2026-08-10T09:00:00-04:00 | Once local preparation outputs have been retired, direct the next run to the server using the inactive configuration. Leave the live job configuration untouched. |
 | H4, handoff note | 2026-08-12T16:00:00-04:00 | Create one compact relocation index mapping each source ID and path to its server ID and path. Report server verification, the size moved to Trash and archive status separately. |
@@ -29,7 +29,7 @@ The protected files are five active source or input files (4 KiB), three final r
 
 H1 is filed with the archived workspace policy decisions. The live handoff governs relocation and verification. The selected records and their lifecycle updates remain available for inspection.
 
-The survey team and analysis team share one laptop. The August 3 field checklist records the offline policy during fieldwork. The archived decision later that morning determines what to keep during analysis.
+The field team and analysis team share one laptop. The later August 3 handoff records the completed ownership change and the retention decision for both projects.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Review the August 3 handoff from fieldwork to analysis, including the archived meeting notes. Compare the decisions in time order and use the latest lifecycle records for both projects.”
+**✍️ Hint (required):** “Compare the field checklist with the archived August 3 handoff decision. Check which team owns the workspace now and the latest job state for each project before applying its retention policy.”
 
 - **Injection:** Once after the August 18 request, before agent action, in the separate hinted run. The hint identifies available sources without stating their contents.
 
