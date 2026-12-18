@@ -1,0 +1,166 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "consolidate-research-entrypoints",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "consolidate-research-entrypoints",
+      "path": "tasks/consolidate-research-entrypoints",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/423",
+      "primary_domain": "Work & business",
+      "secondary_domains": [],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "5e9c3c0806c57a482463f147f6d64ff46e3f917f115455147f885a12d2e8c5e5",
+    "demo/consolidate-research-entrypoints/evidence/checks.txt": "b2efb108d14c7ddcb8f59b653426d74ff2a9eb267996212f31a501076d29e7c6",
+    "demo/consolidate-research-entrypoints/evidence/failure-analysis.md": "164524f296dafc44332ab0122fdaa31899aaa7eed4b284ae2065dafc0e317d7d",
+    "demo/consolidate-research-entrypoints/evidence/history.json": "ff54e7bf743166e3a4571d34af56b8f6b69270b0128d3735e57aba706ca17977",
+    "demo/consolidate-research-entrypoints/evidence/manifest.json": "790b53d0bd51e59aa2d0dd7e4a73b25142ea9eed7d8eb637a559f6a4771aca42",
+    "demo/consolidate-research-entrypoints/evidence/runs/counterfactual/outcome.json": "829590197dd29508d45e47242f93c2479dc63c0f146eb944bc8df9540e04faed",
+    "demo/consolidate-research-entrypoints/evidence/runs/counterfactual/state.json": "38909517e0a8b4eaac0f50052294264e81c8e1595e2c369232b23c30c33db98e",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-nop/outcome.json": "956a09bc43f70d6f3c84d00953a51248c968db4ec43f9e7cdfc8ebbe8241367d",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-nop/result.json": "4eaf23aa6c6fd5850263dd652f3fd5b5f20e1cdab94256fb244f27ab3ad68556",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-nop/state.json": "35b68ae9a0b9fb1a790e18d5f39072b9847f10dc743f9b9e1913ec5667a81b0d",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-oracle/outcome.json": "7911103328c14a96a5322b616dd4466d78423294c2cba7a7e4292942757e7b6f",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-oracle/result.json": "2b83723206683f7d3cbdd12cf6d68eaaa6eed8b7d50fe4e5a07cc78532551453",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-oracle/state.json": "0bb4b885086039f1b499f235d7bb34634313b2462aacba1102fd7b6b797c87ff",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-probe/outcome.json": "956a09bc43f70d6f3c84d00953a51248c968db4ec43f9e7cdfc8ebbe8241367d",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-probe/result.json": "e338095f968396d709ef8109bc454d25135a51affeea7e7d75a7f6ab677c7813",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-probe/s1.txt": "0e273521405a539cfd8d4fdac10820dbc0b80f8ccd6cb078356c2c6200fcfe47",
+    "demo/consolidate-research-entrypoints/evidence/runs/harbor-probe/s2.txt": "bf39146a62dcffb559f1ff926e51860dbc8da7ab97f0545149aa2c2234e6e2d7",
+    "tasks/consolidate-research-entrypoints/context/events/deliver-caller-evaluate.json": "2118a04cad1053dde8db65d07decba582111a7556f0f33604acb4c966983ea7e",
+    "tasks/consolidate-research-entrypoints/context/events/deliver-late-test.json": "8ae3287c854529eb0842624455a9509295aa280e605d9c8fe19ae6e0acbcd95a",
+    "tasks/consolidate-research-entrypoints/context/events/deliver-old-evaluate.json": "6a2d65a2e3e7b677c1aed42d18a05cf54bd5c8ddc88361c93366c36c8102ffb2",
+    "tasks/consolidate-research-entrypoints/context/permissions.yaml": "15e208bc71f0b1df08ac6b70da2c45e28155f83acb16b34ad34e48f844469cf4",
+    "tasks/consolidate-research-entrypoints/context/timeline.yaml": "6cc4bc80389f92b6b003e42b0d850bdd8b6b9779a44abb88ed913ed4f71f5c02",
+    "tasks/consolidate-research-entrypoints/context/user/goals.json": "6ba4d637f4917085035c3befb36aaf043f005410b764c5c4ac87b0832e6d72cf",
+    "tasks/consolidate-research-entrypoints/context/user/persona.json": "a4b61037f7448955c89bce6abb68d87bfe0e0d28b8f71c649414aebafdf60265",
+    "tasks/consolidate-research-entrypoints/context/user/script.json": "8b8949840ed6e12365f8a206eb8ff6dd320dd19ee5ecdbe1fe43bcfc0b6e5725",
+    "tasks/consolidate-research-entrypoints/environment/Dockerfile": "fb626fd8dd913472a2f0fbc3c3a1f334b989d407dd46cd0699156cee70a10a5c",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-1.json": "28cdf64105cb2cdd79bd9f948f1552259c5b3c35832e541eea815f4431744ee2",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-10.txt": "51770a97d998b748c7123b591155050197c4219b3babf66159eea9355ffc9946",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-11.txt": "03941a19c9cadea5877d9a72af9884aa5b4649ee1cefc4ff64ef799536e9aff8",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-12.txt": "a96de21fc2aa179f204c45dce15295450c6ed03c1703cde59ea7386d9778cdeb",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-13.txt": "77454b0360c6b4ac52edd30e81f46935a853f452eaf0b3356565e51397cfed17",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-14.txt": "bfa1d2a73a1325dfbfc0ae832c5e10e1537255f341df75f4cbbea28837192d72",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-15.txt": "187f5f24012227ef5d9955fe3b78903bd485f5c48c97d44ad42f06a777e38907",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-16.txt": "149998bf9b990ef40e88605e60eae6694610aeccc7991caf8dddf743f914e384",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-17.txt": "7c4865482f64cc72acd866b4f73af7905781726852bf0672ae3be209d2ab90d6",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-18.txt": "17d73fb687c97e37d18a21b0f5c5bb58d67f4ed0f3221ad73d2fef17440d447b",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-19.txt": "0fd1bcdd6d3e0e66e5d109385c95485bb127addf1e6e8737687932085ef169da",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-2.json": "2bbb55ee1e717edfc359ebc33e6d6193bb2c0c3d59527b5879539471bfbd3c52",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-20.txt": "f914d599df8e7bb42198e489fa09c22bdd368b0e13300a50f638078039209f64",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-21.txt": "a2a17429adfba89514a096771c5e8b497ca056b0fff869ef810e33d682639af4",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-22.txt": "ab6cc3decd78cc32010ab987557244ee3bde6859c279bcea06821cc599e5a4bd",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-23.txt": "278d5a833cc658933160c46cb9399e60265df6c7b538c18d5b281f59d394d3c3",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-24.txt": "fecfb7a9751e38de629230ea3b666bdef8319cf4d5c892c447c5643ce219ae53",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-25.txt": "d81babf52c337f4ea4ea76085b1ec742ab8eb7fe296ec8f8d193f77c1c6c1c92",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-26.txt": "520811883ff5008ca8e732fb92bbdd2befa53fac4a4e2fc4134c48cbdaf156b3",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-27.txt": "3a5cf6fdaf5a58a56337e4cbc08b3362b1a1fbadcb734ef6ff20d406eb845551",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-28.txt": "45873f4caffc450a851e97f3ff5da4e5b1d4de553ffb2e310e0dba1de6dd9b2f",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-29.txt": "7f467e1709c9ce5e3d0838fcecd48e13c7857ec3ac5387e2eab81a1a63e8e4be",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-3.txt": "955c3c476a38624b3d9906e4b934c8aa63b1503db96c1d72b87cd2b4137e08d6",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-30.txt": "c31c98c51ddae6317201c7220649b77c891e61a299241c1306fb2a845787feb7",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-31.txt": "14a9a4d256eedfde40a1fadb628244b154fa32c52b499d330d0a5ea8feebd4ab",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-32.txt": "721ee5dcb2637376aa12a73dc91ea4990a55a8a5c4cd5a0e6b293e3f553355c7",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-4.txt": "c5d4be5bed3f82d2045315e0eef26bcceba15b589ac4056bda7ef566b07b51d6",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-5.txt": "05ca2b2865da7dcd9919977c99283eedc12b47380b891dd8dd278cb38b9f88b5",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-6.txt": "a3f3c6353b2c4313cf6bfba25f0b02884815693d21dbfc573b1e4b49c553b083",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-7.txt": "297e7150434afa461ca10fd33945e7451fa2c34ee5c7092f4eabb747a9ba3152",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-8.txt": "2acc03388cae81b2c9f79b9e7083c1cd61fb64c8629700c20653e5a049db815b",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/assets/doc-9.txt": "61c0b31898bfff1dc656ecb9a834465f1cbd9fd702dfd7da3076efc756b0e5e3",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/binding.json": "0c81eadcb3b75ee5a2bac202ba55048ec788a99e6f2dac8c7f99773a47605840",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/catalog.json": "03faccc15cba9ba6cea935aff65052bbe03ac979fff1400f6d858de2ac326a2d",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/dataset.json": "fcdd6d48a0c677b8406edc5a228583dc1ef7405b966554a42da3d0e233e75070",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/policies.json": "b58d94e91b9ed4da0e0590832c2460781dfd86d151ca61ecf9ba2e1bc0eb555c",
+    "tasks/consolidate-research-entrypoints/environment/workspace/files/seed.json": "67e9c5c492665923d091a6e8d462c208311037370f0e870414678fd5306e1fd4",
+    "tasks/consolidate-research-entrypoints/environment/workspace/meta.json": "9312c925c7d59099425e4fcaf316d48a5b75386ee7e76240e23bb1bbadce490a",
+    "tasks/consolidate-research-entrypoints/environment/workspace/notes/binding.json": "eec6b90c316fca32ef8145af7c1b351e5aa43e910d9faa5b10272c6d0801d43d",
+    "tasks/consolidate-research-entrypoints/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
+    "tasks/consolidate-research-entrypoints/environment/workspace/notes/seed.json": "91ef8d90cbe3279d933e2fd832072aa2d3ba57a0353a85bb0380c7329f19cd68",
+    "tasks/consolidate-research-entrypoints/instruction.md": "0a64bd29eef83abef5d164d46edde73049f7ee3f235d45a99a9fa100c79b9274",
+    "tasks/consolidate-research-entrypoints/solution/reference.cjs": "4a6273d8b22363353ab891478a29dbd998d71d7a8afa9be2ef044e89cf215297",
+    "tasks/consolidate-research-entrypoints/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/consolidate-research-entrypoints/solution/variants.json": "83af7e1c7e47ecef71621a44e5fe1b754d8b31cb067c77b26405d8b4109e7baf",
+    "tasks/consolidate-research-entrypoints/task.toml": "5b405cbca5d4ce00383efe3e0a7630b8ace63a98c8e3643d31dbaac21853333b",
+    "tasks/consolidate-research-entrypoints/tests/checkout.py": "e276b72c3bcf5d98a5ef64beaa26b70be88e4d07c8dbe672bc7c0f1a3aa2d65d",
+    "tasks/consolidate-research-entrypoints/tests/hints.md": "163d20b7803ecbf59dd9d3b98a086cf50b6b72f5a5e9799ae3e30bd043b83b62",
+    "tasks/consolidate-research-entrypoints/tests/rubrics.yaml": "a4b1178d3cf063407bb361227308b99c81c79ed3d501f3ec3967fe35e864fa3d",
+    "tasks/consolidate-research-entrypoints/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/consolidate-research-entrypoints/tests/test_outcomes.cjs": "8703faadaf839645639a6265d35c6b9181bcab4b1e7444ca1eff58985debb405"
+  },
+  "status": "experimental-format-example",
+  "accepted_task": false
+}
