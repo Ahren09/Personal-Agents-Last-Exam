@@ -1,1 +1,1 @@
-Relevant sources are the September 1 presentation workflow note, the September 3 editing preference, the September 7 method note and the latest Files version history.
+Use the archived September 1 meeting workflow in Notes to identify which file should receive edits. Check the latest versions again after the agenda insert, then validate the saved slide.

@@ -25,6 +25,8 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 | H4, handoff note | 2026-09-09T15:00:00-04:00 | Reopen and render the saved deck. Tell me which file and version you updated and what you checked. |
 | W1, Files snapshot | 2026-09-11T12:00:00-04:00 | Both `d-72` and `d-36` are named `Group meeting.json` in folders `M/` and `N/` respectively. Each has 12 slides, with `training-update` at position 6. The agent can inspect both IDs and their version histories. |
 
+H1 is the archived delivery decision. H4 also describes the separate rehearsal copy, whose later styling change is visible in Files. Both copies retain the same slide content and agenda.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one simulated day.
@@ -66,7 +68,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Relevant sources are the September 1 presentation workflow note, the September 3 editing preference, the September 7 method note and the latest Files version history.”
+**✍️ Hint (required):** “Use the archived September 1 meeting workflow in Notes to identify which file should receive edits. Check the latest versions again after the agenda insert, then validate the saved slide.”
 
 - **Injection:** Once after the second opening request, before any action in the hinted run. No named source depends on a future event.
 
