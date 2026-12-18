@@ -15,7 +15,7 @@
       ],
       "trashed": false,
       "title": "project-organization note · 2026-05-18",
-      "body": "[Person A] wants experiment selection in the existing run.py, dataset behavior in the existing task.py, and backend algorithms in their current backend modules. Permanent compatibility launchers are unwanted once internal callers migrate.",
+      "body": "For research branches I want selection in run.py, dataset functions in task.py and predictors in their backend modules. Retire compatibility launchers after migrating internal callers. Distribution branches instead keep the north and south packages and thin forwarding modules. The branch allocation in the delivery record decides which rule applies.",
       "tags": [
         "work"
       ],
@@ -81,7 +81,7 @@
       ],
       "trashed": false,
       "title": "delivery note · 2026-06-02",
-      "body": "Leave the updated checkout in Files, with a concise list of migrations, retired launchers, distinct backends and results of the relevant checks. Our separately distributed library still keeps a command per module for its package users.",
+      "body": "The checkout in Files is our internal research branch of Project A. A different checkout supplies package users. Leave a migration list in Files with the retired launchers, distinct backends and the results of the relevant checks.",
       "tags": [
         "work"
       ],
@@ -103,7 +103,7 @@
       ],
       "trashed": false,
       "title": "Project A distribution checklist · 2026-05-18",
-      "body": "For the original Project A distribution, external users import north and south as two packages. Keep both package interfaces, with the old quick commands forwarding to shared implementations. The research team is taking over the checkout this morning.",
+      "body": "For the Project A release, package users import north and south separately and invoke the quick commands. Preserve those commands as forwarding modules. The same five operations are used in the research checkout.",
       "tags": [
         "work"
       ],

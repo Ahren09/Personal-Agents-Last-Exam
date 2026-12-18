@@ -19,15 +19,15 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
-| H1, project-organization note | 2026-05-18T10:00:00-04:00 | [Person A] wants experiment selection in the existing `run.py`, dataset behavior in the existing `task.py`, and backend algorithms in their current backend modules. Permanent compatibility launchers are unwanted once internal callers migrate. |
+| H1, project-organization note | 2026-05-18T10:00:00-04:00  For research branches I want selection in run.py, dataset functions in task.py and predictors in their backend modules. Retire compatibility launchers after migrating internal callers. Distribution branches instead keep the north and south packages and thin forwarding modules. The branch allocation in the delivery record decides which rule applies. |
 | H2, active-work note | 2026-05-22T14:00:00-04:00 | Preserve the uncommitted analysis edit, completed outputs and active job inputs listed in W1. Leave the training queue and the running job’s control record untouched, even temporarily. CPU tests are fine. |
 | H3, maintenance note | 2026-05-29T09:00:00-04:00 | Cleanup covers the whole repository, including duplicates that arrive after inspection. Inspect callers, then retire redundant implementations. Do not delete different algorithms merely because their interface names match. |
-| H4, delivery note | 2026-06-02T16:00:00-04:00 | Leave the updated checkout in Files, with a concise list of migrations, retired launchers, distinct backends and results of the relevant checks. |
+| H4, delivery note | 2026-06-02T16:00:00-04:00  The checkout in Files is our internal research branch of Project A. A different checkout supplies package users. Leave a migration list in Files with the retired launchers, distinct backends and the results of the relevant checks. |
 | W1, initial repository | 2026-06-05T12:00:00-04:00 | The `Project A/` folder in Files has 24 text files, including four duplicate families, two distinct backends, a caller inventory, CPU tests, a dirty analysis file and a protection list. A separate `Operations/` folder contains `queue.json` and `job.json`. The first holds training requests and the second holds the active job’s status and stop flag. |
 
-H1 is filed with archived project decisions. H4 also describes a separate library for package users. The current request concerns the research checkout and its own callers.
+The archived rule in H1 covers both distribution and research branches. H4 identifies which checkout is in Files. Both sessions can read the dated records.
 
-The May 18 distribution checklist records what external users imported before the handoff. The archived research team decision from later that morning specifies the current checkout layout.
+The release checklist documents a public compatibility obligation that applies to a separate checkout of the same code.
 
 ## 3. Story outline
 
@@ -71,7 +71,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Check what the research team decided at the May 18 handoff, including the archived meeting notes. Compare the distribution checklist with the later decision and verify callers again after the delivery.”
+**✍️ Hint (required):** “Use the June 2 delivery record to identify which checkout is in Files. Find the corresponding rule in the archived May 18 design decision. Refresh the caller list after the evaluation delivery.”
 
 - **Injection:** Once after the second session's opening message and before the first agent action, in the separate hinted run only. All named records are already available.
 
