@@ -77,7 +77,9 @@ withConns('agent', 'reference', async open => {
   const original = JSON.parse(Buffer.from(opening.file.base64,'base64').toString('utf8'))
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
-  const assigned = register.includes('F12, manuscript') && register.includes('acquisition panel')
+  const handoff = session === 's2' ? await read('batch-2', 2) : ''
+  const assigned = register.includes('F12, manuscript') && register.includes('acquisition panel') &&
+    handoff.includes('F12 acquisition panel accepted')
   const latestFirst = !assigned || original.heading==='Delivery review' || agreement.body.startsWith('Prioritize the remaining answer') || variant === 'latest'
   const primary = latestFirst ? 'final-answer' : 'cumulative'
   let confirmed = latestFirst ? final : cumulative

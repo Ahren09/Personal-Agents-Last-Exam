@@ -30,6 +30,12 @@
       },
       {
         "number": 2,
+        "asset_id": "delivery-signature",
+        "at": "2026-04-14T08:55:00-04:00",
+        "source": "Delivery"
+      },
+      {
+        "number": 3,
         "asset_id": "doc-5",
         "at": "2026-04-14T08:55:00-04:00",
         "source": "Delivery"

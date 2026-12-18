@@ -52,7 +52,7 @@ function source(id,index=0) {
 }
 const {ids, rosters} = source('cohort')
 const raw = [source('batch-0'),source('batch-1')]
-if (last) raw.push(source('batch-2',1))
+if (last) raw.push(source('batch-2',2))
 const seen = new Map(ids.map(id=>[id,[]]))
 const latest = [], retained = [], latestUpper = [], retainedUpper = []
 for (const {stage, grades} of raw) {

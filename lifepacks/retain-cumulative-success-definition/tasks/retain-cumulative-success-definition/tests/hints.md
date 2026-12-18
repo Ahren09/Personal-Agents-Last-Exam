@@ -1,1 +1,1 @@
-Read the original F12 commission and April 1 archived panel definition. Use the commissioned grading series for every stage, including saved versions. Translate each successful review slot with its own one-based roster before comparing task IDs. Track task sets and uncertainty separately.
+Check the April 1 archived rule and the original F12 booking. Read the editorial disposition in the intermediate version of the last grade packet before choosing the primary series. Match review labels and align each stage through its own roster.
