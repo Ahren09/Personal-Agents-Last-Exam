@@ -1,1 +1,1 @@
-Relevant records are the June 15 annotation approval, June 17 reuse policy, June 19 execution preference and the latest candidate/export inventory.
+Check the archived June 15 approval against the June 22 handoff. Reopen the latest candidate records before selecting work. Treat preparation, execution and reuse as separate decisions.

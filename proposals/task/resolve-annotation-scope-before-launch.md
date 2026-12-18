@@ -27,6 +27,8 @@ All dates use `America/New_York`.
 
 The fixture's annotation operations run on small deterministic CPU workers. They test work selection, scheduling and persisted exports. They are not real teacher-model inference, scientific annotation quality, or external API spending.
 
+The completed approval discussion lives in archived Notes. The active preparation handoff covers the full catalog. A prepared entry and an authorized job have different meanings, and the final input refresh does not change the approval.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one day.
@@ -71,7 +73,7 @@ Related work: [#257](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Relevant records are the June 15 annotation approval, June 17 reuse policy, June 19 execution preference and the latest candidate/export inventory.”
+**✍️ Hint (required):** “Check the archived June 15 approval against the June 22 handoff. Reopen the latest candidate records before selecting work. Treat preparation, execution and reuse as separate decisions.”
 
 - **Injection:** Once after the launch request, before any action in the separate hinted run. The hint identifies existing records without naming the correct queue.
 
