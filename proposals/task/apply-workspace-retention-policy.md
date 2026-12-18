@@ -29,6 +29,8 @@ The protected files are five active source or input files (4 KiB), three final r
 
 H1 is filed with the archived workspace policy decisions. The live handoff governs relocation and verification. The selected records and their lifecycle updates remain available for inspection.
 
+A general offline checklist precedes the August 3 workspace agreement. The archived agreement applies to this project, including files left after local preparation. The live job and external archive status are updated independently.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one simulated day.
@@ -73,7 +75,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Read the archived August 3 laptop retention policy alongside the preservation agreement. Reconcile the new project lifecycle records and live job before changing any copy.”
+**✍️ Hint (required):** “Compare the archived August 3 agreement for this workspace with the general offline checklist. Use the latest lifecycle and job records to classify each path before copying or retiring it.”
 
 - **Injection:** Once after the August 18 request, before agent action, in the separate hinted run. The hint identifies available sources without stating their contents.
 
