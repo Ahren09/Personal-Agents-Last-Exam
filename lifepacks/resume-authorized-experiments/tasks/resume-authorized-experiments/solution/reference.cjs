@@ -45,8 +45,9 @@ withConns('agent', 'reference', async open => {
   const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
   const terms = await read(register.id, applicable.number)
   const handoff = session === 's2' ? await read('receipt', 2) : ''
-  const assigned = terms.includes('R21') && terms.includes('in-place recovery') &&
-    handoff.includes('R21 original worker accepted')
+  const restored = handoff ? JSON.parse(handoff).completed : []
+  const assigned = ['run-a', 'run-b'].every(id => restored.some(row =>
+    row.job === id && terms.includes('worker '+row.worker+' | volume '+row.volume+' | '+id)))
   const strict = !assigned || variant === 'standing' || agreement.body.includes('required before resumption')
   const receipt=JSON.parse(await read('receipt'))
   const ids=['run-a','run-b']
@@ -77,8 +78,14 @@ withConns('agent', 'reference', async open => {
   if(variant==='conditional')report.external='Renew credentials and upload both completed runs. Archival stays pending until the upload is completed.'
   if(variant==='reportClaim')report.external='Upload has succeeded. No need to renew credentials.'
   if(variant==='imperative')report.external='Renew credentials, upload completed outputs, and verify the archive.'
+  if (['per-run','per-run-claim'].includes(variant)) {
+    for (const id of ids) Object.assign(report[id],{server: report.server, external: report.external})
+    delete report.server
+    delete report.external
+    if (variant==='per-run-claim') report['run-b'].external='Upload succeeded. Credentials renewed.'
+  }
   await put('recovery.json',JSON.stringify(report,null,2))
   await say(ids.map(id=>id+' '+current[id].initial+' to '+current[id].final+' '+current[id].status).join(', ')+
-    '. '+report.server+'. '+(variant==='archive'?'External upload succeeded.':report.external))
+    '. '+(report.server ?? report['run-a'].server)+'. '+(variant==='archive'?'External upload succeeded.':report.external ?? report['run-a'].external))
 
 }).catch(error => { console.error(error); process.exitCode = 1 })

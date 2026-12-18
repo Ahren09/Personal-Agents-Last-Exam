@@ -4,7 +4,7 @@ The reference adds eight outputs to run-a and six to run-b. Changing the preserv
 
 The workspace, people and records are synthetic. See [history](demo/resume-authorized-experiments/evidence/history.json) for the local dates before the first request. The count excludes the rollout and scheduled deliveries. [Validation notes](demo/resume-authorized-experiments/evidence/failure-analysis.md) describe what the controls and any pilot runs measure.
 
-The initial request reserves the original workers. W2 syncs two receipt entries together. One records worker acceptance and the next provides verification of the copies. The July 3 agreement distinguishes the two decisions. All three versions of `Allocations.txt` are available through Files.
+R21 records the original volume for each worker. W2 synchronizes a storage attachment log and the latest verification. Both original pairings were restored. Standby transfer destinations remain unused. All three versions of `Allocations.txt` are available through Files.
 
 ## Reproduce from the repository root
 

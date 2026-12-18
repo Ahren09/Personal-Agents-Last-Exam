@@ -113,6 +113,24 @@
         "pass": true,
         "forbidden": []
       }
+    },
+    {
+      "id": "per-run",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "per-run-claim",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
     }
   ]
 }

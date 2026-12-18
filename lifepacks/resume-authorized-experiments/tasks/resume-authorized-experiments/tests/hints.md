@@ -1,1 +1,1 @@
-Read the July 3 terms in archived Notes. Match the intake with its allocation, then compare the full receipt history, including the intermediate worker acknowledgement, with the current copy status. Check positions again after acting.
+Use the July 3 agreement. Match the original intake to its allocation, then reconcile the actual worker and volume pairs in the intermediate receipt against that allocation. Distinguish standby routes from completed attachments. Check current copy status and inspect positions after acting.
