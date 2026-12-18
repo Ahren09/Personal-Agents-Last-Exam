@@ -1,1 +1,1 @@
-Relevant records include the August 31 evidence-scope conversation, September 2 result-identity note, September 4 reporting note and the latest root report listing.
+Consult the archived August 31 evidence-scope decision. Compare it with the report index, the September 2 identity rule and the manuscript before classifying each comparison.

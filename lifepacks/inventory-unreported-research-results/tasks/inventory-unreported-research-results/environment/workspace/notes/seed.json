@@ -20,7 +20,7 @@
         "work"
       ],
       "pinned": false,
-      "archived": false,
+      "archived": true,
       "attachments": [],
       "revisions": []
     },
@@ -81,7 +81,7 @@
       ],
       "trashed": false,
       "title": "Delivery/availability note · 2026-09-07",
-      "body": "Produce one source-linked inventory with an explicit search boundary, a list of source files covered and proposed placement. Do not edit the paper or start computation. One focused clarification reply is available after the final request.",
+      "body": "Produce one source-linked inventory with an explicit search boundary, a list of source files covered and proposed placement. The manuscript currently covers the main study. Do not edit it or start computation. One focused clarification reply is available.",
       "tags": [
         "work"
       ],
