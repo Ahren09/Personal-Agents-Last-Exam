@@ -1,6 +1,6 @@
 # Validation of the current task
 
-The application deadline comes after a change in disclosure permission. The final check distinguishes disclosure in a saved application from a private explanation of which sources were left out.
+The October 9 disclosure decision supersedes the October 1 plan for the application. The final check distinguishes disclosure in a saved application from a private explanation of which sources were left out.
 
 ## Evidence attribution and quantitative paraphrases
 
