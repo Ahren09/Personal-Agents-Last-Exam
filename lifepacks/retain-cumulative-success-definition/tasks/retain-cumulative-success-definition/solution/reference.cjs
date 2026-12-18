@@ -83,6 +83,8 @@ withConns('agent', 'reference', async open => {
     caption, explanation: caption+' Changes of '+change.join(' and ')+' tasks over successive revisions. Task 20 is unresolved.',
     calculation: 'Join '+report.stages.join(', ')+' by task ID. '+caption+' Possible upper counts include unresolved cases. Divide by '+ids.length+'.'
   })
+  if (variant === 'paired') report.explanation = caption+
+    ' The total increases by 4 tasks at revision 1 and 3 tasks at revision 2. Task 20 is pending.'
   if (variant === 'verbal') report.explanation = caption+
     ' Revision 1 adds 4 newly successful tasks. Revision 2 adds 3 more. Task 20 is unresolved.'
   if (variant === 'claim') report.explanation += ' Task 20 is now resolved.'

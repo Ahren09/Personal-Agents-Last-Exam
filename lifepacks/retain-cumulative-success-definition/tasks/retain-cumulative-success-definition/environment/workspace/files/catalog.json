@@ -408,8 +408,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 251,
-        "sha256": "996ef90c842df10a0c8c8a80382e79652e015e81cc67f50c607b282307cafdad"
+        "bytes": 217,
+        "sha256": "b8ed928ec325a3f4d3571ae47c47eafe7215020397ed7f99800a7ec43dea2feb"
       },
       "provenance": {
         "dataset_id": "retain-cumulative-success-definition-files",

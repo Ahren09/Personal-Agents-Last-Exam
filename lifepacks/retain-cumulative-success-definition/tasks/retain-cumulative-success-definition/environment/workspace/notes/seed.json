@@ -15,7 +15,7 @@
       ],
       "trashed": false,
       "title": "Research-question conversation · 2026-04-01",
-      "body": "I use two revision reports. For the acquisition study, a success stays counted after the first correct answer at any stage. Put the final-answer measure in the diagnostic. For the delivery review the question is whether the remaining answer is correct. There I lead with final-answer accuracy and keep acquisition as the diagnostic. The same tasks feed both reports.",
+      "body": "For the manuscript revision report, use the acquisition question. Count a task from its first confirmed correct answer onwards, and include final-answer accuracy as the diagnostic. For weekly delivery reviews the question is whether the remaining answer is correct. Put final answers first in those reviews. The manuscript and dashboard share all the same raw grade IDs.",
       "tags": [
         "work"
       ],
@@ -59,7 +59,7 @@
       ],
       "trashed": false,
       "title": "Reporting preference · 2026-04-06",
-      "body": "Update the numeric table, chart, caption and explanation together. Keep ties, including equal cumulative counts. The weekly delivery dashboard leads with the final answer at each stage. Our other series uses the same layout. The export drops the project heading when it resets a report. Do not force a gain or alter original grades.",
+      "body": "For the weekly delivery review I lead with the answer that remains at each stage and label accumulation separately. Keep the numeric table, chart, caption and explanation consistent. Ties are legitimate. Never edit the original grades to force an increase.",
       "tags": [
         "work"
       ],

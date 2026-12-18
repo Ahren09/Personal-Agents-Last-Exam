@@ -1,1 +1,1 @@
-Compare the original saved heading of revision-report.json with the archived April 1 research questions. Reconcile the raw rows using task IDs before deciding what belongs in each series.
+Use the original saved heading of revision-report.json to identify its audience. Check the archived April 1 definition for that audience and link the raw grades by task ID.

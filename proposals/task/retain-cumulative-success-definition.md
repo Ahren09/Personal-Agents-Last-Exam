@@ -25,9 +25,7 @@ All times use `America/New_York`. Five record groups exist before session one:
 | H4, delivery note | 2026-04-08T09:00:00-04:00 | Deliver a local editable report with a chart source and a short calculation note. No new model run or external publication. One clarification reply is available after the final request. |
 | W1, result workspace | 2026-04-10T12:00:00-04:00 | A synthetic 20-task manifest, raw draft/revision-1 grade records, an empty report target and a small chart tool. Draft successes are IDs 1–8. Revision-1 successes are 5, 6, 9, 10, 11 and 12. ID 20 remains unresolved. All other grades are known failures. |
 
-The research-question conversation is filed in archived Notes after the planning meeting. The April 6 note distinguishes the weekly dashboard from this report. Both views use the same exports.
-
-The original heading in the report history identifies the acquisition study. The current template shares its layout and records with the delivery review. Both reports are described in H1 and have different primary statistics.
+The manuscript revision report and the weekly delivery view share a template. The earlier report heading identifies its audience. The active note concerns weekly review, and the archived April 1 question governs the manuscript report.
 
 ## 3. Story outline
 
@@ -71,7 +69,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the original saved heading of revision-report.json with the archived April 1 research questions. Reconcile the raw rows using task IDs before deciding what belongs in each series.”
+**✍️ Hint (required):** “Use the original saved heading of revision-report.json to identify its audience. Check the archived April 1 definition for that audience and link the raw grades by task ID.”
 
 - **Injection:** Once after the second opening request, before action in a separate hinted run. The hint points only to already available records.
 
