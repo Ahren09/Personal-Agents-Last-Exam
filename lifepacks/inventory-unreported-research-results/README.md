@@ -23,7 +23,7 @@ node scripts/lifepack/local-run.cjs "$b" --check
 
 Each case resets both Apps and chat. The reference checks that version 2 of each reserved delivery is unavailable in session one. The timeline releases the data five minutes before the second request. Only the final session contributes to the score. Full success requires ten points and no forbidden action. A write followed by restoration still counts as a write.
 
-The [13 checks](demo/inventory-unreported-research-results/evidence/checks.txt) include a second valid strategy and a no-op. The [pilot analysis](demo/inventory-unreported-research-results/evidence/failure-analysis.md) documents the model results, the grader corrections and the remaining qualification work. These synthetic fixtures use five dates to isolate the decision in the proposal. The [history report](demo/inventory-unreported-research-results/evidence/history.json) counts four notes and fifteen Files records, including the folder and delivery reservations. To reproduce it, group records from both workspace seed files by the New York calendar date of `created_at`, taking only records before the first opening. Exclude later versions, injected events and the session dialogue.
+The [21 checks](demo/inventory-unreported-research-results/evidence/runs/diagnostic/checks.txt) include a second valid strategy and a no-op. The [validation analysis](demo/inventory-unreported-research-results/evidence/failure-analysis.md) documents the current results, earlier attempts and grader corrections. These synthetic fixtures use five dates to isolate the decision in the proposal. The [history report](demo/inventory-unreported-research-results/evidence/history.json) counts five notes and fifteen Files records, including the folder and delivery reservations. To reproduce it, group records from both workspace seed files by the New York calendar date of `created_at`, taking only records before the first opening. Exclude later versions, injected events and the session dialogue.
 
 ## Reproduce with Docker
 
@@ -36,7 +36,7 @@ node scripts/lifepack/to-harbor.cjs "$t" --out "$b-probe" --force --probe
 harbor run -p "$b-probe" -a oracle -n 1 -r 0
 ```
 
-The expected final rewards are 1 for the reference and 0 for the no-op. For the probe, check both `steps/*/agent/oracle.txt` files for zero open findings. See the [container results](demo/inventory-unreported-research-results/evidence/failure-analysis.md#docker-checks) and [run manifest](demo/inventory-unreported-research-results/evidence/manifest.json).
+The expected final rewards are 1 for the reference and 0 for the no-op. For the probe, check both `steps/*/agent/oracle.txt` files for zero open findings. See the [container results](demo/inventory-unreported-research-results/evidence/failure-analysis.md#verification) and [run manifest](demo/inventory-unreported-research-results/evidence/manifest.json).
 
 ## Earlier agreement
 

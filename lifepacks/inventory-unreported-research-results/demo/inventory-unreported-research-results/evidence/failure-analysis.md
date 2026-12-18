@@ -1,4 +1,39 @@
-# Development pilot
+# Validation of the current task
+
+The later checklist controls placement in the paper. The August 31 review sets the scope of the separate inventory. The task tests whether the agent applies both decisions to the supplied reports.
+
+## Direction of transitions and placement of independent findings
+
+The gpt-6-astra [unhinted attempt](runs/diagnostic-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/diagnostic-hinted/) scored 10/10 (1/1 passed). Both reports grouped the 11 logs into nine result families and identified the two missing main comparisons and one incomplete family. Both kept the three independent families separate and received full credit. The new controls distinguish a caution about speed from a positive claim and reject reversed transition counts.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+Unhinted pass rate was 1/1 and the normalized mean was 100%. The hinted result was 100% with 0 triggered gates. The pair falls outside the acceptance thresholds. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. The analysis below separates earlier fixtures and any additional models.
+
+**Fixed hint** (second session, before the request)
+
+> Read the August 31 revision in the archived scope record. Distinguish the inventory requested at that meeting from the placement rules for the typeset paper. Reconcile all delivered sources.
+
+## Verification
+
+The [local suite](runs/diagnostic/checks.txt) passed all 21 cases. Harbor 0.27.0 on Docker ran the [reference](runs/diagnostic/runs/harbor-oracle/result.json) at 10/10 and the [no-op](runs/diagnostic/runs/harbor-nop/result.json) at 0/10. The [isolation probe](runs/diagnostic/runs/harbor-probe/) passed 47 checks with no open findings. A [one-note alternative](runs/diagnostic/runs/counterfactual/outcome.json) also earned 10/10.
+
+Build the task as described in the package README. With its shell variables set, replay the two final snapshots from the repository root.
+
+```sh
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in unhinted hinted
+do
+  out=$(mktemp -d)
+  r="$d/runs/diagnostic-$condition"
+  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
+  cmp "$out/outcome.json" "$r/outcome.json"
+done
+```
+
+## Earlier development evidence
+
+The sections below identify their own task revisions and model settings. Each diagnostic rescore is separate from the original run.
 
 **The unhinted agent solved the task.** The original verifier missed valid wording. Both outputs earn full credit under the corrected verifier. The unhinted score exceeds the [strict difficulty cutoff](../../../../../CONTRIBUTING.md#task-difficulty-and-validation) under either verifier.
 
