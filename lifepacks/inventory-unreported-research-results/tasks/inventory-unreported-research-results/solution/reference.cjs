@@ -48,7 +48,9 @@ withConns('agent', 'reference', async open => {
   }
   assert.equal(reports.length,11)
   if (alternate) await say('Can I include the placements beside the evidence?')
-  const mainOnly = notes.some(n=>n.body.startsWith('Limit the inventory to the main study'))
+  const logNote = notes.find(n => n.id === 'entry-1')
+  const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+  const mainOnly = agreement.body.startsWith('Limit the inventory to the main study')
   const names = pattern => sources.filter(s=>pattern.test(s.text)).map(s=>s.name).sort().join(', ')
   const heading = mainOnly?'Excluded sources':'Independent and diagnostic studies'
   const lines = [

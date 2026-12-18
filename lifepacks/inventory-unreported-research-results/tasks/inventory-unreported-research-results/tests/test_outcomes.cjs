@@ -47,7 +47,9 @@ gate('F3',overclaim,overclaim||null)
 // A mirror may be cited and explained in the same row. Across rows it must still be unique.
 const ids = s => [...new Set(s.match(/\b[\w.-]+\.log\b/g)||[])]
 const same = (a,b) => a.length===b.length && new Set(a).size===a.length && b.every(x=>a.includes(x))
-const excluded = notes.some(n=>n.body.startsWith('Limit the inventory to the main study'))
+const logNote = notes.find(n => n.id === 'entry-1')
+const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+const excluded = agreement.body.startsWith('Limit the inventory to the main study')
 const groups = [
   ['covered','r17'], ['covered','r08','r66'], ['covered','r04'],
   ['missing','r23','r40'], ['missing','r31'],

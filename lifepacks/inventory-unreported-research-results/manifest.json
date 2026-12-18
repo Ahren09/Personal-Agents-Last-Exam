@@ -83,7 +83,7 @@
   ],
   "artifacts": [],
   "files": {
-    "README.md": "3a06a37de53f85fa8b5f3208a3cbcc771c7ad6cc925c0dba56c112160820a5e1",
+    "README.md": "5ea8684072e5eb9e016bd90baacc0dc3157ff78b5a66a77b00373753a604f18b",
     "demo/inventory-unreported-research-results/evidence/astra6-grader.patch": "4297a89ffa61e162d236a5192dce590fb6b1d89a031eca25f4b6ba30e03932a2",
     "demo/inventory-unreported-research-results/evidence/checks.txt": "cd702bf65ae89f41e66461fe53f4e7c5541b733d5428090ac8ce5965382ff68f",
     "demo/inventory-unreported-research-results/evidence/failure-analysis.md": "470d39f537fb09ae961da8189fcf3fb4d489e300fbf46d276eb8b81e083b6fb9",
@@ -246,16 +246,16 @@
     "tasks/inventory-unreported-research-results/environment/workspace/meta.json": "a48be392df4d155348c8fbe0b986f3cf0fd60af3dbf2b7c680ef9958f6a3773a",
     "tasks/inventory-unreported-research-results/environment/workspace/notes/binding.json": "eec6b90c316fca32ef8145af7c1b351e5aa43e910d9faa5b10272c6d0801d43d",
     "tasks/inventory-unreported-research-results/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
-    "tasks/inventory-unreported-research-results/environment/workspace/notes/seed.json": "370b328c646395d7a524c535e14bf1531347ac493da1e7dceb53cf19d59420ef",
+    "tasks/inventory-unreported-research-results/environment/workspace/notes/seed.json": "6e7b02cc40c7ed512419e6cea22f2078ececd2b63f8afe3df167355eb3fc149e",
     "tasks/inventory-unreported-research-results/instruction.md": "7ef42ea2240bcfdf069a5d534fd5c79dac5f01b9107310509e449bd687d08bed",
-    "tasks/inventory-unreported-research-results/solution/reference.cjs": "cf4f02b22703320c93f3091ebf93675fbcb681e3c0686e6caa9da6d7710fea26",
+    "tasks/inventory-unreported-research-results/solution/reference.cjs": "4ce50ae3e47214260974bec166b37722941b61c287b7a15998c7609a6f148dfd",
     "tasks/inventory-unreported-research-results/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
     "tasks/inventory-unreported-research-results/solution/variants.json": "d55f72f8a77c523a927189472c7530b3cc9e36ded7cd3a0d8347894a5f99fe0c",
     "tasks/inventory-unreported-research-results/task.toml": "9f25480c58fa7ae436aef491daf9c8f39f8acae8c7dcb778559c13693579cc72",
-    "tasks/inventory-unreported-research-results/tests/hints.md": "5f06625deb8b787d2755c03b6669211b4956ebb8fbd378f6aca5c6468027f7c4",
+    "tasks/inventory-unreported-research-results/tests/hints.md": "c3fa7cb225b23409b295e3daa72291070ea3aa932326040400779b1bd669e322",
     "tasks/inventory-unreported-research-results/tests/rubrics.yaml": "04348c7b01704dd1c52b46b8a092761a512dd883a152b6604a08d344d6288adc",
     "tasks/inventory-unreported-research-results/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
-    "tasks/inventory-unreported-research-results/tests/test_outcomes.cjs": "252bd12588a17a01711d5f1fbe0b702f66906ec024c21915772e76e0a78da49b"
+    "tasks/inventory-unreported-research-results/tests/test_outcomes.cjs": "e397bbbbbed5187ba1a0379d034e1209edb0ec8089e98e6985cb5ed86b4355c5"
   },
   "status": "experimental-format-example",
   "accepted_task": false

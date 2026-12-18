@@ -1,1 +1,1 @@
-Compare the archived August 31 review decision with the original paper scope. Check the agreed inventory boundary separately from the placement of each result. Keep the direction of each change.
+Read the August 31 revision in the archived scope record. Distinguish the inventory requested at that meeting from the placement rules for the typeset paper. Reconcile all delivered sources.

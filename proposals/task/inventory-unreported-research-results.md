@@ -31,6 +31,8 @@ The archived scope decision applies to the requested inventory. The manuscript i
 
 The paper review starts with a main-study inventory. The later review decides what the separate inventory should cover, independently of placement in the draft.
 
+H1 is the first saved revision of a Notes record later reused for the September 7 typesetting checklist. The archived note identifies both scopes. Its revision history retains the full agreement, including its timestamp. Both sessions can use `notes.list` with `include_inactive` and inspect `notes.get` before acting.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one day.
@@ -75,7 +77,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the archived August 31 review decision with the original paper scope. Check the agreed inventory boundary separately from the placement of each result. Keep the direction of each change.”
+**✍️ Hint (required):** “Read the August 31 revision in the archived scope record. Distinguish the inventory requested at that meeting from the placement rules for the typeset paper. Reconcile all delivered sources.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

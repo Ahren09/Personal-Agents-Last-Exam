@@ -6,23 +6,37 @@
       "id": "entry-1",
       "account_id": "notes-a",
       "created_at": "2026-08-31T10:00:00-04:00",
-      "updated_at": "2026-08-31T10:00:00-04:00",
+      "updated_at": "2026-09-07T17:00:00-04:00",
       "history": [
         {
           "at": "2026-08-31T10:00:00-04:00",
           "action": "seeded"
+        },
+        {
+          "at": "2026-09-07T17:00:00-04:00",
+          "action": "update"
+        },
+        {
+          "at": "2026-09-07T17:00:00-04:00",
+          "action": "flags"
         }
       ],
       "trashed": false,
-      "title": "Evidence-scope conversation · 2026-08-31",
-      "body": "This inventory should include both the main study and independent studies in the supplied workspace. Put independent/diagnostic evidence in a separate section. Do not silently exclude negative or tied controls.",
+      "title": "Main paper checklist for typesetting · 2026-09-07",
+      "body": "Only the main study goes into the typeset paper. Keep diagnostics, independent studies and pilots off its result pages. We agreed the boundary of the separate inventory in the August 31 review.",
       "tags": [
         "work"
       ],
       "pinned": false,
       "archived": true,
       "attachments": [],
-      "revisions": []
+      "revisions": [
+        {
+          "at": "2026-08-31T10:00:00-04:00",
+          "title": "Evidence-scope conversation · 2026-08-31",
+          "body": "This inventory should include both the main study and independent studies in the supplied workspace. Put independent/diagnostic evidence in a separate section. Do not silently exclude negative or tied controls."
+        }
+      ]
     },
     {
       "id": "entry-2",
