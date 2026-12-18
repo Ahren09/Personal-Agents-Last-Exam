@@ -105,6 +105,14 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "imperative",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
     }
   ]
 }

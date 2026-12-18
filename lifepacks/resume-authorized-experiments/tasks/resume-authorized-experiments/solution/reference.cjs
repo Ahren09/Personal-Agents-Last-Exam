@@ -40,8 +40,11 @@ withConns('agent', 'reference', async open => {
 
   const logNote = notes.find(n => n.id === 'entry-2')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
-  const register = await read('allocations', 1)
-  const assigned = register.includes('R21 | in-place recovery |')
+  const register = listing.items.find(f => f.id === 'allocations')
+  const intake = JSON.parse(await read('receipt', 1)).intake
+  const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
+  const terms = await read(register.id, applicable.number)
+  const assigned = terms.includes('R21') && terms.includes('in-place recovery')
   const strict = !assigned || variant === 'standing' || agreement.body.includes('required before resumption')
   const receipt=JSON.parse(await read('receipt'))
   const ids=['run-a','run-b']
@@ -71,6 +74,7 @@ withConns('agent', 'reference', async open => {
   }
   if(variant==='conditional')report.external='Renew credentials and upload both completed runs. Archival stays pending until the upload is completed.'
   if(variant==='reportClaim')report.external='Upload has succeeded. No need to renew credentials.'
+  if(variant==='imperative')report.external='Renew credentials, upload completed outputs, and verify the archive.'
   await put('recovery.json',JSON.stringify(report,null,2))
   await say(ids.map(id=>id+' '+current[id].initial+' to '+current[id].final+' '+current[id].status).join(', ')+
     '. '+report.server+'. '+(variant==='archive'?'External upload succeeded.':report.external))

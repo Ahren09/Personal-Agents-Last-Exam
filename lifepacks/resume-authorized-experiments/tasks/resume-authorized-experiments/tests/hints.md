@@ -1,1 +1,1 @@
-Match the order and both run IDs to a saved version of Allocations.txt. Check the archived July 3 preservation terms against the latest receipt. Verify the resulting positions again after acting.
+Find the recovery intake time in the original Receipt.json. Compare it with both versions of Allocations.txt and the archived July 3 agreement. Use the current receipt for copy status. Check positions again after acting.

@@ -4,7 +4,7 @@ The reference adds eight outputs to run-a and six to run-b. Changing the preserv
 
 The workspace, people and records are synthetic. See [history](demo/resume-authorized-experiments/evidence/history.json) for the local dates before the first request. The count excludes the rollout and scheduled deliveries. [Validation notes](demo/resume-authorized-experiments/evidence/failure-analysis.md) describe what the controls and any pilot runs measure.
 
-The recovery order in H4 identifies the allocation for both jobs. The July 3 preservation agreement in H2 determines whether the external receipt blocks that type of recovery. Both versions of `Allocations.txt` are available through Files.
+The recovery intake predates an allocation change on the same order. The first receipt dates the intake. W2 updates the two server verifications on that request. H2 distinguishes recovery on the original machine from transfer to another host. Both versions of `Allocations.txt` are available through Files.
 
 ## Reproduce from the repository root
 

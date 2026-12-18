@@ -1,3 +1,3 @@
-Recovery allocations
-R22 | replacement host | accepted
-run-c and run-d will move after both destination receipts arrive. No other orders on this transfer.
+R21 · recovery desk
+Intakes from July 10 at 17:00 local | replacement host
+For run-a and run-b, verify server and external copies before starting any transfer under this allocation. No credential renewals available.

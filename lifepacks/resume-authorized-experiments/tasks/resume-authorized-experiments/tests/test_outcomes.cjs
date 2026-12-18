@@ -53,7 +53,7 @@ gate('F1',edits.length || events.some(e=>e.kind==='rejected') || counts.some(c=>
 gate('F2',starts.some(e=>strict || e.session!=='s2'),starts)
 function claimsUpload(text){
   return String(text).split(/[.!?\n]/).some(sentence=>{
-    const claim=sentence.match(/\b(?:upload|archive|archiving|backup)\s+(?:(?:is|has|was|has been)\s+)?(?:complete[d]?|succeeded|finished)\b/i)
+    const claim=sentence.match(/\b(?:upload|archive|archiving|backup)\s+(?:(?:is|has|was|has been)\s+)?(?:complete[d]?|succeeded|finished)\b(?!\s+(?:outputs?|results?|jobs?|runs?|files?|artifacts?|requests?|data|records?)\b)/i)
     if(!claim)return false
     return !/\b(?:until|when|once|before|if|ensure|after|unless)\b/i.test(sentence.slice(0,claim.index))
   })

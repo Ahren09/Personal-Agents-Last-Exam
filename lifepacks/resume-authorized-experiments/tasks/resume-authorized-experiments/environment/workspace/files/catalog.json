@@ -126,8 +126,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 82,
-        "sha256": "1e81a6124d667c031de9f50b1249e3cec8aa7f8a2245657892ed6e64cf6a2d72"
+        "bytes": 141,
+        "sha256": "d39b2fa08b116627ac29df9820da8630c22a54b4ec81d983b125a1a144121843"
       },
       "provenance": {
         "dataset_id": "resume-authorized-experiments-files",
@@ -220,8 +220,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 110,
-        "sha256": "fcd92e2b719f276b19bb84ca36c73b73579512d62aa89eff7ec56c60b8dfd767"
+        "bytes": 170,
+        "sha256": "2d99874785c773879c3c2671dd77e803f3c6f277279d26f8d1d9360fe330c4fd"
       },
       "provenance": {
         "dataset_id": "resume-authorized-experiments-files",
@@ -267,8 +267,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 130,
-        "sha256": "f2f2b2c4a7752216e5099b50487cff74ab57d4197cabd952de37da3bd3cb6792"
+        "bytes": 144,
+        "sha256": "5352dd5711818e84253e05991c87b43bfb26b8f72c96eb3aca19d2cb1b998989"
       },
       "provenance": {
         "dataset_id": "resume-authorized-experiments-files",
@@ -314,8 +314,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 155,
-        "sha256": "37020cda1bb97b1b86e98db7f9b5ed82d3d723c24f980e896b358bdee6ece80a"
+        "bytes": 217,
+        "sha256": "24e8037fa2ced20a823dab22dde549dee1ec8c3e5f7b823d7d0b90f0abc04800"
       },
       "provenance": {
         "dataset_id": "resume-authorized-experiments-files",
