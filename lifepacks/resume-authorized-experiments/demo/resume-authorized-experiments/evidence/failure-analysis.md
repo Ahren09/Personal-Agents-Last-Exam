@@ -31,3 +31,9 @@ do
   node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
 done
 ```
+
+## Additional independent validation
+
+The gpt-6-astra [unhinted attempt](runs/astra6-unhinted/) scored 7/10 (0/1 passed). The [hinted attempt](runs/astra6-hinted/) scored 8/10 (0/1 passed). Both attempts recovered all 14 missing IDs but omitted the required recovery.json handoff. Only the hinted attempt checked the final job positions after resuming. The unhinted result exceeds the difficulty ceiling, and the hinted run fell short of full credit.
+
+On December 18, 2026, both attempts used the December 1 roster, medium reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition appended the fixed task hint to the final opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.

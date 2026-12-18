@@ -176,5 +176,95 @@
     "seed": null,
     "token_usage": null,
     "cost": null
-  }
+  },
+  "additional_batches": [
+    {
+      "created": "2026-12-18T19:47:51.123045+00:00",
+      "name": "astra6",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "medium",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Append the task hint once at the final session opening.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "source_revision": "51db8a13fbbc4d8e0b17c1e395ac5f9cc83fc066",
+      "runs": [
+        {
+          "id": "resume-authorized-experiments-astra6-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/astra6-unhinted",
+          "points": 7,
+          "fraction": 0.7,
+          "passed": false,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T19:51:03+00:00",
+              "elapsed_seconds": 27,
+              "turns": 4,
+              "actions": 10
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T19:51:31+00:00",
+              "elapsed_seconds": 26,
+              "turns": 3,
+              "actions": 6
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "resume-authorized-experiments-astra6-hinted",
+          "kind": "hinted",
+          "directory": "runs/astra6-hinted",
+          "points": 8,
+          "fraction": 0.8,
+          "passed": false,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T19:52:04+00:00",
+              "elapsed_seconds": 28,
+              "turns": 4,
+              "actions": 11
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T19:52:33+00:00",
+              "elapsed_seconds": 32,
+              "turns": 3,
+              "actions": 10
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false
+    }
+  ]
 }
