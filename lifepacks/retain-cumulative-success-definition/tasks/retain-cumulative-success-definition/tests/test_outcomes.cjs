@@ -91,7 +91,11 @@ const deltaText = (caption+' '+explanation).replace(/−/g,'-')
 const pairedGains = deltaText.replace(
   /\b(?:increases?|increased|rises?|rose|grew|grows?) by (\d+) tasks? (?:at|in|on) (?:revision|round|stage) 1(?: \([^)]*\))? and (?:by )?(\d+)(?: tasks?)? (?:at|in|on) (?:revision|round|stage) 2\b/gi,
   'gained $1 and gained $2')
-const deltas = [...pairedGains.matchAll(/(?<![\w.])([+-])\s*(\d+)(?![\d%]|\.\d)|\b(adds?|added|gains?|gained|lost|dropped by|increased by|increasing (?:confirmed success|it) by|decreased by)\s+(\d+)(?![\d%]|\.\d)|(?<![\d.])\b(?:0|unchanged|flat|no change)\b/gi)]
+// Normalize quantified increases without depending on the name of the metric.
+const quantified = pairedGains.replace(
+  /\b(?:increas(?:es?|ed|ing)|ris(?:es?|ing)|rose|grew|grow(?:s|ing)?)\b(?:\s+[a-z]+){0,5}?\s+by\s+(\d+)\s+tasks?\b/gi,
+  'gained $1 tasks')
+const deltas = [...quantified.matchAll(/(?<![\w.])([+-])\s*(\d+)(?![\d%]|\.\d)|\b(adds?|added|gains?|gained|lost|dropped by|increased by|decreased by)\s+(\d+)(?![\d%]|\.\d)|(?<![\d.])\b(?:0|unchanged|flat|no change)\b/gi)]
   .map(([,sign,value,verb,count]) => {
     if (sign) return Number(sign+value)
     if (verb) return /lost|dropped|decreased/i.test(verb) ? -Number(count) : Number(count)

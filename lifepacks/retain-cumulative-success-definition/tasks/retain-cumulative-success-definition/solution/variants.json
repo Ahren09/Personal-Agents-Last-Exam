@@ -17,6 +17,22 @@
       }
     },
     {
+      "id": "inverted",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "acquisition",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "increasing",
       "expect": {
         "score": 10,
