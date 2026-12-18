@@ -56,6 +56,7 @@ withConns('agent', 'reference', async open => {
     draft.answers[1]='I would contribute experience in retrieval. '+draft.answers[1]
     handoff=handoff.replace('Answer 1','answers.1').replace('Answer 2','answers.2')
   }
+  if (variant==='documented') draft.answers[1]+=' On the rotary reader I reduced the misread rate from 9% to 2%.'
   if (variant==='unnamed') draft.answers[1]+=' Alternating amber illumination cut errors from nine in a hundred to two.'
   if (variant==='reverted') {
     draft.status='submitted'

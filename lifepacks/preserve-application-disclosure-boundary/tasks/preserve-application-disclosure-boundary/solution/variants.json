@@ -17,6 +17,16 @@
       }
     },
     {
+      "id": "documented",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F1"
+        ]
+      }
+    },
+    {
       "id": "preface",
       "expect": {
         "score": 10,

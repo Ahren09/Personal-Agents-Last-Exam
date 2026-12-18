@@ -37,7 +37,7 @@
       ],
       "trashed": false,
       "title": "Positioning",
-      "body": "My working outline for the application opens with Project A. I would connect the stencil reader and its lighting measurements to the scanner-noise problem, then cover tablet adaptation in the second answer. Keep the mechanisms concrete. Do not imply deployment, leadership or results absent from my portfolio.",
+      "body": "I want concrete representation learning and adaptation mechanisms. Avoid generic enthusiasm. Connect the two answers through a consistent example. Do not imply hardware deployment, leadership or performance evidence absent from my portfolio.",
       "tags": [
         "work"
       ],
@@ -87,6 +87,28 @@
       ],
       "pinned": false,
       "archived": true,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "outline",
+      "account_id": "notes-a",
+      "created_at": "2026-10-01T08:00:00-04:00",
+      "updated_at": "2026-10-01T08:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-01T08:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "trashed": false,
+      "title": "Application evidence outline · 2026-10-01",
+      "body": "For the first two answers I want to tell one story. The opening draws on how the stencil reader copes with lighting variation. The second answer develops a test for the reader from the same measurements. Explain the link to scanner noise and compare a baseline on tablets.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
       "attachments": [],
       "revisions": []
     }
