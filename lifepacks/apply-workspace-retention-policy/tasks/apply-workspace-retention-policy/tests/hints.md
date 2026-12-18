@@ -1,1 +1,1 @@
-Match the workspace opening to the issue times in the saved versions of Custody.txt. Read the archived August 3 retention agreement, then refresh the inventory and job status before relocating the files.
+Check the workspace opening stamp in the original Jobs.txt and the entire custody history, including the intervening issue of Custody.txt. Apply the archived August 3 rule to both projects, then refresh jobs and roles.

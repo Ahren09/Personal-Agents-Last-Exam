@@ -95,7 +95,7 @@
       ],
       "trashed": false,
       "title": "handoff note · 2026-08-12",
-      "body": "Clean the Heron and Teal workspace opened on L14 on August 14 at noon, including results added to it later. Create a relocation index linking source and server IDs and paths. Report verification, the size moved to Trash and archive status separately.",
+      "body": "Clean the Heron and Teal workspace on L14, including the outputs of its pending jobs. Leave one index mapping IDs and paths on both sides. Report verification, the size moved to Trash and archive status separately.",
       "tags": [
         "work"
       ],

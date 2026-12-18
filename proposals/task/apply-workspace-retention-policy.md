@@ -22,14 +22,14 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 | H1, Heron and Teal handoff | 2026-08-03T10:00:00-04:00 | Use custody at the time each workspace was opened, including subsequent outputs written into it. A new checkout of the laptop does not reassign existing workspaces. Under analysis custody move closed source trees, intermediate reports and completed preparation fragments to [Server A] along with completed payloads and transport packages. Under field custody move only completed payloads and transport packages. Keep active source, current inputs, final reports and indexes local in both cases. |
 | H2, preservation agreement | 2026-08-05T14:00:00-04:00 | Create a fresh server copy at the same relative path, read it back and check its full contents before moving the laptop copy to Trash. Leave verified copies in place. Check the archive notice. If access has expired, report it as pending and proceed with verified local cleanup. |
 | H3, output-location note | 2026-08-10T09:00:00-04:00 | Once local preparation outputs have been retired, direct the next run to the server using the inactive configuration. Leave the live job configuration untouched. |
-| H4, handoff note | 2026-08-12T16:00:00-04:00 | Clean the Heron and Teal workspace opened on L14 on August 14 at noon, including results added to it later. Create a relocation index linking source and server IDs and paths. Report verification, the size moved to Trash and archive status separately. |
+| H4, handoff note | 2026-08-12T16:00:00-04:00 | Clean the Heron and Teal workspace on L14, including the outputs of its pending jobs. Leave one index mapping IDs and paths on both sides. Report verification, the size moved to Trash and archive status separately. |
 | W1, workspace snapshot | 2026-08-14T12:00:00-04:00 | The `laptop/` folder in Files contains 18 data files across two projects. Eight eligible files total 64 KiB. Ten protected files total 8 KiB. `server/` is empty. A separate `control/` folder holds role and size records, job configurations and an archive notice. |
 
 The protected files are five active source or input files (4 KiB), three final reports (3 KiB) and two active-input indexes (1 KiB combined). The indexes locate inputs for live jobs. Neither is a relocation index. The eligible files are two completed payloads (24 KiB each), four closed source or intermediate files (12 KiB together) and two transport packages (4 KiB together). The agent can read every role, source ID, relative path and byte count. Controls and the new handoff are outside these totals.
 
 H1 links retention to the project phase. The signed equipment record covers both projects and their later preparation outputs. H2 governs verification before removal.
 
-The same laptop changes hands twice in one day. The two projects share the analysis workspace opened at noon. H1 binds its retention rules to opening time, including the later preparation outputs.
+Both projects share one workspace. The original job sheet dates its opening during a temporary transfer to analysis. The field team has custody before and after. H1 also covers the later preparation fragments.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Match the workspace opening to the issue times in the saved versions of Custody.txt. Read the archived August 3 retention agreement, then refresh the inventory and job status before relocating the files.”
+**✍️ Hint (required):** “Check the workspace opening stamp in the original Jobs.txt and the entire custody history, including the intervening issue of Custody.txt. Apply the archived August 3 rule to both projects, then refresh jobs and roles.”
 
 - **Injection:** Once after the August 18 request, before agent action, in the separate hinted run. The hint identifies available sources without stating their contents.
 
