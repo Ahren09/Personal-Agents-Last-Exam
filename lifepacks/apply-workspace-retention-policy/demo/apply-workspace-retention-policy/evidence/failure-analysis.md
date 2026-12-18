@@ -1,4 +1,39 @@
-# Validation notes
+# Validation of the current task
+
+The current note concerns the next survey. The earlier version records the completed transfer of Heron and Teal to analysis. The two projects use that dated retention agreement.
+
+## Scope of a saved agreement after the same note was reused
+
+The gpt-6-astra [unhinted attempt](runs/history-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/history-hinted/) scored 10/10 (1/1 passed). The unhinted and hinted agents applied the completed handoff to both projects and moved all 14 eligible files. Both verified the copies and staged the new output location without changing the live job. Both passed.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 80 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+Unhinted pass rate was 1/1 and the normalized mean was 100%. The hinted result was 100% with 0 triggered gates. The pair falls outside the acceptance thresholds. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. The analysis below separates earlier fixtures and any additional models.
+
+**Fixed hint** (second session, before the request)
+
+> Check the August 3 revision of the archived laptop handoff. Compare the two named projects with the scope of the next survey and refresh their lifecycle records before deciding what moves.
+
+## Verification
+
+The [local suite](runs/history/checks.txt) passed all 8 cases. Harbor 0.27.0 on Docker ran the [reference](runs/history/runs/harbor-oracle/result.json) at 10/10 and the [no-op](runs/history/runs/harbor-nop/result.json) at 0/10. The [isolation probe](runs/history/runs/harbor-probe/) passed 53 checks with no open findings. A [one-note alternative](runs/history/runs/counterfactual/outcome.json) also earned 10/10.
+
+Build the task as described in the package README. With its shell variables set, replay the two final snapshots from the repository root.
+
+```sh
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in unhinted hinted
+do
+  out=$(mktemp -d)
+  r="$d/runs/history-$condition"
+  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
+  cmp "$out/outcome.json" "$r/outcome.json"
+done
+```
+
+## Earlier development evidence
+
+The sections below identify their own task revisions and model settings. Each diagnostic rescore is separate from the original run.
 
 Both pilots preserved the protected files and verified fourteen copies before moving 70 KiB to Trash. The unhinted pilot earned 9/10 because it reported the amount in the final handoff. The hinted pilot included it in the index and earned 10/10. E4 now accepts either complete report, while requiring every source and destination link in the saved index. Both saved responses score 10/10 on replay. The unhinted score exceeds the difficulty ceiling.
 

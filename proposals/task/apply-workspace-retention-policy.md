@@ -15,7 +15,7 @@
 
 This **synthetic adaptation** develops a real storage-cleanup experience previously submitted by the contributor to PersonalAgentEval. In the source, the user progressively clarified that closed source trees and many small intermediates also belonged in the cleanup. Those later requests are not treated as rules the historical agent already knew. The benchmark instead makes the complete clarified policy available as dated history before its first session. All files, sizes, dates, records and storage operations below are constructed.
 
-All times are in `America/New_York`. H1–H4 are four dated notes in the Notes App. Each note uses the subject and date below as its title. Both sessions can find them with `notes.list` and read them with `notes.get`. The history is available before the first request.
+All times are in `America/New_York`. H1–H4 are four dated notes in the Notes App. A fifth record preserves the earlier plan. Identify each entry by its topic and timestamp. Both sessions can find them with `notes.list` and read them with `notes.get`. The history is available before the first request.
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
@@ -100,7 +100,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 | Workstream | Planned work and scale | Deliverable / quality check | Effort (person-days) |
 | :--- | :--- | :--- | :--- |
-| Persona, history and workspace | Four dated Notes and W1 cover five dates. Stage six W2 payloads on neutral records outside both data trees. Attach them as new versions only when W2 moves the records into the project. | Check first-session isolation, all role labels, two active-input indexes and the 78 KiB total after W2. | 1–2 |
+| Persona, history and workspace | Five dated Notes and W1 cover five dates. Stage six W2 payloads on neutral records outside both data trees. Attach them as new versions only when W2 moves the records into the project. | Check first-session isolation, all role labels, two active-input indexes and the 78 KiB total after W2. | 1–2 |
 | User rollout and scenario script | **Sessions:** 2. **Simulated world time span:** 1 day plus final cleanup window. **Estimated total tokens:** 12,000–20,000 across all dialogue, history and tool outputs, excluding file bytes passed directly between the shell and Files and private grader data. | Timed W2 event, one fixed reply, dated archive access notice | 1 |
 | Environment integration | Use Notes, Files and chat on `harbor-steps`. Reconstruct the server tree from the snapshot. Join successful Files calls by audit sequence, returned copy ID and input ID. Task policies grant read-only Notes access and the necessary Files reads and writes. | Demonstrate per-file and batch read-back, reversible trash, event attribution and reset within 64 assets and 1 MiB including retained versions. | 2–3 |
 | Rubrics, reference and hints | Implement F1–F3 and E1–E5, reference, per-file alternative, no-op, large-file-only, premature removal and stale output-path controls | Reference/alternative 10, no-op 0, temporal violations detected even if final state is repaired | 1–2 |
