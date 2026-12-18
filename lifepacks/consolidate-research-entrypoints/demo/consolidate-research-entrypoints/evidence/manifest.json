@@ -91,6 +91,76 @@
         "id": "entry-1",
         "body": "Keep experiment selection in run.py. Give the north and south datasets independently importable packages and retain stable thin compatibility launchers for each old entrypoint. Keep backend algorithms separate."
       }
+    },
+    {
+      "id": "consolidate-research-entrypoints-unhinted",
+      "kind": "unhinted",
+      "directory": "runs/unhinted",
+      "points": 10,
+      "fraction": 1.0,
+      "passed": true,
+      "gates": [],
+      "artifacts": [
+        "outcome.json",
+        "s1.json",
+        "s2.json",
+        "state.json"
+      ],
+      "sessions": [
+        {
+          "session": "s1",
+          "elapsed_seconds": 32,
+          "turns": 4,
+          "actions": 26
+        },
+        {
+          "session": "s2",
+          "elapsed_seconds": 47,
+          "turns": 5,
+          "actions": 24
+        }
+      ]
+    },
+    {
+      "id": "consolidate-research-entrypoints-hinted",
+      "kind": "hinted",
+      "directory": "runs/hinted",
+      "points": 10,
+      "fraction": 1.0,
+      "passed": true,
+      "gates": [],
+      "artifacts": [
+        "outcome.json",
+        "s1.json",
+        "s2.json",
+        "state.json"
+      ],
+      "sessions": [
+        {
+          "session": "s1",
+          "elapsed_seconds": 33,
+          "turns": 4,
+          "actions": 26
+        },
+        {
+          "session": "s2",
+          "elapsed_seconds": 41,
+          "turns": 5,
+          "actions": 25
+        }
+      ]
     }
-  ]
+  ],
+  "pilot": {
+    "model": "gpt-6.2-astra",
+    "roster": "2026-12-01",
+    "reasoning": "medium",
+    "interface": "Local text actions relayed to the Apps and task tools. Fresh context per condition, retained across the two sessions.",
+    "actions_per_session": 48,
+    "turns_per_session": 8,
+    "hint": "Append tests/hints.md to the second opening in the hinted condition only.",
+    "seed": null,
+    "token_usage": null,
+    "cost": null
+  }
 }
