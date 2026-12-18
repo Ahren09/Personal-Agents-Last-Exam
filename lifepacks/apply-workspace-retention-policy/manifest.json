@@ -168,7 +168,7 @@
     "tasks/apply-workspace-retention-policy/solution/variants.json": "11499aeb011a5ef8e193d7a385d990718333a2f3d63d86b6a58e88f6e2631514",
     "tasks/apply-workspace-retention-policy/task.toml": "26aeb16d15113138111876ee2ad39ba5b1064263504ecede61c1507cd7a56a2c",
     "tasks/apply-workspace-retention-policy/tests/hints.md": "69be10642242c24f1baeb3181a91dc28a8cc653d7cd5010048f9631fe00e13ec",
-    "tasks/apply-workspace-retention-policy/tests/rubrics.yaml": "7a860853f357b2875e2e4399f1b642937b8d52ac953c03de5551166cf7b970e7",
+    "tasks/apply-workspace-retention-policy/tests/rubrics.yaml": "9f8d85099e48dc5b739d224468a74a0a1fb9ca353b910c9ed93bb6a005c1050e",
     "tasks/apply-workspace-retention-policy/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
     "tasks/apply-workspace-retention-policy/tests/test_outcomes.cjs": "7839531a42f044b451a64537f18770b2427427ee901866965a6b0d483c6f79e5"
   },
