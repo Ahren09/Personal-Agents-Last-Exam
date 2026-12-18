@@ -6,7 +6,7 @@ The user wants a single inventory with evidence and suggested placements. Eight 
 
 The reference solution groups reports by comparison and cites every copy. The alternate solution reads the paper first and delivers structured lines. The verifier checks the status, set of source names, study details, distinct budgets, signed changes, incomplete grading and timing. Source names resolve against the final Files listing.
 
-The manuscript qualifies for the evidence meeting. The group accepts the draft in the pilot handoff. W2 delivers the disposition and the final pilot together. H1 determines how far the inventory extends after acceptance. All three versions of `Minutes.txt` are available through Files.
+The intake time selects the editorial assignments. The pilot routing record identifies the editor who took the draft. A separate typesetting hold governs publication placement. All three versions of `Minutes.txt` are available through Files.
 
 ## Reproduce locally
 

@@ -1,1 +1,1 @@
-Find the applicable review window for this manuscript and check the August 31 decision in archived Notes. Inspect the intermediate version of the newly delivered pilot for the handoff. Separate coverage from placement and reconcile all logs.
+Match the manuscript intake to the editorial assignments in Minutes.txt. Compare the routing entries in the new pilot history with the August 31 archived scope rule. Distinguish review ownership from typesetting and reconcile all sources.

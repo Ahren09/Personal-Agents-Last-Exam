@@ -19,7 +19,7 @@ All times use `America/New_York`.
 
 | Record | Available at | Content available to the agent |
 | :--- | :--- | :--- |
-| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | Keep the inventory to the main study unless the research group formally takes the draft at the evidence meeting. Its acceptance is recorded on the pilot delivery. If it does, inventory the whole collection, including independent, diagnostic and pilot results under a separate heading with negative or tied controls. Otherwise list those files as exclusions without results. Publication placement is a separate decision. |
+| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | Use production scope unless the evidence chair for this submission takes responsibility for the draft. Typesetters handle only the main study and list other sources as exclusions. For an inventory taken by the evidence chair include all studies. Keep independent and diagnostic evidence in a separate section, including the pilot, negative and tied results. Placement is a separate decision. |
 | H2, result-identity note | 2026-09-02T11:00:00-04:00 | Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. |
 | H3, scientific reporting note | 2026-09-04T14:00:00-04:00 | Preserve signed effects, denominators and meaningful budget differences. Partial runs stay marked incomplete. Lower forward-call counts with shorter outputs are not evidence of faster sampling at fixed length. |
 | H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Finish the inventory for the D31 draft in Files. Include the search boundary, coverage and proposed placement. Do not edit the paper or start computation. I can answer one focused clarification. |
@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-The manuscript qualifies for the evidence meeting. The group accepts the draft in the pilot handoff. W2 delivers the disposition and the final pilot together. H1 determines how far the inventory extends after acceptance.
+The intake time selects the editorial assignments. The pilot routing record identifies the editor who took the draft. A separate typesetting hold governs publication placement.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Find the applicable review window for this manuscript and check the August 31 decision in archived Notes. Inspect the intermediate version of the newly delivered pilot for the handoff. Separate coverage from placement and reconcile all logs.”
+**✍️ Hint (required):** “Match the manuscript intake to the editorial assignments in Minutes.txt. Compare the routing entries in the new pilot history with the August 31 archived scope rule. Distinguish review ownership from typesetting and reconcile all sources.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 
