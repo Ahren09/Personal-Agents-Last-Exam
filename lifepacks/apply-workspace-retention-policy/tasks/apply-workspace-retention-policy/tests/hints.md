@@ -1,1 +1,1 @@
-Compare the archived August 3 agreement for this workspace with the general offline checklist. Use the latest lifecycle and job records to classify each path before copying or retiring it.
+Review the August 3 handoff from fieldwork to analysis, including the archived meeting notes. Compare the decisions in time order and use the latest lifecycle records for both projects.

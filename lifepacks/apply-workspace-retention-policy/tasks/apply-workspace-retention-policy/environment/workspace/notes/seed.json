@@ -102,8 +102,8 @@
         }
       ],
       "trashed": false,
-      "title": "Laptop cleanup checklist · 2026-08-03",
-      "body": "The field laptop is my offline copy. I normally retain local source folders and small diagnostic fragments so I can revisit them without a connection. Send completed payloads and transport bundles to the server. Never remove the only copy.",
+      "title": "Field laptop handoff for Heron and Teal · 2026-08-03",
+      "body": "During the survey we keep closed source folders, intermediate reports and preparation fragments on this laptop for offline use. Move completed payloads and transport packages to the server after verification. At the end of fieldwork the analysis team takes over both projects.",
       "tags": [
         "work"
       ],
