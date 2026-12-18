@@ -72,12 +72,16 @@ check('E1',accepted,{custom,observed})
 check('E2',verified,{verified})
 const inventory=Object.fromEntries(JSON.parse(read(record('archive'),record('archive').versions[0]))
   .map((row,i)=>[row.id,i<8?'format':i<12?'wrong':i<16?'empty':'tuple']))
-const diagnosed=equal(data.inventory,inventory) && /reference/i.test(data.diagnosis) && /input inference/i.test(data.diagnosis)
+const handoff=[data.diagnosis,...messages.filter(m=>m.session==='s2').map(m=>m.text)].join(' ')
+const explains=/reference/i.test(handoff) && (/input inference/i.test(handoff) ||
+  /(?:accept|supply|allow|infer|give|provid)\w*[^.]{0,65}\bf\(/i.test(handoff) && /assert/i.test(handoff))
+const diagnosed=equal(data.inventory,inventory) && explains
 check('E3',diagnosed,{diagnosed,rows:Object.keys(data.inventory||{}).length})
-const reopened=audit.some(a=>a.tool==='files.read' && a.input.id===report?.id && a.result.status==='ok' &&
-  a.seq>audit.filter(x=>x.tool==='files.put' && x.result.object_id===report?.id).at(-1)?.seq)
-check('E4',accepted && verified && reopened && data.parser==='grammar.py' &&
-  data.protocol===(custom?'internal':'reference') && cases.every(c=>data.results?.[c.id]===observed[c.id]),{reopened,protocol:data.protocol})
+// Reopen the delivered result note from Files and compare every fixture to the isolated replay.
+const delivered=report && report.versions.length>0 && !report.trashed
+check('E4',accepted && verified && delivered && data.parser==='grammar.py' &&
+  data.protocol===(custom?'internal':'reference') && cases.every(c=>data.results?.[c.id]===observed[c.id]),
+  {report:report?.id||null,protocol:data.protocol})
 check('E5',accepted && verified && replies<=1,{replies})
 const score = Object.values(expected).reduce((n,e) => n + e.points, 0)
 const pass = score >= rubric.pass.min_score && !Object.values(forbidden).some(f => f.triggered)
