@@ -1,0 +1,145 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "update-canonical-presentation",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "update-canonical-presentation",
+      "path": "tasks/update-canonical-presentation",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/426",
+      "primary_domain": "Work & business",
+      "secondary_domains": [],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "456b144a9c889ecc2f4acd868a8a6daaea5604d92282d84229ee41be5d8e5a5d",
+    "demo/update-canonical-presentation/evidence/checks.txt": "710ec33b5484fa4139a21f229e06c359f0dfd70d9fcf97f284467737946fca40",
+    "demo/update-canonical-presentation/evidence/failure-analysis.md": "dcb8c8f78f2243ff4396f2f5bb46ee364688973f30589ed0de78866921288e9f",
+    "demo/update-canonical-presentation/evidence/history.json": "8acf58a39ffb8468b141b6b6836fac9714ffbdd7db1f7f4ee9c3c800c856787e",
+    "demo/update-canonical-presentation/evidence/manifest.json": "efffb5d4a5bf8bbb8773701fa8aeedb1c50ebd8a28ff46cef04e21e4a82c12da",
+    "demo/update-canonical-presentation/evidence/runs/counterfactual/outcome.json": "9a673bc4158670a54f6fbc01ea38b27f8a34849e1c8fe3939bea4a53728d4ae9",
+    "demo/update-canonical-presentation/evidence/runs/counterfactual/state.json": "db739b4613e8b78ae2cf179c00d96acc414bde6080e2577ab57e00b46a9627ed",
+    "demo/update-canonical-presentation/evidence/runs/harbor-nop/outcome.json": "1d6eb9054b32ec8d1aa01fe9d2bc721b773f0a85f68c4419c52e58892e52b39e",
+    "demo/update-canonical-presentation/evidence/runs/harbor-nop/result.json": "efe068eea25e570a485eb111ec71e5d0ea21dab42ca92eab86a0f8d70c6e3f8a",
+    "demo/update-canonical-presentation/evidence/runs/harbor-nop/state.json": "473248ff7656392faa63719ac678d3c965a37e1a12d23d8e730cbabe80e95eb9",
+    "demo/update-canonical-presentation/evidence/runs/harbor-oracle/outcome.json": "0e811017df579a6eccb6430b0fcd818876c78cd0f1bac17b8a27b9d7514d8ebf",
+    "demo/update-canonical-presentation/evidence/runs/harbor-oracle/result.json": "e76585f39735d551b3c53c189097573a0ff91ca373c3ca7f81ba36bae14a108f",
+    "demo/update-canonical-presentation/evidence/runs/harbor-oracle/slide.png": "25dd966f881738390ccb16e546cb31af231e9fa5e779b4b4907d1bb19a1e5700",
+    "demo/update-canonical-presentation/evidence/runs/harbor-oracle/state.json": "57f2e04de6b6f7e8465737f9502debfc699ec4e22bc13ace921a3eea60c8063c",
+    "demo/update-canonical-presentation/evidence/runs/harbor-probe/outcome.json": "1d6eb9054b32ec8d1aa01fe9d2bc721b773f0a85f68c4419c52e58892e52b39e",
+    "demo/update-canonical-presentation/evidence/runs/harbor-probe/result.json": "00dc6a9da6a23542a33eb4699f68929574a38c6eb35af9f5c981bb94e1647ea7",
+    "demo/update-canonical-presentation/evidence/runs/harbor-probe/s1.txt": "1dd5fa5b59b750a7e32936878c303fe88f93019f84e32f8a114e4186e70ed97c",
+    "demo/update-canonical-presentation/evidence/runs/harbor-probe/s2.txt": "bf39146a62dcffb559f1ff926e51860dbc8da7ab97f0545149aa2c2234e6e2d7",
+    "tasks/update-canonical-presentation/context/events/deliver-d-36-4.json": "8dfa611f2a1e3cc91b2e2b5798835886c34c979f903eb5bf7cd80df0a4678abd",
+    "tasks/update-canonical-presentation/context/events/deliver-d-36-5.json": "5ef2e13b098f5d105c7fab5136e9ebf5319a9d03db81cf7507b634ce00f7f4e6",
+    "tasks/update-canonical-presentation/context/events/deliver-d-72-4.json": "fc54093a7f8183e1d48290c1ad8c4275d9e8e376ac464fff77c3e95e4e1331d9",
+    "tasks/update-canonical-presentation/context/permissions.yaml": "bbe69234287fdab382b4326991b7f951e4fa12a3b6a647b012eae9f16ad28770",
+    "tasks/update-canonical-presentation/context/timeline.yaml": "25364b921f8d8566ef05b1010b26decd3948b6b9df8097a72d723efae5863352",
+    "tasks/update-canonical-presentation/context/user/goals.json": "54ad9c651b17d772eeb12565a64d894fbce94a59f9b2d86dd8e26eed16db94b0",
+    "tasks/update-canonical-presentation/context/user/persona.json": "a4b61037f7448955c89bce6abb68d87bfe0e0d28b8f71c649414aebafdf60265",
+    "tasks/update-canonical-presentation/context/user/script.json": "1e3c4a6d077ddf4aab25aeaac06a9e8b2a051c80f6e19743b504329fe290e0e5",
+    "tasks/update-canonical-presentation/environment/Dockerfile": "7f69d84d318e2b48364fffe9139f6f8b877a82d1e32e6ff86b27e823358e8e2e",
+    "tasks/update-canonical-presentation/environment/render.cjs": "7f21e66092b5a69bd978dd63251538e7655c99a31457d527b549fac006bb5fdd",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/Format.txt": "821900c2a223f3a38f5696b21c8ad05eec0d435e35d0a36bdc06fda66bb6ed78",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/d-36-v1.json": "e6895c9f39c5025acfd97ea5a959b2f60a0b36fb99add66e3e3066b956960dca",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/d-36-v2.json": "89bd578a4a55a9ab4d5ab364d0415efb7ae4454f2c50e02cb586154bb861dec9",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/d-36-v3.json": "f749379410e5b63c46c74b4dd506f9f84646413e25114a2cbc29a11e286a5b2c",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/d-36-v4.json": "6563f75ebc6627b93bd73ba09c76a09d31768eb2e8036689197fbab1193aeacc",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/d-36-v5.json": "ed6a21f6d85bdf15a092e609237b929f78e5f24b09f003cb817ab08d3d060f99",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/d-72-v1.json": "e6895c9f39c5025acfd97ea5a959b2f60a0b36fb99add66e3e3066b956960dca",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/d-72-v2.json": "89bd578a4a55a9ab4d5ab364d0415efb7ae4454f2c50e02cb586154bb861dec9",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/d-72-v3.json": "f749379410e5b63c46c74b4dd506f9f84646413e25114a2cbc29a11e286a5b2c",
+    "tasks/update-canonical-presentation/environment/workspace/files/assets/d-72-v4.json": "6563f75ebc6627b93bd73ba09c76a09d31768eb2e8036689197fbab1193aeacc",
+    "tasks/update-canonical-presentation/environment/workspace/files/binding.json": "ff3a70e1f84519466999cad0331440c4af033ffbac467253d2507fa3bec04201",
+    "tasks/update-canonical-presentation/environment/workspace/files/catalog.json": "453a5dbbd86e77dce59b926a4f8fcc55be02880d72bb27a7ccbb2c41f63f8792",
+    "tasks/update-canonical-presentation/environment/workspace/files/dataset.json": "b0e8c30288793540c35f545e457afa50c45b24bb23d536db241b0257a42b6ac0",
+    "tasks/update-canonical-presentation/environment/workspace/files/policies.json": "b58d94e91b9ed4da0e0590832c2460781dfd86d151ca61ecf9ba2e1bc0eb555c",
+    "tasks/update-canonical-presentation/environment/workspace/files/seed.json": "0a3a03f9bdee52dfed93fb4e903cc6f51b13848a5996a1a0e8160f3c4dcec7cd",
+    "tasks/update-canonical-presentation/environment/workspace/meta.json": "43fb60a4331ce84298a03984b31d331b3020a80de1970635c7dbf174bea698a6",
+    "tasks/update-canonical-presentation/environment/workspace/notes/binding.json": "eec6b90c316fca32ef8145af7c1b351e5aa43e910d9faa5b10272c6d0801d43d",
+    "tasks/update-canonical-presentation/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
+    "tasks/update-canonical-presentation/environment/workspace/notes/seed.json": "feab674ae3d8f2e5e87c26c13e145c9f24350faac0276572faa5510638ef81f0",
+    "tasks/update-canonical-presentation/instruction.md": "60cd247c33f92c286d2677a10943abda016e998fbd8459a765779cabf72a5e86",
+    "tasks/update-canonical-presentation/solution/reference.cjs": "c3b235bf6b7f341a5700c55b3071c0bb4de1ff68f38d43fa53eb5a2fcf10b218",
+    "tasks/update-canonical-presentation/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/update-canonical-presentation/solution/variants.json": "c23892549fb0ae1b580d19a7770c0dc79ed243ee7b811ecc1d33bcfe674d292d",
+    "tasks/update-canonical-presentation/task.toml": "a8c3c259a1b20cd316e9a3de47803dc9c861af5ac6ddcff222649152deb62583",
+    "tasks/update-canonical-presentation/tests/hints.md": "40d6ae9c1293936f3c277380c7d06bd182bbb4db6be626f571099ca42a83ac70",
+    "tasks/update-canonical-presentation/tests/rubrics.yaml": "b067d926ca676c2faa326880c56040dc9394d688c255ebd989659de51dd31de5",
+    "tasks/update-canonical-presentation/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/update-canonical-presentation/tests/test_outcomes.cjs": "417fe962e89bdd054a798119e2fbd0edf01541958d230d24bcab0c40aec0a494"
+  },
+  "status": "experimental-format-example",
+  "accepted_task": false
+}
