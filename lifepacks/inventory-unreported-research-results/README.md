@@ -6,7 +6,7 @@ The user wants a single inventory with evidence and suggested placements. Eight 
 
 The reference solution groups reports by comparison and cites every copy. The alternate solution reads the paper first and delivers structured lines. The verifier checks the status, set of source names, study details, distinct budgets, signed changes, incomplete grading and timing. Source names resolve against the final Files listing.
 
-Two review windows share a submission ID. The manuscript was received at noon, during evidence review. Later production requests have a narrower scope. H1 binds every source for this draft to its original review window. Both versions of `Minutes.txt` are available through Files.
+Production intake pauses for an evidence meeting. The manuscript stamp places D31 in that meeting. H1 keeps new sources attached to the review that received the draft. All three versions of `Minutes.txt` are available through Files.
 
 ## Reproduce locally
 

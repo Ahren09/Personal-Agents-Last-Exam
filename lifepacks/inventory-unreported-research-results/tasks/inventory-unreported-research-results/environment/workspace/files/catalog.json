@@ -831,8 +831,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 185,
-        "sha256": "e590f3966f553fd5ce7ddc4fedf9714dda790dbbef47bee9984906852b8e51b4"
+        "bytes": 159,
+        "sha256": "109ec46d4f1bc3b756ed3966a9e24b1a6fbf2979bbb0ff04aed152de9fc57fb9"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -878,8 +878,55 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 208,
-        "sha256": "b085fb167f6225e12aeb7569bebaec417614caedf6b38f6e68bfe3d449c0df73"
+        "bytes": 210,
+        "sha256": "7f4f8a3877ec09e92d4e0216cfe8418b8160d5498925f6865ff82fd7de06ea78"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "minutes-3",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "minutes"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/minutes-3.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 174,
+        "sha256": "a2a2cb84a6a483fc2a8e7521889214a1c112b48f12dd4c0398d5b3ceac6b7e21"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",

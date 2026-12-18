@@ -1,1 +1,1 @@
-Use the intake stamp on the manuscript to select the applicable version of Minutes.txt. Check the August 31 agreement in archived Notes for that review. Distinguish inventory coverage from placement and reconcile all sources.
+Compare the manuscript intake stamp against every version of Minutes.txt, including the middle review window. Check the archived August 31 agreement and distinguish inventory coverage from placement. Reconcile all logs.

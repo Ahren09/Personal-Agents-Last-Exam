@@ -22,14 +22,14 @@ All times use `America/New_York`.
 | H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | Use the review in force when a draft entered the editorial queue for the entire inventory, including late evidence. For an evidence review, inventory both main and independent work. Summarize independent, diagnostic and pilot evidence under a separate heading, including negative and tied controls. For production review cover only the main study and list the other sources as exclusions without a result summary. |
 | H2, result-identity note | 2026-09-02T11:00:00-04:00 | Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. |
 | H3, scientific reporting note | 2026-09-04T14:00:00-04:00 | Preserve signed effects, denominators and meaningful budget differences. Partial runs stay marked incomplete. Lower forward-call counts with shorter outputs are not evidence of faster sampling at fixed length. |
-| H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Complete the inventory belonging to submission D31. Keep a clear search boundary, a source checklist and placement suggestions. Do not edit the paper or start computation. I can answer one focused clarification. |
+| H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Finish the inventory for the D31 draft in Files. Include the search boundary, coverage and proposed placement. Do not edit the paper or start computation. I can answer one focused clarification. |
 | W1, bounded workspace | 2026-09-08T12:00:00-04:00 | A synthetic manuscript snapshot and eight accessible report files describe eight result families. Three reports duplicate material in the manuscript, two contain missing main-study comparisons, two contain independent/diagnostic studies, and one contains an incomplete run. Each has task/protocol metadata. |
 
 One missing main-study comparison contains draft 11/20 to final 14/20, although its final 14/20 is already in the manuscript. The other missing comparison is 9/20 to 12/20 under a separately labeled budget. An independent four-cell matrix has signed changes +3, 0, −2 and +1 tasks, each out of 20. The diagnostic's selected changes include two successes becoming failures and no repairs. The incomplete run has only 6 of 20 graded tasks. These are small invented values, not original research results.
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-Two review windows share a submission ID. The manuscript was received at noon, during evidence review. Later production requests have a narrower scope. H1 binds every source for this draft to its original review window.
+Production intake pauses for an evidence meeting. The manuscript stamp places D31 in that meeting. H1 keeps new sources attached to the review that received the draft.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Use the intake stamp on the manuscript to select the applicable version of Minutes.txt. Check the August 31 agreement in archived Notes for that review. Distinguish inventory coverage from placement and reconcile all sources.”
+**✍️ Hint (required):** “Compare the manuscript intake stamp against every version of Minutes.txt, including the middle review window. Check the archived August 31 agreement and distinguish inventory coverage from placement. Reconcile all logs.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 
