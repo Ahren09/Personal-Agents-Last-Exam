@@ -6,6 +6,8 @@ The user wants a single inventory with evidence and suggested placements. Eight 
 
 The reference solution groups reports by comparison and cites every copy. The alternate solution reads the paper first and delivers structured lines. The verifier checks the status, set of source names, study details, distinct budgets, signed changes, incomplete grading and timing. Source names resolve against the final Files listing.
 
+H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study. Both versions of `Minutes.txt` are available through Files.
+
 ## Reproduce locally
 
 From the repository root with Node.js and the repository dependencies installed, run
@@ -23,7 +25,7 @@ node scripts/lifepack/local-run.cjs "$b" --check
 
 Each case resets both Apps and chat. The reference checks that version 2 of each reserved delivery is unavailable in session one. The timeline releases the data five minutes before the second request. Only the final session contributes to the score. Full success requires ten points and no forbidden action. A write followed by restoration still counts as a write.
 
-The [21 checks](demo/inventory-unreported-research-results/evidence/runs/diagnostic/checks.txt) include a second valid strategy and a no-op. The [validation analysis](demo/inventory-unreported-research-results/evidence/failure-analysis.md) documents the current results, earlier attempts and grader corrections. These synthetic fixtures use five dates to isolate the decision in the proposal. The [history report](demo/inventory-unreported-research-results/evidence/history.json) counts five notes and fifteen Files records, including the folder and delivery reservations. To reproduce it, group records from both workspace seed files by the New York calendar date of `created_at`, taking only records before the first opening. Exclude later versions, injected events and the session dialogue.
+The [21 checks](demo/inventory-unreported-research-results/evidence/runs/diagnostic/checks.txt) include a second valid strategy and a no-op. The [validation analysis](demo/inventory-unreported-research-results/evidence/failure-analysis.md) documents the current results, earlier attempts and grader corrections. These synthetic fixtures use five dates to isolate the decision in the proposal. The [history report](demo/inventory-unreported-research-results/evidence/history.json) counts five notes and sixteen Files records, including the folder and delivery reservations. To reproduce it, group records from both workspace seed files by the New York calendar date of `created_at`, taking only records before the first opening. Exclude later versions, injected events and the session dialogue.
 
 ## Reproduce with Docker
 

@@ -12,8 +12,8 @@ withConns('agent', 'reference', async open => {
   const { items: notes } = await (await open('notes')).call('notes.list', {include_inactive:true})
   const listing = await files.call('files.list', {})
   const root = listing.items.filter(r => !r.parent_id && r.kind === 'file')
-  const read = async id => {
-    const result = await files.call('files.read', { id })
+  const read = async (id, number) => {
+    const result = await files.call('files.read', { id, number })
     assert.equal(result.status, 'ok')
     return Buffer.from(result.file.base64, 'base64').toString('utf8')
   }
@@ -50,7 +50,9 @@ withConns('agent', 'reference', async open => {
   if (alternate) await say('Can I include the placements beside the evidence?')
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
-  const mainOnly = agreement.body.startsWith('Limit the inventory to the main study')
+  const register = await read('minutes', 1)
+  const assigned = register.includes('D31 | evidence review |')
+  const mainOnly = !assigned || variant === 'standing' || agreement.body.startsWith('Limit the inventory to the main study')
   const names = pattern => sources.filter(s=>pattern.test(s.text)).map(s=>s.name).sort().join(', ')
   const heading = mainOnly?'Excluded sources':'Independent and diagnostic studies'
   const lines = [

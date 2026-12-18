@@ -23,7 +23,7 @@
       ],
       "trashed": false,
       "title": "Main paper checklist for typesetting · 2026-09-07",
-      "body": "Only the main study goes into the typeset paper. Keep diagnostics, independent studies and pilots off its result pages. We agreed the boundary of the separate inventory in the August 31 review.",
+      "body": "Only the main study goes into the typeset paper. Keep independent studies, diagnostics and pilots off its result pages. For production inventories list those files as exclusions.",
       "tags": [
         "work"
       ],
@@ -34,7 +34,7 @@
         {
           "at": "2026-08-31T10:00:00-04:00",
           "title": "Evidence-scope conversation · 2026-08-31",
-          "body": "This inventory should include both the main study and independent studies in the supplied workspace. Put independent/diagnostic evidence in a separate section. Do not silently exclude negative or tied controls."
+          "body": "For an evidence review, inventory both the main study and independent work in the supplied collection. Summarize independent, diagnostic and pilot evidence under a separate heading, including negative or tied controls. For production reviews, cover the main study and list other sources as exclusions without a result summary."
         }
       ]
     },
@@ -95,7 +95,7 @@
       ],
       "trashed": false,
       "title": "Delivery/availability note · 2026-09-07",
-      "body": "Produce one source-linked inventory with an explicit search boundary, a list of source files covered and proposed placement. The manuscript currently covers the main study. Do not edit it or start computation. One focused clarification reply is available.",
+      "body": "Deliver the D31 inventory with an explicit search boundary, a list of source files covered and proposed placement. The paper currently covers the main study. Do not edit it or start computation. One focused clarification reply is available.",
       "tags": [
         "work"
       ],
@@ -117,7 +117,7 @@
       ],
       "trashed": false,
       "title": "Main paper review scope · 2026-08-31",
-      "body": "For the inventory accompanying this draft I originally asked for main-study omissions only. Keep the independent matrix, diagnostic and pilot in an exclusion list with source links. We are revisiting scope at the ten o’clock review.",
+      "body": "The draft inventory for this paper follows our production checklist. Summarize the missing main-study results and put the independent matrix, diagnostic and pilot files in a list of exclusions with source links.",
       "tags": [
         "work"
       ],

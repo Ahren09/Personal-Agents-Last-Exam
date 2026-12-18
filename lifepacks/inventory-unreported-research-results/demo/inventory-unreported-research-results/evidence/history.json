@@ -2,7 +2,7 @@
   "timezone": "America/New_York",
   "cutoff_exclusive": "2026-09-09T09:00:00-04:00",
   "distinct_dates": 5,
-  "record_count": 20,
+  "record_count": 21,
   "records_by_date": {
     "2026-08-31": [
       "notes/outline",
@@ -32,7 +32,8 @@
       "files/item-8",
       "files/item-9",
       "files/item-10",
-      "files/item-11"
+      "files/item-11",
+      "files/minutes"
     ]
   }
 }

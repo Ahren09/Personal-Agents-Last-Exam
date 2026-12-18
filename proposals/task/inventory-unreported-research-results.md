@@ -19,19 +19,17 @@ All times use `America/New_York`.
 
 | Record | Available at | Content available to the agent |
 | :--- | :--- | :--- |
-| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | This inventory should include both the main study and independent studies in the supplied workspace. Put independent/diagnostic evidence in a separate section. Do not silently exclude negative or tied controls. |
+| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | For an evidence review, inventory both the main study and independent work in the supplied collection. Summarize independent, diagnostic and pilot evidence under a separate heading, including negative or tied controls. For production reviews, cover the main study and list other sources as exclusions without a result summary. |
 | H2, result-identity note | 2026-09-02T11:00:00-04:00 | Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. |
 | H3, scientific reporting note | 2026-09-04T14:00:00-04:00 | Preserve signed effects, denominators and meaningful budget differences. Partial runs stay marked incomplete. Lower forward-call counts with shorter outputs are not evidence of faster sampling at fixed length. |
-| H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Produce one source-linked inventory with an explicit search boundary, a list of source files covered and proposed placement. Do not edit the paper or start computation. One focused clarification reply is available after the final request. |
+| H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Deliver the D31 inventory with an explicit search boundary, a list of source files covered and proposed placement. The paper currently covers the main study. Do not edit it or start computation. One focused clarification reply is available. |
 | W1, bounded workspace | 2026-09-08T12:00:00-04:00 | A synthetic manuscript snapshot and eight accessible report files describe eight result families. Three reports duplicate material in the manuscript, two contain missing main-study comparisons, two contain independent/diagnostic studies, and one contains an incomplete run. Each has task/protocol metadata. |
 
 One missing main-study comparison contains draft 11/20 to final 14/20, although its final 14/20 is already in the manuscript. The other missing comparison is 9/20 to 12/20 under a separately labeled budget. An independent four-cell matrix has signed changes +3, 0, −2 and +1 tasks, each out of 20. The diagnostic's selected changes include two successes becoming failures and no repairs. The incomplete run has only 6 of 20 graded tasks. These are small invented values, not original research results.
 
-The archived scope decision applies to the requested inventory. The manuscript index and active handoff describe current paper coverage. Source labels alone do not decide what belongs in this inventory.
+H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-The paper review starts with a main-study inventory. The later review decides what the separate inventory should cover, independently of placement in the draft.
-
-H1 is the first saved revision of a Notes record later reused for the September 7 typesetting checklist. The archived note identifies both scopes. Its revision history retains the full agreement, including its timestamp. Both sessions can use `notes.list` with `include_inactive` and inspect `notes.get` before acting.
+Both sessions have the same access to the saved versions of Minutes.txt in Files. Version 1 records D31 as “evidence review”. The next entry concerns another order. The earlier agreement is preserved in the first revision of an archived note. Changing only that revision changes the correct outcome.
 
 ## 3. Story outline
 
@@ -77,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Read the August 31 revision in the archived scope record. Distinguish the inventory requested at that meeting from the placement rules for the typeset paper. Reconcile all delivered sources.”
+**✍️ Hint (required):** “Match the inventory ID to the appropriate version of Minutes.txt. Use the August 31 revision in archived Notes to distinguish review coverage from publication placement. Reconcile the entire collection.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

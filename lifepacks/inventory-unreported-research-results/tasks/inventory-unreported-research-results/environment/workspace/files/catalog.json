@@ -126,8 +126,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 783,
-        "sha256": "d9087c2cb2a6fee744904086aa1bae25b1d841bfd969f88cad67f75973278a91"
+        "bytes": 850,
+        "sha256": "b333b01d1d51c0076ae440c555778aadac55fb4ab328f1437b1399e08ff6e58a"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -786,6 +786,100 @@
       "integrity": {
         "bytes": 80,
         "sha256": "4b2225978774e98d1b3606892b9c77800d7bb3de420dc53b958191055cc8e52b"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "minutes-1",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "minutes"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/minutes-1.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 174,
+        "sha256": "e9fb8689276a9d823eb5a46a58dcc09e7351a34652048ac2896f0686ffc8be81"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "minutes-2",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "minutes"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/minutes-2.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 146,
+        "sha256": "9094696bcb2108da467683ab4b5ff14a73ce904efc5dcbea9f4224160da93612"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
