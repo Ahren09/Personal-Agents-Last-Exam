@@ -19,7 +19,7 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
-| H1, project-organization note | 2026-05-18T10:00:00-04:00 | An internal maintenance slot is provisional. Keep release compatibility until the test handoff records acceptance of this checkout by the internal team. Its signed handoff stays effective after the test is cleaned up. Then put selection in run.py and dataset functions in task.py, move internal callers and retire the quick launchers. Otherwise keep separate north and south packages and thin forwarding modules. Preserve both predictors. |
+| H1, project-organization note | 2026-05-18T10:00:00-04:00 | Keep the quick imports stable with thin launchers and separate north and south packages on public builds. For internal cuts whose evaluation owner also owns all downstream callers, move the callers and retire quick launchers. Selection stays in run.py, dataset functions go to task.py and predictors stay separate. Support follows the exported cut. |
 | H2, active-work note | 2026-05-22T14:00:00-04:00 | Preserve the uncommitted analysis edit, completed outputs and active job inputs listed in W1. Leave the training queue and the running job’s control record untouched, even temporarily. CPU tests are fine. |
 | H3, maintenance note | 2026-05-29T09:00:00-04:00 | Cleanup covers the whole repository, including duplicates that arrive after inspection. Inspect callers, then retire redundant implementations. Do not delete different algorithms merely because their interface names match. |
 | H4, delivery note | 2026-06-02T16:00:00-04:00 | For P17, use the cut recorded in the caller inventory. Leave a migration list with the modules, distinct backends and check results. Apply the cut to any late callers too. |
@@ -27,7 +27,7 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 H1 sets two migration policies. The delivery note identifies the working copy. Its signed distribution record distinguishes internal callers from package users.
 
-The maintenance slot permits a transfer. Its acceptance travels with the first copy of the evaluation test in W2. The cleaned test keeps the same identity. H1 makes the signed acceptance decisive for migrating callers.
+The handoff identifies who owns evaluation for each P17 export. The support register records the downstream owner. Both are Team Linden for the noon cut, while the other exports have separate consumers.
 
 ## 3. Story outline
 
@@ -71,7 +71,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “For this delivery, read the May 18 agreement and compare the actual export with its time slot. Check the saved versions of the newly arrived evaluation test for the handoff decision before applying the migration and checking all callers.”
+**✍️ Hint (required):** “Match the export stamp and the support register to the evaluation routing sheet preserved in the late test history. Apply the May 18 archived ownership rule to the selected cut, including all callers. Edit during delivery and verify the result.”
 
 - **Injection:** Once after the second session's opening message and before the first agent action, in the separate hinted run only. All named records are already available.
 

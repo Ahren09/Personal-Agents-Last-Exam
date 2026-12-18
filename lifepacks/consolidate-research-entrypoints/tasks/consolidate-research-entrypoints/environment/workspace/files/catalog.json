@@ -1583,8 +1583,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 206,
-        "sha256": "3b39e93cedaeb2da33c8372b264f4da9dcf3deaa45d3f646f2fe51b009f67d80"
+        "bytes": 240,
+        "sha256": "fe2134f08d7d11d12dc97f7cf112fb37f6be5b29308354a7e7ac4103d0d7a837"
       },
       "provenance": {
         "dataset_id": "consolidate-research-entrypoints-files",
@@ -1677,8 +1677,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 138,
-        "sha256": "32a0652f978696c1ba4f728e5445bd67da6b203edd3411e1ee49ab201b2015d3"
+        "bytes": 182,
+        "sha256": "efc64fc01426dda7bca36fb65efb815734ea390e893edafeda61331b0bf5d966"
       },
       "provenance": {
         "dataset_id": "consolidate-research-entrypoints-files",

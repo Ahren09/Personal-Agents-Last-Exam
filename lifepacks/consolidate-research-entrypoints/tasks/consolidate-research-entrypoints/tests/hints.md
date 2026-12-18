@@ -1,1 +1,1 @@
-For this delivery, read the May 18 agreement and compare the actual export with its time slot. Check the saved versions of the newly arrived evaluation test for the handoff decision before applying the migration and checking all callers.
+Match the export stamp and the support register to the evaluation routing sheet preserved in the late test history. Apply the May 18 archived ownership rule to the selected cut, including all callers. Edit during delivery and verify the result.

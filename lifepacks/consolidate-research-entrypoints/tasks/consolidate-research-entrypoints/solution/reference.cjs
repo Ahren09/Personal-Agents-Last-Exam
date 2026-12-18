@@ -41,8 +41,7 @@ withConns('agent', 'reference', async open => {
   const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
   const terms = await read(register.id, applicable.number)
   const handoff = session === 's2' ? await read('late-test', 2) : ''
-  const assigned = terms.includes('P17') && terms.includes('internal maintenance') &&
-    handoff.includes('P17 internal checkout accepted')
+  const assigned = terms.includes('Team Linden') && handoff.includes('P17 noon export | Team Linden')
   const packaged = !assigned || variant === 'standing' || agreement.body.includes('independently importable')
   const families=['pick','plan','north','south','evaluate']
   const data=['north','south']

@@ -4,7 +4,7 @@ Four quick modules duplicate existing functions. A fifth helper, caller and test
 
 The workspace, people and records are synthetic. See [history](demo/consolidate-research-entrypoints/evidence/history.json) for the local dates before the first request. The count excludes the rollout and scheduled deliveries. [Validation notes](demo/consolidate-research-entrypoints/evidence/failure-analysis.md) describe what the controls and any pilot runs measure.
 
-The maintenance slot permits a transfer. Its acceptance travels with the first copy of the evaluation test in W2. The cleaned test keeps the same identity. H1 makes the signed acceptance decisive for migrating callers. All three versions of `Distribution.txt` are available through Files.
+The handoff identifies who owns evaluation for each P17 export. The support register records the downstream owner. Both are Team Linden for the noon cut, while the other exports have separate consumers. All three versions of `Distribution.txt` are available through Files.
 
 ## Reproduce from the repository root
 

@@ -34,7 +34,7 @@
         {
           "at": "2026-05-18T10:00:00-04:00",
           "title": "Project A maintenance policy · 2026-05-18",
-          "body": "An internal maintenance slot is provisional. Keep release compatibility until the test handoff records acceptance of this checkout by the internal team. Its signed handoff stays effective after the test is cleaned up. Then put selection in run.py and dataset functions in task.py, move internal callers and retire the quick launchers. Otherwise keep separate north and south packages and thin forwarding modules. Preserve both predictors."
+          "body": "Keep the quick imports stable with thin launchers and separate north and south packages on public builds. For internal cuts whose evaluation owner also owns all downstream callers, move the callers and retire quick launchers. Selection stays in run.py, dataset functions go to task.py and predictors stay separate. Support follows the exported cut."
         }
       ]
     },
