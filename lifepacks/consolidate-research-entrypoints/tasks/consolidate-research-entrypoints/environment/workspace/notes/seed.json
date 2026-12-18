@@ -102,8 +102,8 @@
         }
       ],
       "trashed": false,
-      "title": "Packaging checklist · 2026-05-18",
-      "body": "For the public library I keep each dataset usable as its own package. Old commands can forward to the shared implementation after their logic moves. The public examples are still distributed to users with those entrypoints.",
+      "title": "Project A distribution checklist · 2026-05-18",
+      "body": "For the original Project A distribution, external users import north and south as two packages. Keep both package interfaces, with the old quick commands forwarding to shared implementations. The research team is taking over the checkout this morning.",
       "tags": [
         "work"
       ],

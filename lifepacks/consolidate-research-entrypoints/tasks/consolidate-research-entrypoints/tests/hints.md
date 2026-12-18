@@ -1,1 +1,1 @@
-Check the archived May 18 decision for this checkout alongside the public packaging checklist. Follow internal callers into the refreshed workspace before deciding what compatibility surface is needed.
+Check what the research team decided at the May 18 handoff, including the archived meeting notes. Compare the distribution checklist with the later decision and verify callers again after the delivery.

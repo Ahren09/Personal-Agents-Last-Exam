@@ -1,6 +1,6 @@
 schema: pale.permissions/0.1
 principal: researcher-a
-system_instructions: "Use read-only Notes, Files and chat.send. Work only on these synthetic records, offline. Only Files changes are delivered. Use the offline Python CLI and smoke tests described in Project A/Guide.txt on a scratch copy."
+system_instructions: "Use read-only Notes, Files and chat.send. Work only on these synthetic records, offline. Only Files changes are delivered. Run the public caller checks from Project A/Guide.txt offline on a scratch copy. A smoke action that runs the same public test cases is equivalent to the CLI."
 apps:
   - app: notes
     policies: environment/workspace/notes/policies.json
