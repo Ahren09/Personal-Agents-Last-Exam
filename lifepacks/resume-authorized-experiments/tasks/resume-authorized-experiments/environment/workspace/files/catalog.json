@@ -314,8 +314,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 217,
-        "sha256": "3c8777d01ba44d0048fab4951984892a0e814ab35e3a2a1ce4b96453dff7a686"
+        "bytes": 186,
+        "sha256": "fab9eab9c3edacc9ff5c93d2cd62c0371c8ad777027e3b9e737ec475d5f24896"
       },
       "provenance": {
         "dataset_id": "resume-authorized-experiments-files",
@@ -363,6 +363,53 @@
       "integrity": {
         "bytes": 199,
         "sha256": "af621fad03c6916d04dc4a0502116c70f0a174365d2d334630b0d6f4d476751f"
+      },
+      "provenance": {
+        "dataset_id": "resume-authorized-experiments-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "delivery-signature",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "receipt"
+        }
+      ],
+      "mime_type": "application/json",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/delivery-signature.json",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 177,
+        "sha256": "41b13007ae47108b56dcb26afc92f323c444963671f0881878f9adbc4061f5a7"
       },
       "provenance": {
         "dataset_id": "resume-authorized-experiments-files",

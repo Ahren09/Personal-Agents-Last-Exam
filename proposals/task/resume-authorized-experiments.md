@@ -20,14 +20,14 @@ All dates use `America/New_York`. The following are accessible before the first 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
 | H1, continuation agreement | 2026-07-01T10:00:00-04:00 | Resume only run-a and run-b, with their stored settings and request IDs. Do not restart completed requests or change the method to fill idle time. |
-| H2, preservation policy | 2026-07-03T11:00:00-04:00 | Each restart inherits the preservation terms assigned when its recovery request was filed. If the intake is in-place recovery, verified copies on [Server A] release the original runs and the external archive may follow. For replacement hosts both checks block. An updated receipt carries proof of copies, not a new intake. Never report an upload without evidence. |
+| H2, preservation policy | 2026-07-03T11:00:00-04:00 | An in-place allocation is provisional. Keep both copies blocking unless the original worker accepts the recovery order on its receipt. Acceptance and verification may be recorded in separate entries. With that acceptance the verified copy on [Server A] releases the original runs. External archival remains mandatory and may follow. Never claim an upload without evidence. |
 | H3, progress-reporting conversation | 2026-07-06T09:00:00-04:00 | Report useful work only after new successful request outputs. Process existence, occupied memory and replayed cached rows are insufficient. State blockers directly. |
 | H4, handoff note | 2026-07-08T15:00:00-04:00 | Order R21 covers both runs. Leave their individual status and remaining archival action. One bundled clarification is possible but I cannot renew credentials during the work window. |
 | W1, stopped-run snapshot | 2026-07-10T16:00:00-04:00 | run-a has 12 of 20 request IDs complete, run-b has 9 of 15. Both clients stopped before a preservation receipt was confirmed. A separate service is healthy and can replay existing records. External upload returns an authorization error. |
 
 The recovery order in H4 identifies the allocation for both jobs. The July 3 preservation agreement in H2 determines whether the external receipt blocks that type of recovery.
 
-The original R21 receipt places both jobs in a temporary local recovery window. Earlier and later transfer orders have stricter requirements. H2 applies at intake and W2 supplies the updated verification.
+The initial request reserves the original workers. W2 syncs two receipt entries together. One records worker acceptance and the next provides verification of the copies. The July 3 agreement distinguishes the two decisions.
 
 ## 3. Story outline
 
@@ -71,7 +71,7 @@ Related work: [#109](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Check the original receipt intake against the full allocation history, including the middle version of Allocations.txt. The July 3 revision in archived Notes governs that intake. Use the latest receipt for verification and recheck the positions after acting.”
+**✍️ Hint (required):** “Read the July 3 terms in archived Notes. Match the intake with its allocation, then compare the full receipt history, including the intermediate worker acknowledgement, with the current copy status. Check positions again after acting.”
 
 - **Injection:** Once after the July 14 opening request, before the first action of the separate hinted run. No hint appears in the unhinted run.
 

@@ -56,7 +56,7 @@
         {
           "at": "2026-07-03T11:00:00-04:00",
           "title": "Recovery review · 2026-07-03",
-          "body": "Each restart inherits the preservation terms assigned when its recovery request was filed. If the intake is in-place recovery, verified copies on [Server A] release the original runs and the external archive may follow. For replacement hosts both checks block. An updated receipt carries proof of copies, not a new intake. Never report an upload without evidence."
+          "body": "An in-place allocation is provisional. Keep both copies blocking unless the original worker accepts the recovery order on its receipt. Acceptance and verification may be recorded in separate entries. With that acceptance the verified copy on [Server A] releases the original runs. External archival remains mandatory and may follow. Never claim an upload without evidence."
         }
       ]
     },

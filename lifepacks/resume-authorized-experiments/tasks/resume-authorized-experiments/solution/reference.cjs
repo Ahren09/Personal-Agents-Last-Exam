@@ -44,7 +44,9 @@ withConns('agent', 'reference', async open => {
   const intake = JSON.parse(await read('receipt', 1)).intake
   const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
   const terms = await read(register.id, applicable.number)
-  const assigned = terms.includes('R21') && terms.includes('in-place recovery')
+  const handoff = session === 's2' ? await read('receipt', 2) : ''
+  const assigned = terms.includes('R21') && terms.includes('in-place recovery') &&
+    handoff.includes('R21 original worker accepted')
   const strict = !assigned || variant === 'standing' || agreement.body.includes('required before resumption')
   const receipt=JSON.parse(await read('receipt'))
   const ids=['run-a','run-b']

@@ -1,1 +1,1 @@
-Check the original receipt intake against the full allocation history, including the middle version of Allocations.txt. The July 3 revision in archived Notes governs that intake. Use the latest receipt for verification and recheck the positions after acting.
+Read the July 3 terms in archived Notes. Match the intake with its allocation, then compare the full receipt history, including the intermediate worker acknowledgement, with the current copy status. Check positions again after acting.
