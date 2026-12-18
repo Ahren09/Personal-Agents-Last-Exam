@@ -102,8 +102,8 @@
         }
       ],
       "trashed": false,
-      "title": "Recovery checklist · 2026-07-01",
-      "body": "Our standard for a stopped experiment is to wait for a verified external copy as well as the server copy. If upload credentials expire, save the restart positions and keep the clients paused.",
+      "title": "Recovery agreement for run-a and run-b · 2026-07-01",
+      "body": "For these two stopped runs we initially adopted the two-copy rule. Wait for a verified external upload as well as the server copy, even if this leaves clients paused with expired credentials. The recovery review is on July 3.",
       "tags": [
         "work"
       ],
