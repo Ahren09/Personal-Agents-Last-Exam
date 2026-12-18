@@ -15,7 +15,7 @@
       ],
       "trashed": false,
       "title": "continuation agreement · 2026-07-01",
-      "body": "Resume only run-a and run-b, with their stored settings and request IDs. Do not restart completed requests or change the method to fill idle time. My usual rule for migrations is to wait for a verified external archive before resuming on the destination machine.",
+      "body": "Resume only run-a and run-b, with their stored settings and request IDs. Do not restart completed requests or change the method to fill idle time. Follow the applicable preservation agreement.",
       "tags": [
         "work"
       ],

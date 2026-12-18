@@ -173,8 +173,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 763,
-        "sha256": "05f6032e9da67975fe14ed3cfcddc51d5093350ec6794ce51af914142d16e678"
+        "bytes": 975,
+        "sha256": "4c94418b7e2afcc50dd29849b3958c161e3cb826eed2ea500ef1a4cdc68e69a5"
       },
       "provenance": {
         "dataset_id": "resume-authorized-experiments-files",

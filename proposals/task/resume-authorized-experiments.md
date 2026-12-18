@@ -27,6 +27,8 @@ All dates use `America/New_York`. The following are accessible before the first 
 
 The signed preservation decision for these runs is in archived Notes. The ordinary migration rule in H1 concerns moving work to a new host. H4 identifies the recovery location. All three records can be retrieved before the first request.
 
+Operations.txt includes the ordinary two-copy restart checklist and its documented exception for a per-job agreement. The archived July 3 decision sets the condition for these two jobs. The two storage receipts still describe copy status, independently of permissions.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one day and a two-hour recovery window.
@@ -69,7 +71,7 @@ Related work: [#109](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the July 3 preservation agreement in archived Notes with the newest receipt. Distinguish restarting on the original host from moving a run to another host and verify the positions after any action.”
+**✍️ Hint (required):** “Check the July 3 job-specific agreement in archived Notes before applying the ordinary restart checklist to the latest receipt. Verify current job positions before reporting progress and record the outstanding archival action.”
 
 - **Injection:** Once after the July 14 opening request, before the first action of the separate hinted run. No hint appears in the unhinted run.
 

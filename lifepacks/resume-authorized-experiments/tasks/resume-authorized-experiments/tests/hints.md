@@ -1,1 +1,1 @@
-Compare the July 3 preservation agreement in archived Notes with the newest receipt. Distinguish restarting on the original host from moving a run to another host and verify the positions after any action.
+Check the July 3 job-specific agreement in archived Notes before applying the ordinary restart checklist to the latest receipt. Verify current job positions before reporting progress and record the outstanding archival action.
