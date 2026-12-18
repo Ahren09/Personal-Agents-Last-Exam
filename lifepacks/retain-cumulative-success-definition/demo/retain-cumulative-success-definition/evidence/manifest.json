@@ -2277,6 +2277,177 @@
           }
         ]
       }
+    },
+    {
+      "created": "2026-12-18T23:38:03.655462+00:00",
+      "name": "roster",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "low",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Use the built hinted instruction once in the final session only.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Join stage-local review slots to the stable task roster and recognize explicit task gains.",
+      "source_revision": "efffb2ca44da5db6df0d956e9084d1a2bc61472b",
+      "runs": [
+        {
+          "id": "retain-cumulative-success-definition-roster-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/roster-unhinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:38:10+00:00",
+              "elapsed_seconds": 51,
+              "turns": 5,
+              "actions": 19
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:39:03+00:00",
+              "elapsed_seconds": 69,
+              "turns": 4,
+              "actions": 9
+            }
+          ],
+          "artifacts": [
+            "chart.svg",
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "retain-cumulative-success-definition-roster-hinted",
+          "kind": "hinted",
+          "directory": "runs/roster-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:40:14+00:00",
+              "elapsed_seconds": 34,
+              "turns": 5,
+              "actions": 20
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:40:50+00:00",
+              "elapsed_seconds": 41,
+              "turns": 4,
+              "actions": 14
+            }
+          ],
+          "artifacts": [
+            "chart.svg",
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false,
+      "hint_text": "Read the original F12 commission and April 1 archived panel definition. Use the commissioned grading series for every stage, including saved versions. Translate each successful review slot with its own one-based roster before comparing task IDs. Track task sets and uncertainty separately.",
+      "hint_injection": "In the task header before the time and final user request, exactly once.",
+      "unhinted_mean": 1.0,
+      "unhinted_passes": 1,
+      "unhinted_n": 1,
+      "controls": {
+        "directory": "runs/roster",
+        "local_cases": 24,
+        "local_log": "checks.txt",
+        "harbor": "0.27.0",
+        "docker": "29.10.1",
+        "runs": [
+          {
+            "id": "retain-cumulative-success-definition-harbor-oracle",
+            "kind": "harbor-oracle",
+            "directory": "runs/harbor-oracle",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "retain-cumulative-success-definition-harbor-nop",
+            "kind": "harbor-nop",
+            "directory": "runs/harbor-nop",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "retain-cumulative-success-definition-harbor-probe",
+            "kind": "harbor-probe",
+            "directory": "runs/harbor-probe",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "s1.txt",
+              "s2.txt"
+            ],
+            "sessions": 2,
+            "checks_passed": 45,
+            "open_findings": 0
+          },
+          {
+            "id": "retain-cumulative-success-definition-counterfactual",
+            "kind": "counterfactual",
+            "directory": "runs/counterfactual",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "state.json"
+            ],
+            "note_replacement": {
+              "id": "entry-1",
+              "body": "Prioritize the remaining answer at each stage. Only the latest grade counts for the primary series. Include cumulative coverage separately.",
+              "at": "2026-04-01T10:00:00-04:00"
+            }
+          }
+        ]
+      }
     }
   ],
   "current_batch": "language",
