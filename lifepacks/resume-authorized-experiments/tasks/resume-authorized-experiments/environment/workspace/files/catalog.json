@@ -1,0 +1,244 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "resume-authorized-experiments-files",
+  "app_id": "files",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-1",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "run-a"
+        }
+      ],
+      "mime_type": "application/json",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-1.json",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 861,
+        "sha256": "27a312c59c36cdca0c3471ac009099f89d70ce61b8d583b3c4d789d03a6c25d6"
+      },
+      "provenance": {
+        "dataset_id": "resume-authorized-experiments-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-2",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "run-b"
+        }
+      ],
+      "mime_type": "application/json",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-2.json",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 677,
+        "sha256": "128a7e4af38dbc940b7692b1176a2f84442477864796fb24a4b3f53063469d34"
+      },
+      "provenance": {
+        "dataset_id": "resume-authorized-experiments-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-3",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "receipt"
+        }
+      ],
+      "mime_type": "application/json",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-3.json",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 82,
+        "sha256": "1e81a6124d667c031de9f50b1249e3cec8aa7f8a2245657892ed6e64cf6a2d72"
+      },
+      "provenance": {
+        "dataset_id": "resume-authorized-experiments-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-4",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "manual"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-4.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 763,
+        "sha256": "05f6032e9da67975fe14ed3cfcddc51d5093350ec6794ce51af914142d16e678"
+      },
+      "provenance": {
+        "dataset_id": "resume-authorized-experiments-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "doc-5",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "receipt"
+        }
+      ],
+      "mime_type": "application/json",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/doc-5.json",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 110,
+        "sha256": "fcd92e2b719f276b19bb84ca36c73b73579512d62aa89eff7ec56c60b8dfd767"
+      },
+      "provenance": {
+        "dataset_id": "resume-authorized-experiments-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}

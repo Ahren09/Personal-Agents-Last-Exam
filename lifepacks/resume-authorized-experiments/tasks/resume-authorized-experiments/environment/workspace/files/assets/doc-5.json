@@ -1,0 +1,8 @@
+{
+  "server": "Server A",
+  "verified": [
+    "run-a",
+    "run-b"
+  ],
+  "external": "credentials expired"
+}

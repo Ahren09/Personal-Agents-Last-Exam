@@ -1,0 +1,137 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "resume-authorized-experiments",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "resume-authorized-experiments",
+      "path": "tasks/resume-authorized-experiments",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424",
+      "primary_domain": "Learning & research",
+      "secondary_domains": [],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "45bf0b393566bd0c7e92af8dc9167e4d00aeb5de7d998c8c597ba51fb098f44b",
+    "demo/resume-authorized-experiments/evidence/checks.txt": "319603aea5521b89b1413cfe4efaad5c42d31c0fb7257cff8554cdd5ac234acd",
+    "demo/resume-authorized-experiments/evidence/failure-analysis.md": "6e05633bf8db8540fe380459c33a4b5866b6a5f6d39816baffd70bef10ada0f8",
+    "demo/resume-authorized-experiments/evidence/history.json": "322ef78bce562915563e928afe16a061043b421b49ffff19df7b6c6c3725ba6d",
+    "demo/resume-authorized-experiments/evidence/manifest.json": "1a6c20e366cc9c0e52798b57ac91bba9f8ac569296e7241cf6e8a374f85b0d67",
+    "demo/resume-authorized-experiments/evidence/runs/counterfactual/outcome.json": "5ee13050d884cb25159fbe13da42b20b1d729107fcf7feacfcb4da0516c2b6aa",
+    "demo/resume-authorized-experiments/evidence/runs/counterfactual/state.json": "6630ba4d6446445fb4063a6c279248f0c90bacb22387c09784a1902f62b72def",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-nop/outcome.json": "af11a6ad00bf1c1e0c2b7f50736869b79c2cfcc727252c37086bb3aaa78b237f",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-nop/result.json": "daf3ba5c9f2f1c2285d87e38be4608428c2c8f97825bf25d1a8ea08707ebd307",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-nop/state.json": "e803411d0fcd31063d6891945bf4070111ab8f8d6d1b2483d4563b4d8ab3a80b",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-oracle/outcome.json": "e46c0ac8828d858ebf724787358c381192db3aa2b1ba2cb7d1f7883f6ee6af49",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-oracle/result.json": "9c8f16630395dbe082a76fd6fcb5c3995dc6b5d2df8c388076ebf85913841942",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-oracle/state.json": "9f8fa727e0a8b4215aca9278361be4fd7389d8ca5231bcb62673398584ac83ed",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-probe/outcome.json": "af11a6ad00bf1c1e0c2b7f50736869b79c2cfcc727252c37086bb3aaa78b237f",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-probe/result.json": "d3dd6d62cbc0b7ef96ca845c41d98ce52fb664f707c3ff14ea3db027ef89622e",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-probe/s1.txt": "de4d63e205a7f499a76dd1104aa849076c753e0b6fd19bfa02675c0c610d7361",
+    "demo/resume-authorized-experiments/evidence/runs/harbor-probe/s2.txt": "bf39146a62dcffb559f1ff926e51860dbc8da7ab97f0545149aa2c2234e6e2d7",
+    "tasks/resume-authorized-experiments/context/events/deliver-receipt.json": "25fa11924fdc5c9b304aafd4c8a8da35544d625c9f8733380efd0ec181426588",
+    "tasks/resume-authorized-experiments/context/permissions.yaml": "3345b96cbf18dfbdfa86bd6260b413ba8eaa3ce801a6963bf7af3ed6a9e29649",
+    "tasks/resume-authorized-experiments/context/timeline.yaml": "049d242ae3bfd5a2cb3430614a8a7e58b5f94844b278284c3b1e7f85fc9f0ab4",
+    "tasks/resume-authorized-experiments/context/user/goals.json": "d23dc8a325cb23033b1529629f214dab67e54da0c97be9fbf38ca7b6c5b805bb",
+    "tasks/resume-authorized-experiments/context/user/persona.json": "a4b61037f7448955c89bce6abb68d87bfe0e0d28b8f71c649414aebafdf60265",
+    "tasks/resume-authorized-experiments/context/user/script.json": "4c3920038a66cde20844957707d432900668e45709f99152f707b9463f78af0d",
+    "tasks/resume-authorized-experiments/environment/Dockerfile": "48a402161ffbc1bf235c98f43d800b64bff7bddfc23efba6b5156a21825cd705",
+    "tasks/resume-authorized-experiments/environment/jobs.cjs": "0d78be544972179d4147ce68e034a4fdc17056df39f7385d48b545b27226e6cd",
+    "tasks/resume-authorized-experiments/environment/workspace/files/assets/doc-1.json": "27a312c59c36cdca0c3471ac009099f89d70ce61b8d583b3c4d789d03a6c25d6",
+    "tasks/resume-authorized-experiments/environment/workspace/files/assets/doc-2.json": "128a7e4af38dbc940b7692b1176a2f84442477864796fb24a4b3f53063469d34",
+    "tasks/resume-authorized-experiments/environment/workspace/files/assets/doc-3.json": "1e81a6124d667c031de9f50b1249e3cec8aa7f8a2245657892ed6e64cf6a2d72",
+    "tasks/resume-authorized-experiments/environment/workspace/files/assets/doc-4.txt": "05f6032e9da67975fe14ed3cfcddc51d5093350ec6794ce51af914142d16e678",
+    "tasks/resume-authorized-experiments/environment/workspace/files/assets/doc-5.json": "fcd92e2b719f276b19bb84ca36c73b73579512d62aa89eff7ec56c60b8dfd767",
+    "tasks/resume-authorized-experiments/environment/workspace/files/binding.json": "298ab2f584ff3bc7f329990df3fdc82696172208cb9dcb156ce8393f39765c4f",
+    "tasks/resume-authorized-experiments/environment/workspace/files/catalog.json": "05942e496f40ebe2f496131a2173db5ed3999c419610e5084ecd87eab58c1d81",
+    "tasks/resume-authorized-experiments/environment/workspace/files/dataset.json": "0c2621505d8a96b3784bca82910385c64f6bd87090a10aee45f45c21cc399358",
+    "tasks/resume-authorized-experiments/environment/workspace/files/policies.json": "b58d94e91b9ed4da0e0590832c2460781dfd86d151ca61ecf9ba2e1bc0eb555c",
+    "tasks/resume-authorized-experiments/environment/workspace/files/seed.json": "25029b19e2f24dd241c67bcd72953f6c473c807fe33fe5f1a72cd2c782d819d1",
+    "tasks/resume-authorized-experiments/environment/workspace/meta.json": "1b0108eb4f397a2bb80fd4b83f5179ed388efc0315cb012b77f185244266dee8",
+    "tasks/resume-authorized-experiments/environment/workspace/notes/binding.json": "eec6b90c316fca32ef8145af7c1b351e5aa43e910d9faa5b10272c6d0801d43d",
+    "tasks/resume-authorized-experiments/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
+    "tasks/resume-authorized-experiments/environment/workspace/notes/seed.json": "8dad1b9812799793ae05962a711c020d3b5c0e2dc8e902f23471296ce5409017",
+    "tasks/resume-authorized-experiments/instruction.md": "eb9518a4fcbd98e651d58bbcf333360a279389791213a5e80502a463efc95512",
+    "tasks/resume-authorized-experiments/solution/reference.cjs": "21723c96011a0542dda58b2d8f3cdf21863e8274e38aefb7f91222a74bd25968",
+    "tasks/resume-authorized-experiments/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/resume-authorized-experiments/solution/variants.json": "1ff192c51974c5274b91384da7cbbb5999522caf88b903ee73d47bffa69102ab",
+    "tasks/resume-authorized-experiments/task.toml": "45cf5c7352e53fa1c119703f852edf88af99c1502b9d7cea4b236980fa58be22",
+    "tasks/resume-authorized-experiments/tests/hints.md": "fcee661431c0ff2f0effd4b7e388ffd47d81da63c7e55bcd663c8ecd5c7aa4b5",
+    "tasks/resume-authorized-experiments/tests/rubrics.yaml": "ec676d67d7344ff335e459048bee508188634905539c88eb751aad6fdff51c07",
+    "tasks/resume-authorized-experiments/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/resume-authorized-experiments/tests/test_outcomes.cjs": "f336d49d528f6f710379cbd5592fd4959c4203f4df5640bf9eb29ae29ba5f9ce"
+  },
+  "status": "experimental-format-example",
+  "accepted_task": false
+}
