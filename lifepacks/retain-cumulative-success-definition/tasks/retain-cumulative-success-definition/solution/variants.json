@@ -17,6 +17,22 @@
       }
     },
     {
+      "id": "wrong-gain",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "shared-verb",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "inverted",
       "expect": {
         "score": 8,
