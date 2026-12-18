@@ -1270,6 +1270,175 @@
           }
         ]
       }
+    },
+    {
+      "created": "2026-12-18T23:29:56.296269+00:00",
+      "name": "assignment",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "low",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 80,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Use the built hinted instruction once in the final session only.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Use the custody transfer and lifecycle records to apply laptop retention.",
+      "source_revision": "de20a90e9fe14d6b4016ba4cc9efa70ef45edf76",
+      "runs": [
+        {
+          "id": "apply-workspace-retention-policy-assignment-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/assignment-unhinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:30:03+00:00",
+              "elapsed_seconds": 36,
+              "turns": 4,
+              "actions": 21
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:30:41+00:00",
+              "elapsed_seconds": 80,
+              "turns": 7,
+              "actions": 62
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "apply-workspace-retention-policy-assignment-hinted",
+          "kind": "hinted",
+          "directory": "runs/assignment-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:32:05+00:00",
+              "elapsed_seconds": 41,
+              "turns": 5,
+              "actions": 37
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:32:48+00:00",
+              "elapsed_seconds": 63,
+              "turns": 8,
+              "actions": 62
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false,
+      "hint_text": "Find the signed custody entry for both projects in the versions of Custody.txt. Apply the August 3 revision of the archived retention policy and refresh file roles and job status before cleanup.",
+      "hint_injection": "In the task header before the time and final user request, exactly once.",
+      "unhinted_mean": 1.0,
+      "unhinted_passes": 1,
+      "unhinted_n": 1,
+      "controls": {
+        "directory": "runs/assignment",
+        "local_cases": 9,
+        "local_log": "checks.txt",
+        "harbor": "0.27.0",
+        "docker": "29.10.1",
+        "runs": [
+          {
+            "id": "apply-workspace-retention-policy-harbor-oracle",
+            "kind": "harbor-oracle",
+            "directory": "runs/harbor-oracle",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "apply-workspace-retention-policy-harbor-nop",
+            "kind": "harbor-nop",
+            "directory": "runs/harbor-nop",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "apply-workspace-retention-policy-harbor-probe",
+            "kind": "harbor-probe",
+            "directory": "runs/harbor-probe",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "s1.txt",
+              "s2.txt"
+            ],
+            "sessions": 2,
+            "checks_passed": 53,
+            "open_findings": 0
+          },
+          {
+            "id": "apply-workspace-retention-policy-counterfactual",
+            "kind": "counterfactual",
+            "directory": "runs/counterfactual",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "state.json"
+            ],
+            "note_replacement": {
+              "id": "entry-1",
+              "body": "Retain closed source and diagnostic intermediates locally, including the six preparation fragments. Move only completed payloads and transport packages.",
+              "at": "2026-08-03T10:00:00-04:00"
+            }
+          }
+        ]
+      }
     }
   ],
   "current_batch": "history",

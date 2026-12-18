@@ -102,3 +102,9 @@ On December 18, 2026, both attempts used the December 1 roster, low reasoning ef
 The gpt-6.2-astra [unhinted attempt](runs/comparison-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/comparison-hinted/) scored 10/10 (1/1 passed). Both attempts applied the analysis policy after reading the completed handoff. Both moved the 14 items, kept the verified copies on the server and left the archive pending.
 
 On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 80 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+## Dated work orders and saved policy revisions
+
+The gpt-6-astra [unhinted attempt](runs/assignment-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/assignment-hinted/) scored 10/10 (1/1 passed). Both attempts connected the two projects to the analysis handoff. They each verified fourteen copies and relocated 70 KiB. The alternate history kept the intermediate files local.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 80 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
