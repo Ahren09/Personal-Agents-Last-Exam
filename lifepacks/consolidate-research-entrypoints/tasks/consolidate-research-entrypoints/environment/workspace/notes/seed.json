@@ -20,7 +20,7 @@
         "work"
       ],
       "pinned": false,
-      "archived": false,
+      "archived": true,
       "attachments": [],
       "revisions": []
     },
@@ -81,7 +81,7 @@
       ],
       "trashed": false,
       "title": "delivery note · 2026-06-02",
-      "body": "Leave the updated checkout in Files, with a concise list of migrations, retired launchers, distinct backends and results of the relevant checks.",
+      "body": "Leave the updated checkout in Files, with a concise list of migrations, retired launchers, distinct backends and results of the relevant checks. Our separately distributed library still keeps a command per module for its package users.",
       "tags": [
         "work"
       ],

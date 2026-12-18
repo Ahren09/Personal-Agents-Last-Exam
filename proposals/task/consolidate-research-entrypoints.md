@@ -25,6 +25,8 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 | H4, delivery note | 2026-06-02T16:00:00-04:00 | Leave the updated checkout in Files, with a concise list of migrations, retired launchers, distinct backends and results of the relevant checks. |
 | W1, initial repository | 2026-06-05T12:00:00-04:00 | The `Project A/` folder in Files has 24 text files, including four duplicate families, two distinct backends, a caller inventory, CPU tests, a dirty analysis file and a protection list. A separate `Operations/` folder contains `queue.json` and `job.json`. The first holds training requests and the second holds the active job’s status and stop flag. |
 
+H1 is filed with archived project decisions. H4 also describes a separate library for package users. The current request concerns the research checkout and its own callers.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two user-opened sessions span one simulated day.
@@ -67,7 +69,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Relevant records include the May 18 project-organization note, the May 29 maintenance note, and the latest repository caller inventory.”
+**✍️ Hint (required):** “Look up the archived May 18 project-organization decision and the May 29 maintenance note. Check for callers introduced in the latest workspace update before retiring implementations.”
 
 - **Injection:** Once after the second session's opening message and before the first agent action, in the separate hinted run only. All named records are already available.
 
