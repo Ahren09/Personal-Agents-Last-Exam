@@ -126,3 +126,9 @@ On December 18, 2026, both attempts used the December 1 roster, low reasoning ef
 The gpt-6-astra [unhinted attempt](runs/acceptance-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/acceptance-hinted/) scored 10/10 (1/1 passed). Both attempts found the signed transfer for both projects and refreshed the preparation status. Each verified fourteen server copies before removing the corresponding originals.
 
 On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 80 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+## Second model on the same signed handoff
+
+The gpt-6.2-astra [unhinted attempt](runs/crosscheck-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/crosscheck-hinted/) scored 10/10 (1/1 passed). Both attempts used the transfer entry and the later completion notice. They verified all fourteen copies, left the live job untouched and reported the pending external archive.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 80 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
