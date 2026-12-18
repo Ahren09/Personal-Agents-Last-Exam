@@ -1,1 +1,1 @@
-Match the inventory ID to the appropriate version of Minutes.txt. Use the August 31 revision in archived Notes to distinguish review coverage from publication placement. Reconcile the entire collection.
+Use the intake stamp on the manuscript to select the applicable version of Minutes.txt. Check the August 31 agreement in archived Notes for that review. Distinguish inventory coverage from placement and reconcile all sources.

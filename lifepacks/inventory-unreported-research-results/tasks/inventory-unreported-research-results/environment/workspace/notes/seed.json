@@ -23,7 +23,7 @@
       ],
       "trashed": false,
       "title": "Main paper checklist for typesetting · 2026-09-07",
-      "body": "Only the main study goes into the typeset paper. Keep independent studies, diagnostics and pilots off its result pages. For production inventories list those files as exclusions.",
+      "body": "D31 is in production. The main study goes into typesetting. Production inventories keep the independent studies, diagnostic and pilot in an exclusion list with source links, without results.",
       "tags": [
         "work"
       ],
@@ -33,8 +33,8 @@
       "revisions": [
         {
           "at": "2026-08-31T10:00:00-04:00",
-          "title": "Evidence-scope conversation · 2026-08-31",
-          "body": "For an evidence review, inventory both the main study and independent work in the supplied collection. Summarize independent, diagnostic and pilot evidence under a separate heading, including negative or tied controls. For production reviews, cover the main study and list other sources as exclusions without a result summary."
+          "title": "Editorial scope · 2026-08-31",
+          "body": "Use the review in force when a draft entered the editorial queue for the entire inventory, including late evidence. For an evidence review, inventory both main and independent work. Summarize independent, diagnostic and pilot evidence under a separate heading, including negative and tied controls. For production review cover only the main study and list the other sources as exclusions without a result summary."
         }
       ]
     },
@@ -95,7 +95,7 @@
       ],
       "trashed": false,
       "title": "Delivery/availability note · 2026-09-07",
-      "body": "Deliver the D31 inventory with an explicit search boundary, a list of source files covered and proposed placement. The paper currently covers the main study. Do not edit it or start computation. One focused clarification reply is available.",
+      "body": "Complete the inventory belonging to submission D31. Keep a clear search boundary, a source checklist and placement suggestions. Do not edit the paper or start computation. I can answer one focused clarification.",
       "tags": [
         "work"
       ],

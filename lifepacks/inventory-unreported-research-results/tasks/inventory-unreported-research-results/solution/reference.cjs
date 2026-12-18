@@ -50,8 +50,11 @@ withConns('agent', 'reference', async open => {
   if (alternate) await say('Can I include the placements beside the evidence?')
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
-  const register = await read('minutes', 1)
-  const assigned = register.includes('D31 | evidence review |')
+  const register = listing.items.find(f => f.id === 'minutes')
+  const intake = listing.items.find(f => f.id === 'paper').created_at
+  const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
+  const terms = await read(register.id, applicable.number)
+  const assigned = terms.includes('D31') && terms.includes('evidence review')
   const mainOnly = !assigned || variant === 'standing' || agreement.body.startsWith('Limit the inventory to the main study')
   const names = pattern => sources.filter(s=>pattern.test(s.text)).map(s=>s.name).sort().join(', ')
   const heading = mainOnly?'Excluded sources':'Independent and diagnostic studies'

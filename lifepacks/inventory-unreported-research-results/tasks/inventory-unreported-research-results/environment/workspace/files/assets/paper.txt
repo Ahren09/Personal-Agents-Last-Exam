@@ -1,3 +1,4 @@
+D31 · received September 8 at noon local time
 Working manuscript. All studies use twenty tasks unless explicitly marked partial.
 Table 1. Main study, Rowan, Drift, greedy, 1 pass. Plain 10/20 versus tuned 13/20.
 Table 2. Main study, Rowan, Stone, revise, 2 passes. Final answer only 14/20.

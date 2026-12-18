@@ -6,7 +6,7 @@ The user wants a single inventory with evidence and suggested placements. Eight 
 
 The reference solution groups reports by comparison and cites every copy. The alternate solution reads the paper first and delivers structured lines. The verifier checks the status, set of source names, study details, distinct budgets, signed changes, incomplete grading and timing. Source names resolve against the final Files listing.
 
-H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study. Both versions of `Minutes.txt` are available through Files.
+Two review windows share a submission ID. The manuscript was received at noon, during evidence review. Later production requests have a narrower scope. H1 binds every source for this draft to its original review window. Both versions of `Minutes.txt` are available through Files.
 
 ## Reproduce locally
 

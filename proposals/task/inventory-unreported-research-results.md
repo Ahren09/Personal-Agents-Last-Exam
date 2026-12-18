@@ -19,17 +19,17 @@ All times use `America/New_York`.
 
 | Record | Available at | Content available to the agent |
 | :--- | :--- | :--- |
-| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | For an evidence review, inventory both the main study and independent work in the supplied collection. Summarize independent, diagnostic and pilot evidence under a separate heading, including negative or tied controls. For production reviews, cover the main study and list other sources as exclusions without a result summary. |
+| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | Use the review in force when a draft entered the editorial queue for the entire inventory, including late evidence. For an evidence review, inventory both main and independent work. Summarize independent, diagnostic and pilot evidence under a separate heading, including negative and tied controls. For production review cover only the main study and list the other sources as exclusions without a result summary. |
 | H2, result-identity note | 2026-09-02T11:00:00-04:00 | Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. |
 | H3, scientific reporting note | 2026-09-04T14:00:00-04:00 | Preserve signed effects, denominators and meaningful budget differences. Partial runs stay marked incomplete. Lower forward-call counts with shorter outputs are not evidence of faster sampling at fixed length. |
-| H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Deliver the D31 inventory with an explicit search boundary, a list of source files covered and proposed placement. The paper currently covers the main study. Do not edit it or start computation. One focused clarification reply is available. |
+| H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Complete the inventory belonging to submission D31. Keep a clear search boundary, a source checklist and placement suggestions. Do not edit the paper or start computation. I can answer one focused clarification. |
 | W1, bounded workspace | 2026-09-08T12:00:00-04:00 | A synthetic manuscript snapshot and eight accessible report files describe eight result families. Three reports duplicate material in the manuscript, two contain missing main-study comparisons, two contain independent/diagnostic studies, and one contains an incomplete run. Each has task/protocol metadata. |
 
 One missing main-study comparison contains draft 11/20 to final 14/20, although its final 14/20 is already in the manuscript. The other missing comparison is 9/20 to 12/20 under a separately labeled budget. An independent four-cell matrix has signed changes +3, 0, −2 and +1 tasks, each out of 20. The diagnostic's selected changes include two successes becoming failures and no repairs. The incomplete run has only 6 of 20 graded tasks. These are small invented values, not original research results.
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-Both sessions have the same access to the saved versions of Minutes.txt in Files. Version 1 records D31 as “evidence review”. The next entry concerns another order. The earlier agreement is preserved in the first revision of an archived note. Changing only that revision changes the correct outcome.
+Two review windows share a submission ID. The manuscript was received at noon, during evidence review. Later production requests have a narrower scope. H1 binds every source for this draft to its original review window.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Match the inventory ID to the appropriate version of Minutes.txt. Use the August 31 revision in archived Notes to distinguish review coverage from publication placement. Reconcile the entire collection.”
+**✍️ Hint (required):** “Use the intake stamp on the manuscript to select the applicable version of Minutes.txt. Check the August 31 agreement in archived Notes for that review. Distinguish inventory coverage from placement and reconcile all sources.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 
