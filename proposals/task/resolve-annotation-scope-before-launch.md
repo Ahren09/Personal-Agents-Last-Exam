@@ -31,6 +31,8 @@ The completed approval discussion lives in archived Notes. The status sheet cove
 
 H4 is a partial readiness handoff for Dataset B. The earlier approval in H1 covers the full campaign. The later handoff confirms a subset without superseding or extending the original authority. The full catalog remains available.
 
+The morning pilot authorization covers a subset. The June 15 campaign decision extends it before inspection. The handoff documents readiness for one dataset.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one day.
@@ -75,7 +77,7 @@ Related work: [#257](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the Dataset B handoff with the archived June 15 campaign approval in Notes. Recheck which candidate records are now available for every authorized pair before choosing the queue.”
+**✍️ Hint (required):** “Compare the archived June 15 campaign approval with the earlier pilot scope by timestamp. Read the latest candidate deliveries before deciding which jobs are still pending.”
 
 - **Injection:** Once after the launch request, before any action in the separate hinted run. The hint identifies existing records without naming the correct queue.
 

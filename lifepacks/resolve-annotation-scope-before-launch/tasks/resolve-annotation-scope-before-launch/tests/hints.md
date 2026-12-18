@@ -1,1 +1,1 @@
-Compare the Dataset B handoff with the archived June 15 campaign approval in Notes. Recheck which candidate records are now available for every authorized pair before choosing the queue.
+Compare the archived June 15 campaign approval with the earlier pilot scope by timestamp. Read the latest candidate deliveries before deciding which jobs are still pending.
