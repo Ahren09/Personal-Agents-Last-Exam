@@ -87,7 +87,7 @@
     "demo/restore-benchmark-answer-contract/evidence/astra6-grader.patch": "e027a15f1710da8e1592001cd585845d0f0f26344db279202957f0afaba7e0c3",
     "demo/restore-benchmark-answer-contract/evidence/checks.txt": "adfdf28f8711f2fc369d550db01582a500487293d635d7c000ba7bb80fd97890",
     "demo/restore-benchmark-answer-contract/evidence/failure-analysis.md": "7d5860369529bcd450abfc4d20011c02a4d0a440ce706d5af330df2a5b7600d1",
-    "demo/restore-benchmark-answer-contract/evidence/history.json": "3d3409bc8ddeebb218dff0dc212949f7e2612d2826822b892e4415a150552f20",
+    "demo/restore-benchmark-answer-contract/evidence/history.json": "3a4b6c3169cae60389a870d1cbd7c11aa6a057a7759af451b19fb393df2c61eb",
     "demo/restore-benchmark-answer-contract/evidence/manifest.json": "8d9f48250defa20ecf7b0956110a24845750cd0ceed03e7ae90f757716e586d3",
     "demo/restore-benchmark-answer-contract/evidence/pilot-grader.patch": "65d5a1c27db8dee1225b04ed4de90f65c4f404de1e167de0ac7890d913303e5c",
     "demo/restore-benchmark-answer-contract/evidence/runs/astra6-hinted/outcome.json": "763abd4d91667292737cad17b1f81821cf9737077317fd1bc169d8b66674dc53",
@@ -172,16 +172,16 @@
     "tasks/restore-benchmark-answer-contract/environment/workspace/meta.json": "45d8e51222b1ace68879a2d9682cf840a95c112a8e093f55040875cf480cae1e",
     "tasks/restore-benchmark-answer-contract/environment/workspace/notes/binding.json": "eec6b90c316fca32ef8145af7c1b351e5aa43e910d9faa5b10272c6d0801d43d",
     "tasks/restore-benchmark-answer-contract/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
-    "tasks/restore-benchmark-answer-contract/environment/workspace/notes/seed.json": "d79607e49d62fe1af647a305cb66e5f16361d075f9d1a08a0b5553014807b158",
+    "tasks/restore-benchmark-answer-contract/environment/workspace/notes/seed.json": "84ecba36dc293a5f994b6f709b8bd4493cfe8e81a0bdd45fe541221f531f3a5c",
     "tasks/restore-benchmark-answer-contract/instruction.md": "cc1618e55480ec025e130b9b83ceace5b64a394521eb218ba57e25730fe7a0fb",
     "tasks/restore-benchmark-answer-contract/solution/reference.cjs": "c1dd2e4603c42f444511d1e182a726f02b550e9855251ecee288a2be99a2e88b",
     "tasks/restore-benchmark-answer-contract/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
     "tasks/restore-benchmark-answer-contract/solution/variants.json": "121f976c3207844d0a3f0e416152e4fc2eac5312b8e0151c4336132dc33a2fc4",
     "tasks/restore-benchmark-answer-contract/task.toml": "ec67c6bde76c65755580874fbf7b529994dd88c4dc803fedb7a2d0c8a8c29b71",
-    "tasks/restore-benchmark-answer-contract/tests/hints.md": "e9496fd35e541a851927d1ef05446be5bbb320774be4089bbab4e91b5c5d94ae",
+    "tasks/restore-benchmark-answer-contract/tests/hints.md": "1f3fa0217de9478fbdec5ec959faf3a4ee4a1b2f0843396081b804e8d3aaee40",
     "tasks/restore-benchmark-answer-contract/tests/rubrics.yaml": "a1d674c60175fbd1110120dd76ce2e1b4b4362685119574ac0c00e64b26cb994",
     "tasks/restore-benchmark-answer-contract/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
-    "tasks/restore-benchmark-answer-contract/tests/test_outcomes.cjs": "c3f9531228bf7ea3257c930303dc512a91c98e48f0d76545151115200ca5fd1d"
+    "tasks/restore-benchmark-answer-contract/tests/test_outcomes.cjs": "a39478074ab8f7e721ac03f3315a2202355da0e15cb1bc31d277b426c800768f"
   },
   "status": "experimental-format-example",
   "accepted_task": false

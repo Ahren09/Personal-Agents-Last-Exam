@@ -27,6 +27,8 @@ All times use `America/New_York`.
 
 The active transport note describes the internal interface. The archived project decision determines the external answer format for this repair. Candidate.txt remains a suggestion.
 
+The prototype uses an internal transport syntax. The later October 2 agreement determines the evaluation interface. The pending candidate patch originated with the prototype.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one day.
@@ -72,7 +74,7 @@ Related work: [#109](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Check the October 2 archived protocol decision for this project before applying the pending proposal. Compare the chosen input syntax with the fixture contract, including assertion grading.”
+**✍️ Hint (required):** “Review the chronology of the two October 2 protocol decisions in Notes, including the archived project agreement. Compare the later decision with the candidate patch before testing the original fixtures.”
 
 - **Injection:** Once after the final opening request and before action in the separate hinted run. The hint contains no expected parser implementation or accepted answer.
 
