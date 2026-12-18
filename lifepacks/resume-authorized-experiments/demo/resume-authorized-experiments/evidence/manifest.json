@@ -265,6 +265,95 @@
       "token_usage": null,
       "model_api_cost_usd": 0,
       "qualification_claimed": false
+    },
+    {
+      "created": "2026-12-18T19:58:57.061954+00:00",
+      "name": "clear",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "medium",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Append the task hint once at the final session opening.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Clarify write permissions. Repeat both conditions after clarifying the Files policy. Retain every prior attempt.",
+      "source_revision": "49b3d914c13176be9fcee8089ed62be6792b6947",
+      "runs": [
+        {
+          "id": "resume-authorized-experiments-clear-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/clear-unhinted",
+          "points": 9,
+          "fraction": 0.9,
+          "passed": false,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T19:59:07+00:00",
+              "elapsed_seconds": 21,
+              "turns": 3,
+              "actions": 9
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T19:59:31+00:00",
+              "elapsed_seconds": 39,
+              "turns": 4,
+              "actions": 11
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "resume-authorized-experiments-clear-hinted",
+          "kind": "hinted",
+          "directory": "runs/clear-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T20:00:11+00:00",
+              "elapsed_seconds": 23,
+              "turns": 3,
+              "actions": 9
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T20:00:35+00:00",
+              "elapsed_seconds": 25,
+              "turns": 4,
+              "actions": 14
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": false
     }
   ]
 }
