@@ -11,7 +11,8 @@ line per record as read from the real pages:
 observation), otherwise the collection month counts. This script writes, per record kind in the manifest:
 local_collection (records by source and by month, pages, raw files, bytes, a SHA-256 over the sorted file list
 with sizes, collection dates), local_distributions for the kinds that need them, and leak_scan: every value of a
-kind's `identifying_fields` (values the public pages do not show, often none) searched for in the seed files.
+kind's `identifying_fields` (non-public identifiers, often none) searched for throughout the seed files.
+Declare published business facts in `public_fields` instead. An empty identifying_fields list yields zero terms.
 
     python3 collect_stats.py --app apps/<app> --raw ~/raw/<app> --parsed ~/raw/<app>/parsed.jsonl [--write]
 """
@@ -133,7 +134,7 @@ def main():
     summary = ", ".join(f"{x['kind']} {x['records']:,} records / {x['raw_files']:,} raw files" for x in local)
     print("local collection: " + summary)
     print(f"distributions written for: {', '.join(dists) or 'none needed'}")
-    print(f"leak scan: {len(terms):,} real values searched, {len(hits)} found in the seed")
+    print(f"leak scan: {len(terms):,} non-public values searched, {len(hits)} found in the seed")
     if a.write and not incomplete:
         man["local_collection"] = local
         if dists:
