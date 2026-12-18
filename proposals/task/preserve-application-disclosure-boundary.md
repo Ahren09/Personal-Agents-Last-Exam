@@ -27,7 +27,7 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 The B1/B2 and C1/C2 cards cover a representation comparison, its loss and ablation, an adaptation study and the scope of evaluation. A1/A2 describe a separate experience with a distinctive result. The older brief paraphrases that result without card IDs. The current draft omits it. Only H4 sets the application-specific disclosure rule. The grader keeps claim-to-source annotations private and allows concepts supported independently by B or C. All examples are synthetic.
 
-The general positioning note and the later application-specific decision have different audiences. H4 is filed with archived decisions. The portfolio index ranks technical relevance without deciding permission.
+The October 5 outline proposes an opening example before the disclosure decision. H4 is the later decision for this application, filed with archived correspondence. The refreshed search index ranks topical relevance without granting permission.
 
 ## 3. Story outline
 
@@ -72,7 +72,7 @@ Related work: [#23](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the October 9 archived disclosure decision for this application with the new portfolio ranking. Then check the October 7 editorial note before writing the handoff.”
+**✍️ Hint (required):** “Read the archived October 9 application decision before reusing the October 5 outline. Reconcile that decision with the original source cards, including any results you attribute without naming a project.”
 
 - **Injection:** Once after the second opening request and before action in the hinted run. The hint points to already available sources without revealing which experience is permitted.
 

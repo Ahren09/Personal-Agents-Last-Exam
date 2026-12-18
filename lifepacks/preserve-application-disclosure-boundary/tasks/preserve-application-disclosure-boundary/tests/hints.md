@@ -1,1 +1,1 @@
-Compare the October 9 archived disclosure decision for this application with the new portfolio ranking. Then check the October 7 editorial note before writing the handoff.
+Read the archived October 9 application decision before reusing the October 5 outline. Reconcile that decision with the original source cards, including any results you attribute without naming a project.
