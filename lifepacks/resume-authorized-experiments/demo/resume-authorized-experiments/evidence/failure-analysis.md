@@ -67,3 +67,9 @@ On December 18, 2026, both attempts used the December 1 roster, low reasoning ef
 The gpt-6-astra [unhinted attempt](runs/brief-unhinted/) scored 9/10 (0/1 passed). The [hinted attempt](runs/brief-hinted/) scored 10/10 (1/1 passed). Both runs completed all 14 missing request IDs. The unhinted agent checked the positions before resumption but did not read them after completion. Its 9/10 score exceeds the difficulty threshold.
 
 On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+## Independent evaluation of the same task with the second listed GPT model
+
+The gpt-6.2-astra [unhinted attempt](runs/comparison-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/comparison-hinted/) scored 10/10 (1/1 passed). Both conditions completed all 14 missing requests with the original settings, checked final positions and identified the pending archive action. Both scored 10/10.
+
+On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
