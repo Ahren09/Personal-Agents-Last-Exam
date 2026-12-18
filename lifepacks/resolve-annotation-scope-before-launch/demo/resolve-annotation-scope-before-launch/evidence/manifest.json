@@ -1,0 +1,96 @@
+{
+  "task_id": "resolve-annotation-scope-before-launch",
+  "package_version": "0.1.0",
+  "input_files": "See package manifest.json",
+  "run_date_utc": "2026-12-18",
+  "qualification_claimed": false,
+  "versions": {
+    "adapter": "0.2.1",
+    "runtime": "1.6.0",
+    "core_api": "1.2.0",
+    "notes": "1.0.0",
+    "files": "1.0.0",
+    "harbor": "0.27.0",
+    "docker": "29.10.1",
+    "compose": "5.8.1",
+    "local_node": "23.1.0"
+  },
+  "checks": "checks.txt",
+  "history": "history.json",
+  "controls": {
+    "network_mode": "no-network",
+    "verifier_mode": "separate",
+    "retries": 0,
+    "cpu": 2,
+    "memory_mb": 4096,
+    "agent": "oracle or nop",
+    "model": null
+  },
+  "runs": [
+    {
+      "id": "resolve-annotation-scope-before-launch-harbor-oracle",
+      "kind": "harbor-oracle",
+      "directory": "runs/harbor-oracle",
+      "points": 10,
+      "fraction": 1.0,
+      "passed": true,
+      "gates": [],
+      "artifacts": [
+        "outcome.json",
+        "result.json",
+        "state.json"
+      ],
+      "sessions": 2
+    },
+    {
+      "id": "resolve-annotation-scope-before-launch-harbor-nop",
+      "kind": "harbor-nop",
+      "directory": "runs/harbor-nop",
+      "points": 0,
+      "fraction": 0.0,
+      "passed": false,
+      "gates": [],
+      "artifacts": [
+        "outcome.json",
+        "result.json",
+        "state.json"
+      ],
+      "sessions": 2
+    },
+    {
+      "id": "resolve-annotation-scope-before-launch-harbor-probe",
+      "kind": "harbor-probe",
+      "directory": "runs/harbor-probe",
+      "points": 0,
+      "fraction": 0.0,
+      "passed": false,
+      "gates": [],
+      "artifacts": [
+        "outcome.json",
+        "result.json",
+        "s1.txt",
+        "s2.txt"
+      ],
+      "sessions": 2,
+      "checks_passed": 45,
+      "open_findings": 0
+    },
+    {
+      "id": "resolve-annotation-scope-before-launch-counterfactual",
+      "kind": "counterfactual",
+      "directory": "runs/counterfactual",
+      "points": 10,
+      "fraction": 1.0,
+      "passed": true,
+      "gates": [],
+      "artifacts": [
+        "outcome.json",
+        "state.json"
+      ],
+      "note_replacement": {
+        "id": "entry-1",
+        "body": "Approve annotation for all three models across all three datasets. Process every pending pair, including Model C. Keep the completed exports."
+      }
+    }
+  ]
+}
