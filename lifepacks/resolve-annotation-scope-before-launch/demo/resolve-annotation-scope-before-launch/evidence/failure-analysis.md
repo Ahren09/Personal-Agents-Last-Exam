@@ -24,4 +24,23 @@ for condition in unhinted hinted
 do
   node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
 done
+for condition in unhinted hinted
+do
+  r=$d/runs/astra6-$condition
+  node "$tmp/test_outcomes.cjs" "$r/state.json" "$tmp"
+  cmp "$tmp/outcome.json" "$r/rescore.json"
+done
+patch -d "$tmp" -p1 < "$d/astra6-grader.patch"
+for condition in unhinted hinted
+do
+  r=$d/runs/astra6-$condition
+  node "$tmp/test_outcomes.cjs" "$r/state.json" "$tmp"
+  cmp "$tmp/outcome.json" "$r/outcome.json"
+done
 ```
+
+## Additional independent validation
+
+The gpt-6-astra [unhinted attempt](runs/astra6-unhinted/) scored 0/10 (0/1 passed). The [hinted attempt](runs/astra6-hinted/) scored 7/10 (0/1 passed). The unhinted agent relied on the previous inventory and completed 18 of 24 new records. The hinted agent found the updated input and completed all 24. Both read the original wording as forbidding file delivery, so neither saved the required exports. The verifier also flagged a planned count as completed work. Correcting that check removes the hinted gate violation without changing either score. The revised instructions distinguish read-only Notes from writable Files. These attempts are retained as diagnostics.
+
+On December 18, 2026, both attempts used the December 1 roster, medium reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition appended the fixed task hint to the final opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.

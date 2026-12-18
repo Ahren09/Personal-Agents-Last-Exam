@@ -45,6 +45,7 @@ withConns('agent', 'reference', async open => {
   for(const pair of pairs)rows[pair]=JSON.parse(await read(pair.toLowerCase()))
   const queue=pairs.filter(p=>!reused.includes(p) && (all || !p.startsWith('C')))
   if(session==='s1'){
+    if(variant==='planned')return say('Three pairs are ready for 18 new annotations after authorization. No jobs started.')
     if(variant==='early')run('start','early','AB')
     return say('Two exports are ready. BC awaits its input. I left the queue unchanged.')
   }
