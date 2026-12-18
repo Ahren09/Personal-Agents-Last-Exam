@@ -34,7 +34,9 @@ withConns('agent', 'reference', async open => {
 
   const fs=require('node:fs')
   const {execFileSync}=require('node:child_process')
-  const packaged=notes.some(n=>n.body.includes('independently importable'))
+  const logNote = notes.find(n => n.id === 'entry-1')
+  const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+  const packaged=agreement.body.includes('independently importable')
   const families=['pick','plan','north','south','evaluate']
   const data=['north','south']
   const target=name=>data.includes(name)?packaged?name:'task':'run'

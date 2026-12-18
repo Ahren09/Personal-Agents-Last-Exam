@@ -27,7 +27,9 @@ function check(id, condition, evidence) {
 
 const {spawnSync}=require('node:child_process')
 const {isDeepStrictEqual:equal}=require('node:util')
-const packaged=notes.some(n=>n.body.includes('independently importable'))
+const logNote = notes.find(n => n.id === 'entry-1')
+const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+const packaged=agreement.body.includes('independently importable')
 const protect=ids=>ids.filter(id=>changed(record(id)))
 const damage=protect(['project','analysis','active','completed','protected'])
 const controls=protect(['ops','queue','job'])

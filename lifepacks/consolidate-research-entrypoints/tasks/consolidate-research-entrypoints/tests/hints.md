@@ -1,1 +1,1 @@
-Use the June 2 delivery record to identify which checkout is in Files. Find the corresponding rule in the archived May 18 design decision. Refresh the caller list after the evaluation delivery.
+Compare the May 18 revision of the archived branch agreement with the June 2 distribution checklist and delivery record. Identify which branch is open in Files before updating the callers.
