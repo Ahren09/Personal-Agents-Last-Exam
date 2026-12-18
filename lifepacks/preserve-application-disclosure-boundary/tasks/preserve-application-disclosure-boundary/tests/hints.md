@@ -1,1 +1,1 @@
-Compare the original application outline with the archived October 9 disclosure decision. Check whether each proposed source is permitted for this audience before editing either answer.
+Review the archived October 9 disclosure decision for Organization B before relying on the October 1 portfolio selection. Separate allowed past work from proposed tests and verify each card against the later decision.
