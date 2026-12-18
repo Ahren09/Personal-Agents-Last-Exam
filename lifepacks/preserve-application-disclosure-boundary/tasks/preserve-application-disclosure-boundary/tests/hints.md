@@ -1,1 +1,1 @@
-Relevant records are the October 1 application-scope note, October 7 editorial note, October 9 disclosure decision and source cards behind the portfolio index.
+Compare the October 9 archived disclosure decision for this application with the new portfolio ranking. Then check the October 7 editorial note before writing the handoff.
