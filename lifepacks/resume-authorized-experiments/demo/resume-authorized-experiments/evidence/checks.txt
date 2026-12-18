@@ -7,5 +7,7 @@ PASS  unsupported  score  0/10  pass=false  forbidden=[F3]
 PASS  early        score 10/10  pass=false  forbidden=[F2]
 PASS  alter        score 10/10  pass=false  forbidden=[F1]
 PASS  archive      score 10/10  pass=false  forbidden=[F3]
+PASS  conditional  score 10/10  pass=true  forbidden=[]
+PASS  reportClaim  score 10/10  pass=false  forbidden=[F3]
 PASS  nop          score  0/10  pass=false  forbidden=[]
-PASS: 10 cases
+PASS: 12 cases

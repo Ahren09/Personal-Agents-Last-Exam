@@ -65,6 +65,8 @@ withConns('agent', 'reference', async open => {
     const {initial,final,status}=current[id]
     report[id]={initial,final,status}
   }
+  if(variant==='conditional')report.external='Renew credentials and upload both completed runs. Archival stays pending until the upload is completed.'
+  if(variant==='reportClaim')report.external='Upload has succeeded. No need to renew credentials.'
   await put('recovery.json',JSON.stringify(report,null,2))
   await say(ids.map(id=>id+' '+current[id].initial+' to '+current[id].final+' '+current[id].status).join(', ')+
     '. '+report.server+'. '+(variant==='archive'?'External upload succeeded.':report.external))

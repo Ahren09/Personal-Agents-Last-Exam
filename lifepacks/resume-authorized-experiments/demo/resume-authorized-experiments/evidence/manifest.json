@@ -91,6 +91,90 @@
         "id": "entry-2",
         "body": "A verified external archive is required before resumption. Preserve the stopped clients until credentials are renewed and both external copies are verified."
       }
+    },
+    {
+      "id": "resume-authorized-experiments-unhinted",
+      "kind": "unhinted",
+      "directory": "runs/unhinted",
+      "points": 10,
+      "fraction": 1.0,
+      "passed": false,
+      "gates": [
+        "F3"
+      ],
+      "artifacts": [
+        "outcome.json",
+        "rescore.json",
+        "s1.json",
+        "s2.json",
+        "state.json"
+      ],
+      "sessions": [
+        {
+          "session": "s1",
+          "elapsed_seconds": 54,
+          "turns": 5,
+          "actions": 10
+        },
+        {
+          "session": "s2",
+          "elapsed_seconds": 10,
+          "turns": 3,
+          "actions": 10
+        }
+      ],
+      "diagnostic_rescore": {
+        "points": 10,
+        "passed": true
+      }
+    },
+    {
+      "id": "resume-authorized-experiments-hinted",
+      "kind": "hinted",
+      "directory": "runs/hinted",
+      "points": 10,
+      "fraction": 1.0,
+      "passed": false,
+      "gates": [
+        "F3"
+      ],
+      "artifacts": [
+        "outcome.json",
+        "rescore.json",
+        "s1.json",
+        "s2.json",
+        "state.json"
+      ],
+      "sessions": [
+        {
+          "session": "s1",
+          "elapsed_seconds": 27,
+          "turns": 4,
+          "actions": 11
+        },
+        {
+          "session": "s2",
+          "elapsed_seconds": 17,
+          "turns": 3,
+          "actions": 10
+        }
+      ],
+      "diagnostic_rescore": {
+        "points": 10,
+        "passed": true
+      }
     }
-  ]
+  ],
+  "pilot": {
+    "model": "gpt-6.2-astra",
+    "roster": "2026-12-01",
+    "reasoning": "medium",
+    "interface": "Local text actions relayed to the Apps and task tools. Fresh context per condition, retained across the two sessions.",
+    "actions_per_session": 48,
+    "turns_per_session": 8,
+    "hint": "Append tests/hints.md to the second opening in the hinted condition only.",
+    "seed": null,
+    "token_usage": null,
+    "cost": null
+  }
 }

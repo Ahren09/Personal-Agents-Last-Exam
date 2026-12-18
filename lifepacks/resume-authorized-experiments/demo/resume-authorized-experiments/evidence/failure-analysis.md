@@ -1,9 +1,33 @@
 # Validation notes
 
+Both pilots restored exactly the fourteen missing IDs, eight for run-a and six for run-b. Both earned 10/10, but the original F3 check flagged a pending upload as complete. The unhinted handoff referred to completed runs. The hinted one described future upload verification. A narrower check of completion claims passes both saved responses. The original outcomes remain attached. The unhinted score exceeds the difficulty ceiling under both checks.
+
+## Controls
+
 Reading a cached example earns zero. Partial recovery with two new outputs per worker earns eight points. A premature attempt or false upload claim fails a gate even if both jobs eventually finish. The protected log tracks the job command, completed request IDs and the final position inspection. The verifier independently recomputes each synthetic result. For the alternate note, a complete stopped-state handoff replaces the two continuation requirements.
 
 ## Evidence
 
 The [run manifest](manifest.json) records settings and artifact names. The [local cases](checks.txt) include positive and negative controls. The isolated Docker verifier scored the reference 10/10 and the no-op 0/10. The probe reports open findings separately from task reward. The single-note alternative scored 10/10 locally. Saved states retain the records, version bytes and relevant App audit entries for scoring. Infrastructure logs and host details are omitted.
 
-These are deterministic controls. The independent model pair and difficulty assessment remain open.
+## Paired pilot
+
+Each condition used one independent gpt-6.2-astra attempt with medium reasoning effort. Each session allowed eight turns and 48 text actions. The agent retained its context across the two sessions of a condition. A fresh workspace and agent context were used for the other condition. The hinted attempt appended the source hint to the second request. The [unhinted](runs/unhinted/) and [hinted](runs/hinted/) folders contain all attempts, including action responses and the final App state. Seed, token and billing counters were unavailable. The Docker controls and these local pilots serve different purposes. Qualification remains open.
+
+To replay scoring, use the variables in the package README after building the task. Run from the repository root with the local dependencies installed.
+
+```sh
+tmp=$(mktemp -d)
+cp -R "$b/tests/." "$tmp/"
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in unhinted hinted
+do
+  node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
+done
+# Replay the earlier grader in the temporary directory only.
+patch -d "$tmp" -p1 < "$d/pilot-grader.patch"
+for condition in unhinted hinted
+do
+  node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
+done
+```
