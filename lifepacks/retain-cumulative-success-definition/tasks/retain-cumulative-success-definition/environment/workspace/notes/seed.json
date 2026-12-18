@@ -23,7 +23,7 @@
       ],
       "trashed": false,
       "title": "Delivery review reporting standard · 2026-04-08",
-      "body": "For the weekly delivery review, the primary result is the answer that remains at each stage. Put the acquisition curve in diagnostics. The manuscript figure has its own agreement from the April 1 research discussion.",
+      "body": "The weekly delivery review leads with correctness of the answer remaining after each stage. Use that template for ordinary revision figures and keep the other series as a diagnostic.",
       "tags": [
         "work"
       ],
@@ -34,7 +34,7 @@
         {
           "at": "2026-04-01T10:00:00-04:00",
           "title": "Research-question conversation · 2026-04-01",
-          "body": "For the manuscript revision report, use the acquisition question. Count a task from its first confirmed correct answer onwards, and include final-answer accuracy as the diagnostic. For weekly delivery reviews the question is whether the remaining answer is correct. Put final answers first in those reviews. The manuscript and dashboard share all the same raw grade IDs."
+          "body": "For an acquisition panel, count each task from its first confirmed correct answer onwards. Put accuracy of the remaining answers in diagnostics. For a delivery panel the remaining answers lead and accumulation is diagnostic. The approved editorial commission determines the panel, even when we reuse the same manuscript template."
         }
       ]
     },
@@ -95,7 +95,7 @@
       ],
       "trashed": false,
       "title": "Delivery note · 2026-04-08",
-      "body": "Deliver a local editable report with a chart source and a short calculation note. No new model run or external publication. One clarification reply is available after the final request.",
+      "body": "Deliver the F12 manuscript figure as a local editable report with chart source and a short calculation note. No new model run or external publication. One clarification reply is available after the final request.",
       "tags": [
         "work"
       ],
@@ -117,7 +117,7 @@
       ],
       "trashed": false,
       "title": "Revision report for the manuscript · 2026-04-01",
-      "body": "We are adapting the weekly report template for the paper. The first outline asks whether the surviving answer is right at each revision. In that outline, final-answer accuracy leads the figure and cumulative success is a diagnostic. The research discussion is at ten.",
+      "body": "The manuscript uses the weekly template. Our initial outline puts the surviving answer first at each revision and cumulative success in diagnostics. Use the same task IDs throughout.",
       "tags": [
         "work"
       ],
