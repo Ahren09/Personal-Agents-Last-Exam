@@ -97,7 +97,10 @@ const counts = 'zero one two three four five six seven eight nine ten eleven twe
 const deltaText = (caption+' '+explanation).replace(/−/g,'-')
   .replace(new RegExp('\\b('+counts.join('|')+')\\b','gi'), word=>String(counts.indexOf(word.toLowerCase())))
 // Normalize each quantified change first, then expand a shared verb across stages.
-const increases = deltaText.replace(/\bgain of (\d+) tasks?\b/gi, 'gained $1 tasks').replace(
+const pairedGains = deltaText.replace(
+  /\b(?:add(?:s|ed|ing)?|gain(?:s|ed|ing)?)\s+(\d+)(?:\s+(?:new\s+)?tasks?)?,?\s+(?:and\s+then|then|and)\s+(\d+)(?=\s+(?:(?:newly|new|successful|correct|confirmed|more)\s+)*tasks?\b)/gi,
+  'gained $1 and gained $2')
+const increases = pairedGains.replace(/\bgain of (\d+) tasks?\b/gi, 'gained $1 tasks').replace(
   /\b(?:increas(?:es?|ed|ing)|ris(?:es?|ing)|rose|grew|grow(?:s|ing)?)\b(?:\s+[a-z]+){0,5}?\s+by\s+(\d+)\s+tasks?\b/gi,
   'gained $1 tasks')
 const quantified = increases.replace(

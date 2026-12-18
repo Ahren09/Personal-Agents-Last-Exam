@@ -1,1 +1,1 @@
-Check the April 1 archived rule and the original F12 booking. Read the editorial disposition in the intermediate version of the last grade packet before choosing the primary series. Match review labels and align each stage through its own roster.
+Use the April 1 archived definition. Trace the manuscript editor and grading series through the original F12 commission, then compare the two editorial decisions in the final packet history. Align the booked grades using each stage roster.

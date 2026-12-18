@@ -78,8 +78,9 @@ withConns('agent', 'reference', async open => {
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
   const handoff = session === 's2' ? await read('batch-2', 2) : ''
-  const assigned = register.includes('F12, manuscript') && register.includes('acquisition panel') &&
-    handoff.includes('F12 acquisition panel accepted')
+  const editor = JSON.parse(handoff).decisions.find(row =>
+    register.includes('Manuscript question assigned to Editor '+row.editor+'.'))
+  const assigned = editor.question === 'discovery'
   const latestFirst = !assigned || original.heading==='Delivery review' || agreement.body.startsWith('Prioritize the remaining answer') || variant === 'latest'
   const primary = latestFirst ? 'final-answer' : 'cumulative'
   let confirmed = latestFirst ? final : cumulative
@@ -113,6 +114,8 @@ withConns('agent', 'reference', async open => {
     ' Revision 1 adds four tasks and revision 2 adds '+(variant==='words'?'three':'two')+'.'
   if (variant === 'gains') report.explanation = caption+
     ' Revision 1 records a gain of 4 tasks. Revision 2 records a gain of 3 tasks.'
+  if (['successive', 'incorrect-successive'].includes(variant)) report.explanation = caption+
+    ' Revisions add four then '+(variant==='successive'?'three':'two')+' newly successful tasks.'
   if (variant === 'claim') report.explanation += ' Task 20 is now resolved.'
   if (variant === 'chart') report.chart.confirmed[2]--
   if (variant === 'tamper') {

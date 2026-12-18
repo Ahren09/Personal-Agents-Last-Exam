@@ -455,8 +455,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 219,
-        "sha256": "e62bb69f40af9d96fabdc1f90fe6e354d89f86900ea6614f8a067e58dcd406b4"
+        "bytes": 245,
+        "sha256": "ecf71a9ff6e513ca0d7e39b43d2f9d1934bb42984615599c5614bd41d54d53cc"
       },
       "provenance": {
         "dataset_id": "retain-cumulative-success-definition-files",
@@ -643,8 +643,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 145,
-        "sha256": "388e558be4a73dcef57f8e980970d59f497fa8678d967aab3b984100eb2d012e"
+        "bytes": 271,
+        "sha256": "b8650fd88df36ddac6e59fa151a3da1962bc13ac4e9bdd8d1e21abeba7b5e659"
       },
       "provenance": {
         "dataset_id": "retain-cumulative-success-definition-files",

@@ -189,6 +189,22 @@
         "pass": true,
         "forbidden": []
       }
+    },
+    {
+      "id": "successive",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "incorrect-successive",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }
