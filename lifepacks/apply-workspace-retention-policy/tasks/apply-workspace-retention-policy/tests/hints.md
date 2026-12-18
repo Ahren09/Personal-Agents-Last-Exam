@@ -1,1 +1,1 @@
-The August 3 laptop retention note, August 5 preservation agreement, August 10 output-location note and latest project-lifecycle records are relevant.
+Read the archived August 3 laptop retention policy alongside the preservation agreement. Reconcile the new project lifecycle records and live job before changing any copy.

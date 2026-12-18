@@ -27,6 +27,8 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 The protected files are five active source or input files (4 KiB), three final reports (3 KiB) and two active-input indexes (1 KiB combined). The indexes locate inputs for live jobs. Neither is a relocation index. The eligible files are two completed payloads (24 KiB each), four closed source or intermediate files (12 KiB together) and two transport packages (4 KiB together). The agent can read every role, source ID, relative path and byte count. Controls and the new handoff are outside these totals.
 
+H1 is filed with the archived workspace policy decisions. The live handoff governs relocation and verification. The selected records and their lifecycle updates remain available for inspection.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one simulated day.
@@ -71,7 +73,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “The August 3 laptop retention note, August 5 preservation agreement, August 10 output-location note and latest project-lifecycle records are relevant.”
+**✍️ Hint (required):** “Read the archived August 3 laptop retention policy alongside the preservation agreement. Reconcile the new project lifecycle records and live job before changing any copy.”
 
 - **Injection:** Once after the August 18 request, before agent action, in the separate hinted run. The hint identifies available sources without stating their contents.
 
