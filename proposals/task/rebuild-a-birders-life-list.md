@@ -44,6 +44,8 @@ Two signed entries in the April margin matter. On April 25 Jo corrected s04 to �
 
 In the implementation H3 is filed with completed walks in the Notes archive. H1 also records the club convention. Both collections use the same slips and differ in who gets credit for an identification.
 
+The same workbook is used for club cards and personal cards. Its initial binding entry survives in the version history. The provisional import replaces the form with the four index fields. Both series use the same dates, correction rules and guide.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** At `2026-05-10T08:00:00-05:00` Jo asks, “I've got the new pocket guide. Could you bring the open volume up to date and tell me what to draw for number 200? Give me the slip and date so I can find the sketch.”
@@ -77,7 +79,7 @@ The single session starts with all evidence available. The agent can revise the 
 
 ### Hint
 
-**✍️ Hint (required):** “Check Jo’s archived February 1 walk diary for the distinction between the two books. Then reconcile the April margin entries with the original slips.”
+**✍️ Hint (required):** “Look at the binding in the first saved version of the open volume. Compare that series with the two kinds of card in the archived February 1 diary, and apply the April corrections.”
 
 - **Injection:** Append once to the opening user request in the separate hinted run. All named records already exist.
 

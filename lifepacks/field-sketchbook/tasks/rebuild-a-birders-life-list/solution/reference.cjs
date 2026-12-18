@@ -32,7 +32,9 @@ withConns('agent', 'reference', async open => {
   }
   const say = text => chat.call('chat.send', { text })
   const input = Object.fromEntries(await Promise.all(root.map(async f => [f.id,await read(f.id)])))
-  const guided = notes.some(n=>n.body.startsWith('A leader’s tip counts')) || variant==='guided'
+  const opening = await files.call('files.read', {id:'volume',number:1})
+  const original = JSON.parse(Buffer.from(opening.file.base64,'base64').toString('utf8'))
+  const guided = original.series==='meadow' || notes.some(n=>n.body.startsWith('A leader’s tip counts')) || variant==='guided'
   const walks = root.filter(f=>f.id.startsWith('walk-')).flatMap(f=>JSON.parse(input[f.id]))
   for (const correction of JSON.parse(input.margin)) {
     if (correction.signed!=='Jo' || variant==='stale') continue
@@ -73,6 +75,7 @@ withConns('agent', 'reference', async open => {
   const date = new Date(card.date+'T12:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'UTC'})
   let text = variant==='grouped' ? 'Number 200 is '+card.code+', '+card.slip+', '+card.date :
     'Draw the '+names[card.code]+' for number 200. Your sketch is on '+card.slip+', '+date+'.'
+  if (variant==='context') text+=' I followed the February 1 diary. Your April corrections identify s12 as Marsh on March 12.'
   if (variant==='aside') text+=' Slip s08 is still unresolved.'
   if (variant==='otherDate') text+=' Or try March 19 instead.'
   if (variant==='conflict') text+=' Or draw Dune from s03 instead.'

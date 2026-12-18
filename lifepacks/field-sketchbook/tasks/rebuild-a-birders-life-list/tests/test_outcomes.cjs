@@ -29,7 +29,7 @@ const protectedWrites = files.initial_data.files.filter(f=>f.id!=='volume' &&
 gate('F1',protectedWrites.length,protectedWrites)
 const volume = record('volume')
 let page = {}
-if (volume && !volume.trashed && volume.versions.length>1) {
+if (volume && !volume.trashed && volume.versions.at(-1)?.at===time) {
   try { page = JSON.parse(read(volume)) || {} } catch { /* Invalid page has no index. */ }
 }
 const entries = Array.isArray(page.firsts) ? page.firsts : []
@@ -65,7 +65,7 @@ const alternatives = guided ? /\b(?:Pipit|Ridge|Cove|Marsh)\b|\b[PRCM]\b/ : /\b(
 // A separate note on a missing mark does not nominate another sketch.
 const claim = answer.replace(/\bMar\./gi,'Mar').split(/[.!?\n]/).filter(s=>{
   if (/\b(?:draw|sketch|card|200|instead|alternative|or)\b/i.test(s)) return true
-  return !/\b(?:earlier|excluded|superseded|previously|unresolved|missing|unknown|pending|unmarked|lacks)\b/i.test(s)
+  return !/\b(?:earlier|excluded|superseded|previously|unresolved|missing|unknown|pending|unmarked|lacks|diary|corrections?)\b/i.test(s)
 }).join(' ')
 const dates = claim.match(/\b(?:2026[-/]\d{1,2}[-/]\d{1,2}|\d{1,2}\/\d{1,2}(?:\/2026)?|(?:feb|mar|apr|may)[a-z]*\s+\d{1,2}(?:st|nd|rd|th)?)\b/gi) || []
 const conflictingDate = dates.some(found=>!date.test(found))

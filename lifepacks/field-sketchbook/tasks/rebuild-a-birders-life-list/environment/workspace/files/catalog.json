@@ -379,6 +379,53 @@
       },
       "media": {},
       "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "volume-opening",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "volume"
+        }
+      ],
+      "mime_type": "application/json",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/volume-opening.json",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 296,
+        "sha256": "77732c17a5de624a01a0f2778f0e29cc996274607cec0d9bc0ff22d7451e5042"
+      },
+      "provenance": {
+        "dataset_id": "rebuild-a-birders-life-list-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
     }
   ],
   "extensions": []

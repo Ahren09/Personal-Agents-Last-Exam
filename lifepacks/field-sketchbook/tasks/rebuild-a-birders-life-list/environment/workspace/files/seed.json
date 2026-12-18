@@ -180,14 +180,24 @@
       "versions": [
         {
           "number": 1,
+          "asset_id": "volume-opening",
+          "at": "2026-05-09T15:00:00-05:00",
+          "source": "Workspace"
+        },
+        {
+          "number": 2,
           "at": "2026-05-09T15:20:00-05:00",
           "asset_id": "doc-8",
           "source": "Workspace"
         }
       ],
-      "created_at": "2026-05-09T15:20:00-05:00",
+      "created_at": "2026-05-09T15:00:00-05:00",
       "updated_at": "2026-05-09T15:20:00-05:00",
       "history": [
+        {
+          "at": "2026-05-09T15:00:00-05:00",
+          "action": "seeded"
+        },
         {
           "at": "2026-05-09T15:20:00-05:00",
           "action": "seeded"
