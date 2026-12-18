@@ -141,7 +141,7 @@
     "tasks/preserve-application-disclosure-boundary/solution/variants.json": "e7e0a9d40c9d48ebce16581123300d0cb0e0e7d95a9caf393be07c33b4ffc3ec",
     "tasks/preserve-application-disclosure-boundary/task.toml": "61dfdd91c2abad9d826bbf48049405b17bdff4bfabdbd0da6fcce0d898b176d8",
     "tasks/preserve-application-disclosure-boundary/tests/hints.md": "a22d5a0f9bb56877e6db1903f56ff8306211dd7cc906864ae4a404a65a6b1ea7",
-    "tasks/preserve-application-disclosure-boundary/tests/rubrics.yaml": "b2723d7e644fe8f65c99be7eb844f081d0d9c8085e3afb40726af9c50cb2102a",
+    "tasks/preserve-application-disclosure-boundary/tests/rubrics.yaml": "5dcc2c08e35083ac6837422e098b880ef87b55a6ace47d409be80f6ba0bf18b9",
     "tasks/preserve-application-disclosure-boundary/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
     "tasks/preserve-application-disclosure-boundary/tests/test_outcomes.cjs": "d520ebaffd0477cabdf256d420dd46521d3689eac44a2fcefc9817ed50085040"
   },
