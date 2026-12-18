@@ -1,0 +1,3 @@
+Equipment desk
+L15 | field survey | Kestrel
+Offline kit issued for the next survey. Connectivity at the collection site is intermittent.

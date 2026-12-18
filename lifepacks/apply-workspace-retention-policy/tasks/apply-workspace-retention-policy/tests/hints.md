@@ -1,1 +1,1 @@
-Check the August 3 revision of the archived laptop handoff. Compare the two named projects with the scope of the next survey and refresh their lifecycle records before deciding what moves.
+Find the signed custody entry for both projects in the versions of Custody.txt. Apply the August 3 revision of the archived retention policy and refresh file roles and job status before cleanup.

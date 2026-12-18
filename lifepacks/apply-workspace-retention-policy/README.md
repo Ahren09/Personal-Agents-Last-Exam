@@ -4,6 +4,8 @@ The final handoff must reflect the six late arrivals and the expired archive aut
 
 The workspace, people and records are synthetic. See [history](demo/apply-workspace-retention-policy/evidence/history.json) for the local dates before the first request. The count excludes the rollout and scheduled deliveries. [Validation notes](demo/apply-workspace-retention-policy/evidence/failure-analysis.md) describe what the controls and any pilot runs measure.
 
+H1 links retention to the project phase. The signed equipment record covers both projects and their later preparation outputs. H2 governs verification before removal. Both versions of `Custody.txt` are available through Files.
+
 ## Reproduce from the repository root
 
 

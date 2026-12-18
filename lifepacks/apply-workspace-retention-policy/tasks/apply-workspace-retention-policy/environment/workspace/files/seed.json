@@ -782,6 +782,40 @@
           "action": "seeded"
         }
       ]
+    },
+    {
+      "id": "custody",
+      "account_id": "files-a",
+      "created_at": "2026-08-14T09:00:00-04:00",
+      "updated_at": "2026-08-14T17:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-14T09:00:00-04:00",
+          "action": "seeded"
+        },
+        {
+          "at": "2026-08-14T17:00:00-04:00",
+          "action": "scenario_update"
+        }
+      ],
+      "trashed": false,
+      "name": "Custody.txt",
+      "parent_id": null,
+      "kind": "file",
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "custody-1",
+          "at": "2026-08-14T09:00:00-04:00",
+          "source": "Workspace"
+        },
+        {
+          "number": 2,
+          "asset_id": "custody-2",
+          "at": "2026-08-14T17:00:00-04:00",
+          "source": "Workspace"
+        }
+      ]
     }
   ]
 }

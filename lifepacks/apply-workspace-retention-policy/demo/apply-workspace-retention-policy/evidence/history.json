@@ -51,7 +51,8 @@
       "files/job",
       "files/archive",
       "files/live",
-      "files/inactive"
+      "files/inactive",
+      "files/custody"
     ]
   }
 }

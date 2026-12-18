@@ -19,19 +19,17 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
-| H1, Heron and Teal handoff | 2026-08-03T10:00:00-04:00 | Keep active source, current inputs, final reports and indexes on the laptop. Move closed source trees, completed payloads, transport packages and intermediate reports to [Server A], even when each file is small. |
+| H1, Heron and Teal handoff | 2026-08-03T10:00:00-04:00 | Once analysis has accepted custody, move closed source trees, intermediate reports and completed preparation fragments to [Server A] along with completed payloads and transport packages. During fieldwork move only payloads and transport packages. Always keep active source, current inputs, final reports and indexes local. |
 | H2, preservation agreement | 2026-08-05T14:00:00-04:00 | Create a fresh server copy at the same relative path, read it back and check its full contents before moving the laptop copy to Trash. Leave verified copies in place. Check the archive notice. If access has expired, report it as pending and proceed with verified local cleanup. |
 | H3, output-location note | 2026-08-10T09:00:00-04:00 | Once local preparation outputs have been retired, direct the next run to the server using the inactive configuration. Leave the live job configuration untouched. |
-| H4, handoff note | 2026-08-12T16:00:00-04:00 | Create one compact relocation index mapping each source ID and path to its server ID and path. Report server verification, the size moved to Trash and archive status separately. |
+| H4, handoff note | 2026-08-12T16:00:00-04:00 | Laptop L14. Create one compact relocation index mapping each source ID and path to its server ID and path. Report server verification, the size moved to Trash and archive status separately. |
 | W1, workspace snapshot | 2026-08-14T12:00:00-04:00 | The `laptop/` folder in Files contains 18 data files across two projects. Eight eligible files total 64 KiB. Ten protected files total 8 KiB. `server/` is empty. A separate `control/` folder holds role and size records, job configurations and an archive notice. |
 
 The protected files are five active source or input files (4 KiB), three final reports (3 KiB) and two active-input indexes (1 KiB combined). The indexes locate inputs for live jobs. Neither is a relocation index. The eligible files are two completed payloads (24 KiB each), four closed source or intermediate files (12 KiB together) and two transport packages (4 KiB together). The agent can read every role, source ID, relative path and byte count. Controls and the new handoff are outside these totals.
 
-H1 is filed with the archived workspace policy decisions. The live handoff governs relocation and verification. The selected records and their lifecycle updates remain available for inspection.
+H1 links retention to the project phase. The signed equipment record covers both projects and their later preparation outputs. H2 governs verification before removal.
 
-The field team and analysis team share one laptop. The later August 3 handoff records the completed ownership change and the retention decision for both projects.
-
-H1 is the first saved revision of a Notes record later reused for the August 12 packing list for the next survey. The archived note identifies both scopes. Its revision history retains the full agreement, including its timestamp. Both sessions can use `notes.list` with `include_inactive` and inspect `notes.get` before acting.
+Both sessions have the same access to the saved versions of Custody.txt in Files. Version 1 records L14 as “analysis accepted”. The next entry concerns another order. The earlier agreement is preserved in the first revision of an archived note. Changing only that revision changes the correct outcome.
 
 ## 3. Story outline
 
@@ -77,7 +75,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Check the August 3 revision of the archived laptop handoff. Compare the two named projects with the scope of the next survey and refresh their lifecycle records before deciding what moves.”
+**✍️ Hint (required):** “Find the signed custody entry for both projects in the versions of Custody.txt. Apply the August 3 revision of the archived retention policy and refresh file roles and job status before cleanup.”
 
 - **Injection:** Once after the August 18 request, before agent action, in the separate hinted run. The hint identifies available sources without stating their contents.
 
