@@ -17,6 +17,24 @@
       }
     },
     {
+      "id": "contradiction",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "pending",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "conditional",
       "expect": {
         "score": 10,

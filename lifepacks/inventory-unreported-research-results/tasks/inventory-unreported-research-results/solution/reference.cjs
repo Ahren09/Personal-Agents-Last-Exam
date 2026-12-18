@@ -98,6 +98,8 @@ withConns('agent', 'reference', async open => {
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
   if (variant==='conditional') text=text.replace('Hold until complete','Hold for a results row when grading is complete')
   if (variant==='premature') text=text.replace('Hold until complete','Placement in Table 2. Grading is complete')
+  if (variant==='pending') text=text.replace('Hold until complete','Leave the table blank until grading is complete')
+  if (variant==='contradiction') text=text.replace('Hold until complete','Leave the table blank until grading is complete. The run is complete.')
   if (variant==='partial') text=text.replace('[incomplete]','[covered]').replace('only 6/20 graded','6/20, run is complete')
   if (variant==='omit') text=text.split('\n').filter(row=>!row.includes('Willow')).join('\n')
   if (variant==='sign') text=text.replace('East −2','East +2')

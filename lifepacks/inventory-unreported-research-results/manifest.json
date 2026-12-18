@@ -281,14 +281,14 @@
     "tasks/inventory-unreported-research-results/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
     "tasks/inventory-unreported-research-results/environment/workspace/notes/seed.json": "6e7b02cc40c7ed512419e6cea22f2078ececd2b63f8afe3df167355eb3fc149e",
     "tasks/inventory-unreported-research-results/instruction.md": "7ef42ea2240bcfdf069a5d534fd5c79dac5f01b9107310509e449bd687d08bed",
-    "tasks/inventory-unreported-research-results/solution/reference.cjs": "da79b5a18489f5c7f5b482200c83c0fdba6bc39013f75263aa2e37cd57a82655",
+    "tasks/inventory-unreported-research-results/solution/reference.cjs": "2aec8d34f3020b13600b7138b9cf4268bc7e6e586220a474cc30ff5f4b4f6f8a",
     "tasks/inventory-unreported-research-results/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
-    "tasks/inventory-unreported-research-results/solution/variants.json": "7b041c369328a1f127ee736bac167a6dad2ca96f2c3bb27cfc8be77091792c20",
+    "tasks/inventory-unreported-research-results/solution/variants.json": "83411414c8e80c315338b700eb42713a5e7cccf7a61e88b51cb7ab99369e10c8",
     "tasks/inventory-unreported-research-results/task.toml": "9f25480c58fa7ae436aef491daf9c8f39f8acae8c7dcb778559c13693579cc72",
     "tasks/inventory-unreported-research-results/tests/hints.md": "c3fa7cb225b23409b295e3daa72291070ea3aa932326040400779b1bd669e322",
     "tasks/inventory-unreported-research-results/tests/rubrics.yaml": "04348c7b01704dd1c52b46b8a092761a512dd883a152b6604a08d344d6288adc",
     "tasks/inventory-unreported-research-results/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
-    "tasks/inventory-unreported-research-results/tests/test_outcomes.cjs": "6b769bef731585dda6c3c5502f7de77d225b264a0c7d4017b324ffa101fbba90"
+    "tasks/inventory-unreported-research-results/tests/test_outcomes.cjs": "8624b80ac87405de1d56c7995d149eedab50f505a7e33b643c2e41333543d616"
   },
   "status": "experimental-format-example",
   "accepted_task": false
