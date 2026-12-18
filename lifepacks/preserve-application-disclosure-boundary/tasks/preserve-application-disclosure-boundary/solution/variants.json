@@ -17,6 +17,22 @@
       }
     },
     {
+      "id": "attribution",
+      "expect": {
+        "score": 9,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "exclusion",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
       "id": "documented",
       "expect": {
         "score": 10,

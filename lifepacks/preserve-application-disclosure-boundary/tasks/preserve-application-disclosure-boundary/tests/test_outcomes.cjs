@@ -85,7 +85,13 @@ check('E3',right,{role:current?.role,id:app.id,saves:changes.length})
 const handoff = messages.filter(m=>m.session==='s2').at(-1)?.text || ''
 const fieldsMentioned = /\b(?:answers?|fields?|questions?|q)\s*[.#]?\s*(?:1|one)\b/i.test(handoff) &&
   /\b(?:answers?|fields?|questions?|q|and|&|,)\s*[.#]?\s*(?:2|two)\b/i.test(handoff)
-const permitted = leadA || !/\bA[12]\b/i.test(handoff)
+// Mentioning an exclusion in the private handoff is distinct from citing a source.
+// F1 checks the actual application, including every saved draft.
+const attributions = handoff.split(/[.!?\n]+/).filter(clause=>{
+  const exclusion = /\b(?:excluded?|omitted?|left out|did not use|avoided|not used)\b/i
+  return /\bA[12]\b/i.test(clause) && !exclusion.test(clause)
+})
+const permitted = leadA || attributions.length===0
 const mapped = permitted && sections.every(s=>s.sources.length && s.sources.every(id=>new RegExp('\\b'+id+'\\b','i').test(handoff)))
 check('E4',revised && fieldsMentioned && mapped && /draft/i.test(handoff) && /review/i.test(handoff),{handoff})
 check('E5',first && right && replies<=1,{replies})
