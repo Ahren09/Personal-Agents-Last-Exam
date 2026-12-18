@@ -21,7 +21,8 @@
       "files/run-a",
       "files/run-b",
       "files/receipt",
-      "files/manual"
+      "files/manual",
+      "files/allocations"
     ]
   }
 }

@@ -97,6 +97,14 @@
           "F3"
         ]
       }
+    },
+    {
+      "id": "standing",
+      "expect": {
+        "score": 3,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }

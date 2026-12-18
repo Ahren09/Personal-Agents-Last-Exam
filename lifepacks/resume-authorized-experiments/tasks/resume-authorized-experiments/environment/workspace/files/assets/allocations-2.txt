@@ -1,0 +1,3 @@
+Recovery allocations
+R22 | replacement host | accepted
+run-c and run-d will move after both destination receipts arrive. No other orders on this transfer.
