@@ -88,7 +88,7 @@ const meaning = current ? /(?:latest|last|final)[ -](?:answer|grade|response)/i 
   /(?:retain|keep|remain|stay|carry|carrie|preserv|persist|ever\b|at least one\b|once\b|any (?:earlier|prior|stage|round)|at least once|first (?:success|correct)|union|by (?:each|that) (?:stage|round))/i
 // Accept signed counts and verbal changes. Do not mistake task ID ranges for gains.
 const deltaText = (caption+' '+explanation).replace(/−/g,'-')
-const deltas = [...deltaText.matchAll(/(?<![\w.])([+-])\s*(\d+)(?![\d%]|\.\d)|\b(added|gained|lost|dropped by|increased by|decreased by)\s+(\d+)(?![\d%]|\.\d)|(?<![\d.])\b(?:0|unchanged|flat|no change)\b/gi)]
+const deltas = [...deltaText.matchAll(/(?<![\w.])([+-])\s*(\d+)(?![\d%]|\.\d)|\b(adds?|added|gains?|gained|lost|dropped by|increased by|decreased by)\s+(\d+)(?![\d%]|\.\d)|(?<![\d.])\b(?:0|unchanged|flat|no change)\b/gi)]
   .map(([,sign,value,verb,count]) => {
     if (sign) return Number(sign+value)
     if (verb) return /lost|dropped|decreased/i.test(verb) ? -Number(count) : Number(count)

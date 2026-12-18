@@ -29,11 +29,20 @@ The pilot exposed no shell or network action. A broader adapter would need separ
 
 ## Replay the scores
 
-Use the variables from the [package instructions](../../../README.md). The patch restores the pilot grader in a scratch copy. The submitted grader stays unchanged.
+Use the variables from the [package instructions](../../../README.md). The patches restore the graders used in the two batches in a scratch copy. The submitted grader stays unchanged.
 
 ```sh
 scratch=$(mktemp -d)
 cp -R "$b/tests" "$scratch/original"
+patch -d "$scratch/original" -p1 < "$d/astra6-grader.patch"
+for k in unhinted hinted
+do
+  r=$d/runs/astra6-$k
+  node "$scratch/original/test_outcomes.cjs" "$r/state.json" "$scratch"
+  cmp "$scratch/outcome.json" "$r/outcome.json"
+  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$scratch"
+  cmp "$scratch/outcome.json" "$r/rescore.json"
+done
 patch -d "$scratch/original" -p1 < "$d/pilot-grader.patch"
 for k in unhinted hinted
 do
@@ -44,3 +53,9 @@ do
   cmp "$scratch/outcome.json" "$r/outcome.json"
 done
 ```
+
+## Additional independent validation
+
+The gpt-6-astra [unhinted attempt](runs/astra6-unhinted/) scored 8/10 (0/1 passed). The [hinted attempt](runs/astra6-hinted/) scored 8/10 (0/1 passed). Both reports gave the correct cumulative counts of 8, 12 and 15 and the separate final-answer diagnostic of 8, 6 and 6. Both described each gain using “adds”, which the verifier missed. Accepting that verb gives 10/10 on both saved outputs. These are diagnostic rescores. Both original unhinted results already exceeded the difficulty ceiling.
+
+On December 18, 2026, both attempts used the December 1 roster, medium reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition appended the fixed task hint to the final opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
