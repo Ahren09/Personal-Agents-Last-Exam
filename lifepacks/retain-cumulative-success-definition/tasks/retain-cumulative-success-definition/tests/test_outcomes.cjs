@@ -67,7 +67,9 @@ for (const {grades} of raw) {
   retained.push(histories.filter(h=>h.includes(1)).length)
   retainedUpper.push(histories.filter(h=>h.includes(1) || h.includes(null)).length)
 }
-const current = notes.some(n=>n.body.startsWith('Prioritize the remaining answer'))
+const logNote = notes.find(n => n.id === 'entry-1')
+const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+const current = agreement.body.startsWith('Prioritize the remaining answer')
 const metric = current ? 'final-answer' : 'cumulative'
 const primary = current ? latest : retained
 const upper = current ? latestUpper : retainedUpper

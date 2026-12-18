@@ -65,7 +65,9 @@ withConns('agent', 'reference', async open => {
   const pending = ids.filter(id => grades.at(-1).get(id) === null)
   const opening = await files.call('files.read', {id:'report',number:1})
   const original = JSON.parse(Buffer.from(opening.file.base64,'base64').toString('utf8'))
-  const latestFirst = original.heading==='Delivery review' || notes.some(n=>n.body.startsWith('Prioritize the remaining answer')) || variant === 'latest'
+  const logNote = notes.find(n => n.id === 'entry-1')
+  const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
+  const latestFirst = original.heading==='Delivery review' || agreement.body.startsWith('Prioritize the remaining answer') || variant === 'latest'
   const primary = latestFirst ? 'final-answer' : 'cumulative'
   let confirmed = latestFirst ? final : cumulative
   let upper = latestFirst ? final.map(n => n + pending.length) : rows.map(r=>r[1])

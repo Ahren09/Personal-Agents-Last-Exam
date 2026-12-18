@@ -29,6 +29,8 @@ The manuscript revision report and the weekly delivery view share a template. Th
 
 The outline and the subsequent meeting concern the same revision figure. The report audience determines whether the meeting or the usual delivery convention governs the primary curve.
 
+H1 is the first saved revision of a Notes record later reused for the April 8 reporting standard for weekly reviews. The archived note identifies both scopes. Its revision history retains the full agreement, including its timestamp. Both sessions can use `notes.list` with `include_inactive` and inspect `notes.get` before acting.
+
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one simulated day.
@@ -71,7 +73,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Compare the dated agenda and the archived April 1 meeting decision about the paper. Check the report audience in Files and trace each task ID across stages, including unresolved grades.”
+**✍️ Hint (required):** “Look up the April 1 revision in the archived research discussion. Identify the audience from the original report in Files, then align the grade exports by task ID.”
 
 - **Injection:** Once after the second opening request, before action in a separate hinted run. The hint points only to already available records.
 

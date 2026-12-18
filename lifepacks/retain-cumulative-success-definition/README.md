@@ -37,3 +37,7 @@ harbor run -p "$b-probe" -a oracle -n 1 -r 0
 ```
 
 The expected final rewards are 1 for the reference and 0 for the no-op. For the probe, check both `steps/*/agent/oracle.txt` files for zero open findings. See the [container results](demo/retain-cumulative-success-definition/evidence/failure-analysis.md#docker-checks) and [run manifest](demo/retain-cumulative-success-definition/evidence/manifest.json).
+
+## Earlier agreement
+
+The dated agreement is the first revision of a note later reused for a different deliverable. The current note identifies the earlier decision and the other scope. Both the current text and the saved revision are available in Notes. The one-note alternative changes only that earlier text.

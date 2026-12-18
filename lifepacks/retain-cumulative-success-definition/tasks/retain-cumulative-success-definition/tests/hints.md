@@ -1,1 +1,1 @@
-Compare the dated agenda and the archived April 1 meeting decision about the paper. Check the report audience in Files and trace each task ID across stages, including unresolved grades.
+Look up the April 1 revision in the archived research discussion. Identify the audience from the original report in Files, then align the grade exports by task ID.

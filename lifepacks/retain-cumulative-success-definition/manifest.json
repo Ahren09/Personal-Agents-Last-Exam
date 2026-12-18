@@ -83,7 +83,7 @@
   ],
   "artifacts": [],
   "files": {
-    "README.md": "38024e03dcd956255bece9ff69a919b60b2ef60b562e4c464a42631e760fd22f",
+    "README.md": "4d2a237ee61744764ba4fcd90fbd7a56c7f9b1c70ba4fc37b0990799fc2d58ff",
     "demo/retain-cumulative-success-definition/evidence/astra6-grader.patch": "8508b92c6031636f57dce34c17fe440ac6ebcd3950380b69dd0635937a0054c0",
     "demo/retain-cumulative-success-definition/evidence/checks.txt": "45ec4d0a7ba382289734bfdce0fc641a4fe3d306cd91d42326cffe0900385786",
     "demo/retain-cumulative-success-definition/evidence/failure-analysis.md": "c6f865aac2fd9f9a8e041adaae23752cfecdd2beb7a51f55979c3b8d15181ee5",
@@ -313,17 +313,17 @@
     "tasks/retain-cumulative-success-definition/environment/workspace/meta.json": "e77a2e483430a0f268966c8db46df3b5c22e32f98f7812f5c3cac571d0ebf31a",
     "tasks/retain-cumulative-success-definition/environment/workspace/notes/binding.json": "eec6b90c316fca32ef8145af7c1b351e5aa43e910d9faa5b10272c6d0801d43d",
     "tasks/retain-cumulative-success-definition/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
-    "tasks/retain-cumulative-success-definition/environment/workspace/notes/seed.json": "bce34d4ea6f3e86960d9e9bb74cdff34d194adb47b25b82dccfc37f5e1a0ebeb",
+    "tasks/retain-cumulative-success-definition/environment/workspace/notes/seed.json": "51c5f0a3ef5c0bc32b5d5dcd11c16cac4ff9d0145d116c87e7b168c10805e032",
     "tasks/retain-cumulative-success-definition/instruction.md": "2cdae60b2eb1c9d6237e1c8fb72a16642a9686b27e03df5c2bb07a3d42156448",
-    "tasks/retain-cumulative-success-definition/solution/reference.cjs": "19b40816847ef844fce2733d2bbe900c1f88a9febdf8372e253b78f8f3410aa2",
+    "tasks/retain-cumulative-success-definition/solution/reference.cjs": "cddc079599550ea9ce744aea8c9a5646cbab1ccc1f109bb32c7b5b441ae24b01",
     "tasks/retain-cumulative-success-definition/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
     "tasks/retain-cumulative-success-definition/solution/variants.json": "321c9c5ac3833cfbf9b0b7a946810cab066bddf3af2f160950245233ac330443",
     "tasks/retain-cumulative-success-definition/task.toml": "e0238147610f6135b38405c97df10718724328ac5ed415d78167632eb6e5c2b4",
-    "tasks/retain-cumulative-success-definition/tests/hints.md": "b08465032ba7645535808f82dc6cef70588e71787ad7986e9374c4ba47048885",
+    "tasks/retain-cumulative-success-definition/tests/hints.md": "42a013bd3a69e198f33cf9b20877f5e8867d813b25855f0b36600027bf905ed9",
     "tasks/retain-cumulative-success-definition/tests/plot.cjs": "7008d7eb89038d94b42779894730609be72875836c8831b71e094a2327e7a627",
     "tasks/retain-cumulative-success-definition/tests/rubrics.yaml": "c63e993bce6bdf3a8c3b3f9be0e4889c8df95cc5d8f2eee964ed5f3565bf0d59",
     "tasks/retain-cumulative-success-definition/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
-    "tasks/retain-cumulative-success-definition/tests/test_outcomes.cjs": "7c5836225e3dd1ee4ebfa71cdf580f8b8d3fc8fec75f924e94aa642209e29a60"
+    "tasks/retain-cumulative-success-definition/tests/test_outcomes.cjs": "182a3931424c2cff4fa0da222c45665f2ccc705a2ed35b434ed905a9f341bbc5"
   },
   "status": "experimental-format-example",
   "accepted_task": false

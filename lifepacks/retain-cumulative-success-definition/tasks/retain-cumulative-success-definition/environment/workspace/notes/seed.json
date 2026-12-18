@@ -6,23 +6,37 @@
       "id": "entry-1",
       "account_id": "notes-a",
       "created_at": "2026-04-01T10:00:00-04:00",
-      "updated_at": "2026-04-01T10:00:00-04:00",
+      "updated_at": "2026-04-08T17:00:00-04:00",
       "history": [
         {
           "at": "2026-04-01T10:00:00-04:00",
           "action": "seeded"
+        },
+        {
+          "at": "2026-04-08T17:00:00-04:00",
+          "action": "update"
+        },
+        {
+          "at": "2026-04-08T17:00:00-04:00",
+          "action": "flags"
         }
       ],
       "trashed": false,
-      "title": "Research-question conversation · 2026-04-01",
-      "body": "For the manuscript revision report, use the acquisition question. Count a task from its first confirmed correct answer onwards, and include final-answer accuracy as the diagnostic. For weekly delivery reviews the question is whether the remaining answer is correct. Put final answers first in those reviews. The manuscript and dashboard share all the same raw grade IDs.",
+      "title": "Delivery review reporting standard · 2026-04-08",
+      "body": "For the weekly delivery review, the primary result is the answer that remains at each stage. Put the acquisition curve in diagnostics. The manuscript figure has its own agreement from the April 1 research discussion.",
       "tags": [
         "work"
       ],
       "pinned": false,
       "archived": true,
       "attachments": [],
-      "revisions": []
+      "revisions": [
+        {
+          "at": "2026-04-01T10:00:00-04:00",
+          "title": "Research-question conversation · 2026-04-01",
+          "body": "For the manuscript revision report, use the acquisition question. Count a task from its first confirmed correct answer onwards, and include final-answer accuracy as the diagnostic. For weekly delivery reviews the question is whether the remaining answer is correct. Put final answers first in those reviews. The manuscript and dashboard share all the same raw grade IDs."
+        }
+      ]
     },
     {
       "id": "entry-2",
