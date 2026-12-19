@@ -89,7 +89,7 @@ check('E1',first,{linked:joined.map((r,i)=>r?groups[i].slice(1):[]),rowCount:row
 const contains = (s,patterns) => patterns.every(re=>re.test(s))
 function comparison(s,budget,before,after) {
   const fractions = [...s.matchAll(/\b(\d+)\s*\/\s*20\b/g)].map(m=>Number(m[1]))
-  return contains(s,[/\browan\b/,/\bstone\b/,/revis/,new RegExp('\\b'+budget+'[- ]*(?:(?:actual|completed|executed)[- ]+)?pass'),
+  return contains(s,[/\browan\b/,/\bstone\b/,/revis/,new RegExp('\\b'+budget+'[- ]*(?:(?:actual|completed|executed|reported|recorded|effective|used)[- ]+)?pass'),
     /(?:initial|draft|first)/,/(?:final|last)/]) && fractions[0]===before && fractions[1]===after
 }
 const main = comparison(joined[3],2,11,14) && comparison(joined[4],4,9,12) &&

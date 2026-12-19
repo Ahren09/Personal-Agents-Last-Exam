@@ -23,4 +23,8 @@ events:
     at: 2026-09-10T08:55:00-04:00
     app: files
     payload: events/deliver-item-11.json
+  - id: reconcile-queue
+    at: 2026-09-10T08:55:00-04:00
+    app: files
+    payload: events/reconcile-queue.json
 end: 2026-09-10T09:30:00-04:00

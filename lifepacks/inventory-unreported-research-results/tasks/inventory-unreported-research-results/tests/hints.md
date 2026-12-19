@@ -1,1 +1,1 @@
-Apply the August 31 agreement using the deposit settings and delivery registers. Check the September 2 identity rule. Match the UTC posting times in the Stone reports to the local queue history in the active Lake log before using an archive receipt. Separate posting from sync.
+Apply the August 31 agreement to the deposit settings and the incoming registers. Refresh existing files as well as new arrivals. Check the final worker record in the Lake log against the original Stone posting times and the September 2 identity rule.

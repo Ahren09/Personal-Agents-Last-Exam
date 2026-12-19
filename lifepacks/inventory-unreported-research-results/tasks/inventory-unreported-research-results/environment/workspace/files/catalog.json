@@ -1254,8 +1254,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 233,
-        "sha256": "7e28ed59841f76af4e3fc1e38d8f51ae71816350acc76a4431eb555f96faa849"
+        "bytes": 191,
+        "sha256": "49e9117a84ad443bb03cd9444513d15d14cf6f65c2b67d6c8d7c3461a9f4c9cf"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1350,6 +1350,53 @@
       "integrity": {
         "bytes": 217,
         "sha256": "a5d9fcbc9aa0ce0000b9cecccbfc14096ee23a2d4b62e1e3a873a166549f18c6"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "settlement",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "item-8"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/settlement.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 469,
+        "sha256": "f1aec5d8d09ede04c7031e40368730a99879fd1ee19c96abe9f4317b62b5dc41"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",

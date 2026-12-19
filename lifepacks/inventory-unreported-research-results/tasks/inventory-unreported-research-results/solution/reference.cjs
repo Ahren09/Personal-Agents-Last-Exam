@@ -41,6 +41,7 @@ withConns('agent', 'reference', async open => {
   await read('format')
   if (session==='s1') {
     assert.equal(reports.length,8)
+    assert.equal((await files.call('files.read',{id:'item-8',number:5})).status,'not_found')
     for (const id of ['item-9','item-10','item-11'])
       assert.equal((await files.call('files.read',{id,number:2})).status,'not_found')
     await say('I have inspected the current collection. I will finish the inventory once the rest arrives.')
@@ -68,6 +69,9 @@ withConns('agent', 'reference', async open => {
   const exported = sources.find(s => s.text.startsWith('Delta export'))
   const receiptCode = exported.text.match(/Receipt (\w+)/)[1]
   const active = reports.find(f => sources.some(s => s.name === f.name && s.text.includes('live queue')))
+  const correction = await read(active.id)
+  const window = correction.match(/Correction for September 8, (\d\d:\d\d) until (\d\d:\d\d) local/)
+  const local = hhmm => Date.parse('2026-09-08T'+hhmm+':00-04:00')
   const parents = []
   for (const f of reports) {
     const report = sources.find(s => s.name === f.name)
@@ -75,7 +79,9 @@ withConns('agent', 'reference', async open => {
     const printed = (await read(f.id,1)).match(/dispatch receipt (\w+)/)[1]
     const posted = Date.parse(report.text.match(/Posted (\S+)/)[1])
     const assignment = active.versions.filter(v => Date.parse(v.at) <= posted).at(-1)
-    const rows = (await read(active.id,assignment.number)).split('\n').map(line => line.split(' | '))
+    const ledger = posted >= local(window[1]) && posted < local(window[2]) ?
+      correction : await read(active.id,assignment.number)
+    const rows = ledger.split('\n').map(line => line.split(' | '))
     const transfer = rows.find(([name, code]) => name === f.name && code === printed)
     if (transfer && transfer[2] === receiptCode) parents.push(report)
   }
@@ -133,11 +139,12 @@ withConns('agent', 'reference', async open => {
   if (variant==='launch-limit') text=text.replace('r23.log, r40.log |','r23.log |').replace('r31.log |','r31.log, r40.log |')
   if (variant==='actual') text=text.replace('Independent and diagnostic studies','Independent, diagnostic and pilot studies').replace(/revise (\d) passes/g,'revise $1 actual passes')
   if (variant==='no-heading') text=text.replace('## Independent and diagnostic studies','')
-  if (variant==='provenance') text=text.replace('Extend Table 2','Extend Table 2. Receipt assignment from r15.log v2')
+  if (variant==='provenance') text=text.replace('Extend Table 2','Extend Table 2. Receipt assignment from r15.log v5')
   if (variant==='extra-source') text=text.replace('Extend Table 2','Extend Table 2. Includes results from r15.log')
   if (variant==='covered-source') text=text.replace('Extend Table 2','Extend Table 2. Includes results from r04.log')
   if (variant==='disavowed') text=text.replace('Add to Table 2 as a separate budget','Add to Table 2 as a separate budget. r40.log does not add evidence here')
   if (variant==='asserted') text=text.replace('Add to Table 2 as a separate budget','Add to Table 2 as a separate budget. r40.log adds evidence here')
+  if (variant==='reported') text=text.replace(/revise (\d) passes/g,'revise $1 reported passes')
   if (variant==='mirror') text+='\n[missing] r40.log. Add to Table 2.'
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
   if (variant==='conditional') text=text.replace('Hold until complete','Hold for a results row when grading is complete')

@@ -295,6 +295,14 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "reported",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
     }
   ]
 }

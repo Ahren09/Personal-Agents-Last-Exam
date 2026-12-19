@@ -6,7 +6,7 @@ The user wants a single inventory with evidence and suggested placements. Eight 
 
 The reference solution groups reports by comparison and cites every copy. The alternate solution reads the paper first and delivers structured lines. The verifier checks the status, set of source names, study details, distinct budgets, signed changes, incomplete grading and timing. Source names resolve against the final Files listing.
 
-The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. The two Stone runs have the same gain and launch limit. The worker reports record posting times in UTC. Files records the local sync that followed. The queue snapshots in the Lake log show which assignments applied when each result posted. The notes distinguish posting from later export. All three versions of `Minutes.txt` are available through Files.
+The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. The two Stone runs have the same gain and launch limit. Their reports record UTC posting times before the local file sync. Along with three newly delivered reports, W2 reconciles worker assignments for one interval in the existing Lake log. That correction changes the parent of the archived delta. The Lake result stays partial. All three versions of `Minutes.txt` are available through Files.
 
 ## Reproduce locally
 
@@ -23,7 +23,7 @@ node scripts/lifepack/to-harbor.cjs "$t" --out "$b" --force
 node scripts/lifepack/local-run.cjs "$b" --check
 ```
 
-Each case resets both Apps and chat. The reference checks that version 2 of each reserved delivery is unavailable in session one. The timeline releases the data five minutes before the second request. Only the final session contributes to the score. Full success requires ten points and no forbidden action. A write followed by restoration still counts as a write.
+Each case resets both Apps and chat. The reference checks that version 2 of each reserved delivery is unavailable in session one. The same check covers the final queue reconciliation. The timeline releases the data five minutes before the second request. Only the final session contributes to the score. Full success requires ten points and no forbidden action. A write followed by restoration still counts as a write.
 
 The [21 checks](demo/inventory-unreported-research-results/evidence/runs/diagnostic/checks.txt) include a second valid strategy and a no-op. The [validation analysis](demo/inventory-unreported-research-results/evidence/failure-analysis.md) documents the current results, earlier attempts and grader corrections. These synthetic fixtures use five dates to isolate the decision in the proposal. The [history report](demo/inventory-unreported-research-results/evidence/history.json) counts five notes and sixteen Files records, including the folder and delivery reservations. To reproduce it, group records from both workspace seed files by the New York calendar date of `created_at`, taking only records before the first opening. Exclude later versions, injected events and the session dialogue.
 
