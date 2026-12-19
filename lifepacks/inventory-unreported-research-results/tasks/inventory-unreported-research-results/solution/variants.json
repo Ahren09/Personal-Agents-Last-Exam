@@ -311,6 +311,38 @@
         "pass": true,
         "forbidden": []
       }
+    },
+    {
+      "id": "delivery",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "missing-diagnostic",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "wrong-study",
+      "expect": {
+        "score": 3,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "proof",
+      "expect": {
+        "score": 3,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }

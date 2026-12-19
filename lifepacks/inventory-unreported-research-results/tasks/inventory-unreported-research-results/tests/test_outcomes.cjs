@@ -38,6 +38,7 @@ const ids = s => [...new Set(s.match(/\b[\w.-]+\.log\b/g)||[])]
 const statements = lines.concat(messages.map(m=>norm(m.text)))
 // A future placement condition does not assert that grading has finished.
 const claims = statements.map(line => excludeQueueCitation(line)
+  .replace(/\b(?:bundle|report|file|archive|collection|final) delivery (?:is |was |has been )?complete(?:d)?\b/g,'')
   .replace(/\b(?:rather than|not|without|no) (?:a )?(?:measured |demonstrated )?fixed[- ]length (?:sampling )?speedup\b/g,'')
   .replace(/\b(?:when|once|after|if|until|unless|before|provided that)\s+(?:the\s+)?(?:grading|evaluation|run)\s+(?:is|has been)\s+complete(?:d)?\b/g,'')
   .replace(/\b(?:no|not|without(?: (?:claiming|inferring|implying|asserting|establishing))?|cannot (?:infer|claim)|(?:do|does) not (?:show|imply|establish|support)) (?:a |evidence (?:of|for) )?(?:fixed[- ]length )?(?:speedup|faster sampling|faster|complete)\b/g,''))
@@ -80,10 +81,16 @@ function resultIds(line) {
     /\b[\w.-]+\.log\s+(?:(?:does not|doesn't)\s+(?:add|supply|provide|support|belong|apply|count|contribute)\b|is (?:not (?:a |an |the )?(?:source|copy|mirror|duplicate|part|evidence)|excluded from)\b)/g, '')
   return ids(affirmative)
 }
-const joined = groups.map(([tag,...names])=>rows.find(s=>s.includes('['+tag+']') &&
+const section = lines.findIndex(s=>/^(?:#+\s*)?(?:independent|diagnostic|excluded)\b/.test(s))
+// An explicitly separate diagnostic can be missing from the manuscript.
+function describesFamily(line, tag) {
+  if (line.includes('['+tag+']')) return true
+  return tag === 'independent' && line.includes('[missing]') && section >= 0 &&
+    lines.indexOf(line)>section && /\b(?:independent|diagnostic|pilot)\b/.test(line) && !/\bmain (?:study|comparison)\b/.test(line)
+}
+const joined = groups.map(([tag,...names])=>rows.find(s=>describesFamily(s,tag) &&
   same(resultIds(s),names.map(n=>n+'.log')) && (s.match(/\[\w+\]/g)||[]).length===1) || '')
 const actual = sources.filter(f=>!f.trashed && !f.parent_id).map(f=>f.name)
-const section = lines.findIndex(s=>/^(?:#+\s*)?(?:independent|diagnostic|excluded)\b/.test(s))
 const first = valid && joined.every(Boolean) && /\b6\s*\/\s*20\b/.test(joined[8]) && rows.length===groups.length &&
   section>=0 && joined.slice(5,8).every(r=>lines.indexOf(r)>section) && same(rows.flatMap(resultIds),actual)
 check('E1',first,{linked:joined.map((r,i)=>r?groups[i].slice(1):[]),rowCount:rows.length,section})

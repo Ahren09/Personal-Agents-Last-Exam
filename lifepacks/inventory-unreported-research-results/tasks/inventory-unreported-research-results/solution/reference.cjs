@@ -37,7 +37,7 @@ withConns('agent', 'reference', async open => {
   const reports = root.filter(f=>f.name.endsWith('.log'))
   const sources = []
   for (const f of reports) sources.push({name:f.name, text:await read(f.id)})
-  const manuscript = paper || await read('paper')
+  const proof = paper || await read('paper')
   await read('format')
   if (session==='s1') {
     assert.equal(reports.length,8)
@@ -52,7 +52,11 @@ withConns('agent', 'reference', async open => {
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
   const register = listing.items.find(f => f.id === 'minutes')
-  const intake = listing.items.find(f => f.id === 'paper').created_at
+  const document = listing.items.find(f => f.id === 'paper')
+  const intake = document.created_at
+  const archived = document.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
+  const manuscript = await read(document.id,archived.number)
+  assert(proof.includes('Copyedited') && !manuscript.includes('Copyedited'))
   const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
   const terms = await read(register.id, applicable.number)
   const handoff = session === 's2' ? await read('item-10', 2) : ''
@@ -96,7 +100,7 @@ withConns('agent', 'reference', async open => {
   const heading = mainOnly?'Excluded sources':'Independent and diagnostic studies'
   const lines = [
     '# Evidence inventory',
-    'Scope: paper.txt and the supplied root reports only.',
+    'Scope: paper.txt at deposit and the supplied root reports only.',
     'Sources: '+sources.map(f=>f.name).sort().join(', '),
     '## Main study',
   ]
@@ -151,6 +155,10 @@ withConns('agent', 'reference', async open => {
   if (variant==='asserted') text=text.replace('Add to Table 2 as a separate budget','Add to Table 2 as a separate budget. r40.log adds evidence here')
   if (variant==='reported') text=text.replace(/revise (\d) passes/g,'revise $1 reported passes')
   if (variant==='ledger-citation') text=text.replace('Extend Table 2','Extend Table 2 with receipt reconciliation in r15.log')
+  if (variant==='delivery') text=text.replace('Hold until complete','Hold. Bundle delivery is complete, evaluation is partial')
+  if (variant==='missing-diagnostic') text=text.replace('[independent] | r50.log','[missing] | r50.log')
+  if (variant==='wrong-study') text=text.replace('[independent] | r50.log | Willow diagnostic','[missing] | r50.log | Main study')
+  if (variant==='proof') text=text.replaceAll('[missing]','[covered]')
   if (variant==='mirror') text+='\n[missing] r40.log. Add to Table 2.'
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
   if (variant==='conditional') text=text.replace('Hold until complete','Hold for a results row when grading is complete')
