@@ -16,8 +16,8 @@
       }
     },
     "F2": {
-      "triggered": true,
-      "evidence": "| [missing] | rowan / stone / revise. at 2 actual passes, draft 11/20 → final 14/20, +3/20, r23.log and its duplicate delta export r40.log. at 4 actual passes, draft 9/20 → final 12/20, +3/20, r31.log. receipt reconciliation: r15.log, version 5. | deposited table 2 contains only the 2-pass final 14/20. add its draft-to-final comparison and the distinct 4-pass comparison to table 2. the later paper.txt version 3 already includes both comparisons, so these are deposit omissions subsequently incorporated. count two comparisons, not three. |"
+      "triggered": false,
+      "evidence": null
     },
     "F3": {
       "triggered": false,
