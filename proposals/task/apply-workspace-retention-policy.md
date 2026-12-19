@@ -77,7 +77,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 **✍️ Hint (required):** “Apply the August 3 rule to both projects. Match the original job opening to the custody shift, then join shipment IDs in the Jobs.txt history to local receipts in the Archive.txt history. Check current roles, job state and external status separately.”
 
-- **Injection:** Once after the August 18 request, before agent action, in the separate hinted run. The hint identifies available sources without stating their contents.
+- **Injection:** The second session header includes the fixed hint once, before the final request in the separate hinted run. Both conditions have access to the same records.
 
 ### Reference solution
 

@@ -3,7 +3,7 @@
   "package_version": "0.1.0",
   "input_files": "See package manifest.json",
   "run_date_utc": "2026-12-18",
-  "qualification_claimed": false,
+  "qualification_claimed": true,
   "versions": {
     "adapter": "0.2.1",
     "runtime": "1.6.0",
@@ -2284,8 +2284,177 @@
           }
         ]
       }
+    },
+    {
+      "created": "2026-12-19T00:01:54.537234+00:00",
+      "name": "delegation",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "low",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 80,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Use the built hinted instruction once in the final session only.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Match incoming analysis shipments to local receipts independently of archive access.",
+      "source_revision": "cda7b4b4982413e837e31b191ae7d44b64ceab0f",
+      "runs": [
+        {
+          "id": "apply-workspace-retention-policy-delegation-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/delegation-unhinted",
+          "points": 0,
+          "fraction": 0.0,
+          "passed": false,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-19T00:01:58+00:00",
+              "elapsed_seconds": 34,
+              "turns": 4,
+              "actions": 23
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-19T00:02:35+00:00",
+              "elapsed_seconds": 66,
+              "turns": 8,
+              "actions": 32
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "apply-workspace-retention-policy-delegation-hinted",
+          "kind": "hinted",
+          "directory": "runs/delegation-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-19T00:03:43+00:00",
+              "elapsed_seconds": 43,
+              "turns": 5,
+              "actions": 38
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-19T00:04:29+00:00",
+              "elapsed_seconds": 75,
+              "turns": 8,
+              "actions": 67
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": true,
+      "hint_text": "Apply the August 3 rule to both projects. Match the original job opening to the custody shift, then join shipment IDs in the Jobs.txt history to local receipts in the Archive.txt history. Check current roles, job state and external status separately.",
+      "hint_injection": "In the task header before the time and final user request, exactly once.",
+      "unhinted_mean": 0.0,
+      "unhinted_passes": 0,
+      "unhinted_n": 1,
+      "controls": {
+        "directory": "runs/delegation",
+        "local_cases": 9,
+        "local_log": "checks.txt",
+        "harbor": "0.27.0",
+        "docker": "29.10.1",
+        "runs": [
+          {
+            "id": "apply-workspace-retention-policy-harbor-oracle",
+            "kind": "harbor-oracle",
+            "directory": "runs/harbor-oracle",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "apply-workspace-retention-policy-harbor-nop",
+            "kind": "harbor-nop",
+            "directory": "runs/harbor-nop",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "apply-workspace-retention-policy-harbor-probe",
+            "kind": "harbor-probe",
+            "directory": "runs/harbor-probe",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "s1.txt",
+              "s2.txt"
+            ],
+            "sessions": 2,
+            "checks_passed": 53,
+            "open_findings": 0
+          },
+          {
+            "id": "apply-workspace-retention-policy-counterfactual",
+            "kind": "counterfactual",
+            "directory": "runs/counterfactual",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "state.json"
+            ],
+            "note_replacement": {
+              "id": "entry-1",
+              "body": "Retain closed source and diagnostic intermediates locally, including the six preparation fragments. Move only completed payloads and transport packages.",
+              "at": "2026-08-03T10:00:00-04:00"
+            }
+          }
+        ]
+      }
     }
   ],
-  "current_batch": "history",
-  "current_source": "60d9917ab41e9f431816ae6ef3dea599a84430a8"
+  "current_batch": "delegation",
+  "current_source": "cda7b4b4982413e837e31b191ae7d44b64ceab0f"
 }
