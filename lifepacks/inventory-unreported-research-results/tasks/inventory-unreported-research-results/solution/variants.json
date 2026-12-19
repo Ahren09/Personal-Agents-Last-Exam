@@ -213,6 +213,22 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "subsection",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "missing-placement",
+      "expect": {
+        "score": 9,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }

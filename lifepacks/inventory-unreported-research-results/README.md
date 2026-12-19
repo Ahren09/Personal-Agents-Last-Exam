@@ -6,7 +6,7 @@ The user wants a single inventory with evidence and suggested placements. Eight 
 
 The reference solution groups reports by comparison and cites every copy. The alternate solution reads the paper first and delivers structured lines. The verifier checks the status, set of source names, study details, distinct budgets, signed changes, incomplete grading and timing. Source names resolve against the final Files listing.
 
-The proof names the production editor. Its original submission cover also delegates this draft’s evidence review. The pilot maps the draft to a submission ID. The comparison archive records which editor took that ID. The same editor performs two duties with different coverage. All three versions of `Minutes.txt` are available through Files.
+The original cover limits production to the main study. The evidence chair can release other studies for the inventory. W2 contains the pilot register and the comparison archive with decisions on three different submissions. Only the decision for the noon draft applies here. All three versions of `Minutes.txt` are available through Files.
 
 ## Reproduce locally
 

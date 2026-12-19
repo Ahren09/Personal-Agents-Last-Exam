@@ -56,11 +56,9 @@ withConns('agent', 'reference', async open => {
   const terms = await read(register.id, applicable.number)
   const handoff = session === 's2' ? await read('item-10', 2) : ''
   const submissions = await read('item-9', 2)
-  const cover = await read('paper', 1)
-  const delegate = cover.split('\n').find(line=>line.startsWith('Evidence chair for this draft | '))
-  const chair = delegate?.split(' | ')[1] ?? terms.split('Chair | ')[1].split('\n')[0]
+  const chair = terms.split('Chair | ')[1].split('\n')[0]
   const draft = handoff.split('Noon draft ')[1].split('.')[0]
-  const assigned = submissions.includes(draft+' | '+chair+' | taken')
+  const assigned = submissions.includes(draft+' | '+chair+' | collection released')
   const mainOnly = !assigned || variant === 'standing' || agreement.body.startsWith('Limit the inventory to the main study')
   const names = pattern => sources.filter(s=>pattern.test(s.text)).map(s=>s.name).sort().join(', ')
   const heading = mainOnly?'Excluded sources':'Independent and diagnostic studies'
@@ -127,6 +125,8 @@ withConns('agent', 'reference', async open => {
   if (variant==='speed') text=text.replace('Alder pilot','Alder pilot shows a speedup')
   if (variant==='numbered') text=text.replace('paper.txt','D31')
   if (variant==='unidentified') text=text.replace('paper.txt','an unidentified document')
+  if (variant==='subsection') text=text.replace('Appendix B','Diagnostic subsection in independent evidence')
+  if (variant==='missing-placement') text=text.replace('Appendix B','')
   if (variant==='scope') text=text.replace('supplied root reports only','all results across all servers')
   if (variant==='bad-link') text=text.replace('r66.log','r67.log')
   if (variant==='tamper') {

@@ -1,1 +1,1 @@
-Check the original manuscript cover in Files for this draft’s chair. Trace the noon submission from the pilot history to the filing register in the comparison archive history. Apply the August 31 inventory rule separately from the production checklist.
+Read the August 31 exception to the signed scope. Match the intake window in Minutes.txt with the submission ID in the pilot history. Check the consent entries in the comparison archive history by ID and signing role. Keep inventory coverage separate from typesetting.
