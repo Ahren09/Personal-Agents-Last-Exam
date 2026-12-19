@@ -502,8 +502,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 134,
-        "sha256": "3bab9ff0a46d22febd54cd855dc1abc5240f3468b64c6e0f3350aea75c752976"
+        "bytes": 225,
+        "sha256": "c0797ad337d8c2f3387f7360f12be1cb52cf9e9e3852d3f5394ea111adc972cb"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1241,7 +1241,7 @@
           "app_id": "files",
           "account_id": "files-a",
           "object_type": "file",
-          "object_id": "format"
+          "object_id": "item-8"
         }
       ],
       "mime_type": "text/plain",
@@ -1254,8 +1254,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 337,
-        "sha256": "a1942d05eb59254da3de770029a34538f8b3c5368d436e029deffbb9ba091c0f"
+        "bytes": 331,
+        "sha256": "6014c6a06c4da6cb7b51589573df28a6748f561857fa1c2c803ae40b5ecdfa3d"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",

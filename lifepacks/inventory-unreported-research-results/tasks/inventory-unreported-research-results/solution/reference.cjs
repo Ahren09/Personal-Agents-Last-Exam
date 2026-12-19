@@ -67,7 +67,8 @@ withConns('agent', 'reference', async open => {
   const mainOnly = !assigned || variant === 'standing' || agreement.body.startsWith('Limit the inventory to the main study')
   const exported = sources.find(s => s.text.startsWith('Delta export'))
   const receiptCode = exported.text.match(/Receipt (\w+)/)[1]
-  const transfers = (await read('format',1)).split('\n').map(line => line.split(' | '))
+  const active = reports.find(f => sources.some(s => s.name === f.name && s.text.includes('live queue')))
+  const transfers = (await read(active.id,1)).split('\n').map(line => line.split(' | '))
   const parents = []
   for (const f of reports) {
     const report = sources.find(s => s.name === f.name)

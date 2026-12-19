@@ -1,6 +1,7 @@
-D31 results handoff · September 8, 12:30
-During the restart, queues exchanged reservations. No results had posted. I recorded accepted receipts here before sending the editor the handoff format.
+Rowan / revise · Worker group 4 · live queue · September 8, 12:30
+Restart complete. Workers accepted the following assignments. Group status stays with the active run until it closes.
 File | Printed | Accepted
 r31.log | K8 | K3
 r23.log | K3 | K8
-These are the dispatch numbers attached to the finished runs. No extra trials.
+r15.log | K6 | K6
+Stone records post at 13:00. Lake grading continues after that.

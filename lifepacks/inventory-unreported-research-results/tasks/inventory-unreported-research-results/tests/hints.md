@@ -1,1 +1,1 @@
-Use the August 31 scope with the deposit settings and both incoming registers. For the Stone delta, reconcile the original run and handoff.txt versions. Check when the receipt applied relative to the export before assigning a comparison and its actual budget.
+Use the August 31 scope, deposit settings and incoming registers. For the delta export, compare the original Stone dispatches with the worker assignments in the history of the still-active queue log. Group by the receipt at posting and the actual budget.

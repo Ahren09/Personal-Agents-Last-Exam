@@ -90,16 +90,12 @@
     {
       "id": "format",
       "account_id": "files-a",
-      "created_at": "2026-09-08T12:30:00-04:00",
-      "updated_at": "2026-09-08T16:00:00-04:00",
+      "created_at": "2026-09-08T12:00:00-04:00",
+      "updated_at": "2026-09-08T12:00:00-04:00",
       "history": [
         {
-          "at": "2026-09-08T12:30:00-04:00",
+          "at": "2026-09-08T12:00:00-04:00",
           "action": "seeded"
-        },
-        {
-          "at": "2026-09-08T16:00:00-04:00",
-          "action": "scenario_update"
         }
       ],
       "trashed": false,
@@ -109,15 +105,9 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "transfer",
-          "at": "2026-09-08T12:30:00-04:00",
-          "source": "Workspace"
-        },
-        {
-          "number": 2,
           "asset_id": "doc-3",
-          "source": "Workspace",
-          "at": "2026-09-08T16:00:00-04:00"
+          "at": "2026-09-08T12:00:00-04:00",
+          "source": "Workspace"
         }
       ]
     },
@@ -312,12 +302,16 @@
     {
       "id": "item-8",
       "account_id": "files-a",
-      "created_at": "2026-09-08T12:00:00-04:00",
-      "updated_at": "2026-09-08T12:00:00-04:00",
+      "created_at": "2026-09-08T12:30:00-04:00",
+      "updated_at": "2026-09-08T16:00:00-04:00",
       "history": [
         {
-          "at": "2026-09-08T12:00:00-04:00",
+          "at": "2026-09-08T12:30:00-04:00",
           "action": "seeded"
+        },
+        {
+          "at": "2026-09-08T16:00:00-04:00",
+          "action": "scenario_update"
         }
       ],
       "trashed": false,
@@ -327,9 +321,15 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-11",
-          "at": "2026-09-08T12:00:00-04:00",
+          "asset_id": "transfer",
+          "at": "2026-09-08T12:30:00-04:00",
           "source": "Workspace"
+        },
+        {
+          "number": 2,
+          "asset_id": "doc-11",
+          "source": "Workspace",
+          "at": "2026-09-08T16:00:00-04:00"
         }
       ]
     },
