@@ -73,7 +73,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 **✍️ Hint (required):** “Check the original handoff in the saved report history alongside the F12 commission. Identify the editor responsible for this figure and look up that decision in the final grading packet history. Use the April 1 rule and the booked review rosters.”
 
-- **Injection:** Once after the second opening request, before action in a separate hinted run. The hint points only to already available records.
+- **Injection:** The second session header includes the fixed hint once, before the final request in the separate hinted run. Both conditions have access to the same records.
 
 ### Reference solution
 
