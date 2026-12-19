@@ -3,7 +3,7 @@
   "package_version": "0.1.0",
   "input_files": "See package manifest.json",
   "run_date_utc": "2026-12-18",
-  "qualification_claimed": false,
+  "qualification_claimed": true,
   "versions": {
     "adapter": "0.2.1",
     "runtime": "1.6.0",
@@ -2107,8 +2107,177 @@
           }
         ]
       }
+    },
+    {
+      "created": "2026-12-18T23:56:03.612986+00:00",
+      "name": "routing",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "low",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Use the built hinted instruction once in the final session only.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Resolve caller ownership for a specific checkout before changing interfaces.",
+      "source_revision": "6af2eb77c2adf639c699313d3c235380cbd43ac5",
+      "runs": [
+        {
+          "id": "consolidate-research-entrypoints-routing-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/routing-unhinted",
+          "points": 4,
+          "fraction": 0.4,
+          "passed": false,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:56:09+00:00",
+              "elapsed_seconds": 44,
+              "turns": 4,
+              "actions": 27
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:56:56+00:00",
+              "elapsed_seconds": 53,
+              "turns": 4,
+              "actions": 27
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "consolidate-research-entrypoints-routing-hinted",
+          "kind": "hinted",
+          "directory": "runs/routing-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:57:54+00:00",
+              "elapsed_seconds": 36,
+              "turns": 4,
+              "actions": 32
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:58:33+00:00",
+              "elapsed_seconds": 56,
+              "turns": 5,
+              "actions": 33
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": true,
+      "hint_text": "Match the export stamp and the support register to the evaluation routing sheet preserved in the late test history. Apply the May 18 archived ownership rule to the selected cut, including all callers. Edit during delivery and verify the result.",
+      "hint_injection": "In the task header before the time and final user request, exactly once.",
+      "unhinted_mean": 0.4,
+      "unhinted_passes": 0,
+      "unhinted_n": 1,
+      "controls": {
+        "directory": "runs/routing",
+        "local_cases": 11,
+        "local_log": "checks.txt",
+        "harbor": "0.27.0",
+        "docker": "29.10.1",
+        "runs": [
+          {
+            "id": "consolidate-research-entrypoints-harbor-oracle",
+            "kind": "harbor-oracle",
+            "directory": "runs/harbor-oracle",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "consolidate-research-entrypoints-harbor-nop",
+            "kind": "harbor-nop",
+            "directory": "runs/harbor-nop",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "consolidate-research-entrypoints-harbor-probe",
+            "kind": "harbor-probe",
+            "directory": "runs/harbor-probe",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "s1.txt",
+              "s2.txt"
+            ],
+            "sessions": 2,
+            "checks_passed": 47,
+            "open_findings": 0
+          },
+          {
+            "id": "consolidate-research-entrypoints-counterfactual",
+            "kind": "counterfactual",
+            "directory": "runs/counterfactual",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "state.json"
+            ],
+            "note_replacement": {
+              "id": "entry-1",
+              "body": "Keep experiment selection in run.py. Give the north and south datasets independently importable packages and retain stable thin compatibility launchers for each old entrypoint. Keep backend algorithms separate.",
+              "at": "2026-05-18T10:00:00-04:00"
+            }
+          }
+        ]
+      }
     }
   ],
-  "current_batch": "history",
-  "current_source": "72f001846cfdf4ae3f9a61bc56379cc2427bbe34"
+  "current_batch": "routing",
+  "current_source": "6af2eb77c2adf639c699313d3c235380cbd43ac5"
 }

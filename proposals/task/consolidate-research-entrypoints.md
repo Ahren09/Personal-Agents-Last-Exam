@@ -73,7 +73,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 **✍️ Hint (required):** “Match the export stamp and the support register to the evaluation routing sheet preserved in the late test history. Apply the May 18 archived ownership rule to the selected cut, including all callers. Edit during delivery and verify the result.”
 
-- **Injection:** Once after the second session's opening message and before the first agent action, in the separate hinted run only. All named records are already available.
+- **Injection:** The second session header includes the fixed hint once, before the final request in the separate hinted run. Both conditions have access to the same records.
 
 ### Reference solution
 
