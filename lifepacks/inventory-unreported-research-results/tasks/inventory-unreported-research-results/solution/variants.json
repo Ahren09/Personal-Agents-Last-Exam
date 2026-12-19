@@ -303,6 +303,14 @@
         "pass": true,
         "forbidden": []
       }
+    },
+    {
+      "id": "ledger-citation",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
     }
   ]
 }

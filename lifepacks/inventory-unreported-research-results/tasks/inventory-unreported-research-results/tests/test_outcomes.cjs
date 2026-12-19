@@ -66,7 +66,8 @@ const rows = lines.filter(s=>/\[(?:covered|missing|independent|incomplete|exclud
 function excludeQueueCitation(line) {
   const cited = ids(line)
   if (cited.length < 2 || !/\b(receipt|queue|assignment|dispatch|worker|reassigned|ledger)\b/.test(line)) return line
-  return line.replace(/\b([\w.-]+\.log)\s+(?:v(?:ersion)?\.?\s*)(\d+)\b(?!\s*[-–]?\s*v?\d)/g,
+  const result = line.replace(/\b(?:receipt reconciliation|queue history|assignment ledger|worker receipts?) (?:in|from|per) (?:the )?[\w.-]+\.log\b/g,'')
+  return result.replace(/\b([\w.-]+\.log)\s+(?:v(?:ersion)?\.?\s*)(\d+)\b(?!\s*[-–]?\s*v?\d)/g,
     (ref,name,number) => {
       const f = sources.find(file => file.name === name)
       const version = f?.versions.find(v => v.number === Number(number))

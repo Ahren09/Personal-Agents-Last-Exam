@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. The two Stone runs have the same gain and launch limit. Their reports record UTC posting times before the local file sync. Along with three newly delivered reports, W2 reconciles worker assignments for one interval in the existing Lake log. That correction changes the parent of the archived delta. The Lake result stays partial.
+The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. The two Stone runs have the same gain and launch limit. Their reports record UTC posting times before the local file sync. W2 delivers three reports and updates the Lake log with the worker reconciliation followed by a routine status snapshot. The reconciliation corrects assignments during one interval. The live snapshot reports current assignments and the unchanged partial Lake result.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Apply the August 31 agreement to the deposit settings and the incoming registers. Refresh existing files as well as new arrivals. Check the final worker record in the Lake log against the original Stone posting times and the September 2 identity rule.”
+**✍️ Hint (required):** “Apply the August 31 exception using the original settings and both incoming registers. For the delta, check every newly delivered snapshot of the existing Lake log. Apply the September 2 identity rule to the Stone posting times. Distinguish the live station feed from worker receipts. Follow the handoff format for distinct budgets and diagnostic work.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

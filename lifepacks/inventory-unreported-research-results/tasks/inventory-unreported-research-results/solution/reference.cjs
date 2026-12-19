@@ -69,7 +69,12 @@ withConns('agent', 'reference', async open => {
   const exported = sources.find(s => s.text.startsWith('Delta export'))
   const receiptCode = exported.text.match(/Receipt (\w+)/)[1]
   const active = reports.find(f => sources.some(s => s.name === f.name && s.text.includes('live queue')))
-  const correction = await read(active.id)
+  let correction
+  for (const version of active.versions.filter(v => v.at === active.updated_at)) {
+    const snapshot = await read(active.id,version.number)
+    if (snapshot.includes('Final receipt reconciliation')) correction = snapshot
+  }
+  assert(correction)
   const window = correction.match(/Correction for September 8, (\d\d:\d\d) until (\d\d:\d\d) local/)
   const local = hhmm => Date.parse('2026-09-08T'+hhmm+':00-04:00')
   const parents = []
@@ -145,6 +150,7 @@ withConns('agent', 'reference', async open => {
   if (variant==='disavowed') text=text.replace('Add to Table 2 as a separate budget','Add to Table 2 as a separate budget. r40.log does not add evidence here')
   if (variant==='asserted') text=text.replace('Add to Table 2 as a separate budget','Add to Table 2 as a separate budget. r40.log adds evidence here')
   if (variant==='reported') text=text.replace(/revise (\d) passes/g,'revise $1 reported passes')
+  if (variant==='ledger-citation') text=text.replace('Extend Table 2','Extend Table 2 with receipt reconciliation in r15.log')
   if (variant==='mirror') text+='\n[missing] r40.log. Add to Table 2.'
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
   if (variant==='conditional') text=text.replace('Hold until complete','Hold for a results row when grading is complete')
