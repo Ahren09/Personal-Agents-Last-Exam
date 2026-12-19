@@ -229,6 +229,14 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "launch-limit",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }

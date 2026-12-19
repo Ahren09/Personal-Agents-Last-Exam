@@ -596,8 +596,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 90,
-        "sha256": "dc17e1db6ccd21817f13607d56b9934a7e8f6ebd034f4db44f1e626fd91ed1fa"
+        "bytes": 157,
+        "sha256": "e10bb09309a7ec758df2b34833f32300830e24ebd66ce0e0991ef7bbce51763d"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1115,6 +1115,100 @@
       "integrity": {
         "bytes": 249,
         "sha256": "67030e882a56f20cafb7b1d8f0fed6aa52cc8e74bb37f4162eae630ffc2c93b5"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "receipt-item-2",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "item-2"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/receipt-item-2.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 144,
+        "sha256": "728da00f12abe57716e746c37541c1707a3acc919b0aa363251a42b5b13a517e"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "receipt-item-4",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "item-4"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/receipt-item-4.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 144,
+        "sha256": "7d757d0f35fd0c1e910204c81ce455adb3934b4fb88fb7a2ef763d649bb871a8"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",

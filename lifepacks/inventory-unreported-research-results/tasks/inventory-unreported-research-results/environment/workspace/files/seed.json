@@ -139,11 +139,15 @@
       "id": "item-2",
       "account_id": "files-a",
       "created_at": "2026-09-08T12:00:00-04:00",
-      "updated_at": "2026-09-08T12:00:00-04:00",
+      "updated_at": "2026-09-08T13:00:00-04:00",
       "history": [
         {
           "at": "2026-09-08T12:00:00-04:00",
           "action": "seeded"
+        },
+        {
+          "at": "2026-09-08T13:00:00-04:00",
+          "action": "scenario_update"
         }
       ],
       "trashed": false,
@@ -153,9 +157,15 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-5",
+          "asset_id": "receipt-item-2",
           "at": "2026-09-08T12:00:00-04:00",
           "source": "Workspace"
+        },
+        {
+          "number": 2,
+          "asset_id": "doc-5",
+          "source": "Workspace",
+          "at": "2026-09-08T13:00:00-04:00"
         }
       ]
     },
@@ -187,11 +197,15 @@
       "id": "item-4",
       "account_id": "files-a",
       "created_at": "2026-09-08T12:00:00-04:00",
-      "updated_at": "2026-09-08T12:00:00-04:00",
+      "updated_at": "2026-09-08T13:00:00-04:00",
       "history": [
         {
           "at": "2026-09-08T12:00:00-04:00",
           "action": "seeded"
+        },
+        {
+          "at": "2026-09-08T13:00:00-04:00",
+          "action": "scenario_update"
         }
       ],
       "trashed": false,
@@ -201,9 +215,15 @@
       "versions": [
         {
           "number": 1,
-          "asset_id": "doc-7",
+          "asset_id": "receipt-item-4",
           "at": "2026-09-08T12:00:00-04:00",
           "source": "Workspace"
+        },
+        {
+          "number": 2,
+          "asset_id": "doc-7",
+          "source": "Workspace",
+          "at": "2026-09-08T13:00:00-04:00"
         }
       ]
     },

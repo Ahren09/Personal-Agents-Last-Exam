@@ -65,6 +65,17 @@ withConns('agent', 'reference', async open => {
   const permissions = await read(settings.id, deposit.number)
   const assigned = permissions.split('\n').includes(record+' | '+chair+' | collection released')
   const mainOnly = !assigned || variant === 'standing' || agreement.body.startsWith('Limit the inventory to the main study')
+  const exported = sources.find(s => s.text.startsWith('Delta export'))
+  const receiptCode = exported.text.match(/Receipt (\w+)/)[1]
+  const parents = []
+  for (const f of reports) {
+    const report = sources.find(s => s.name === f.name)
+    if (!report.text.startsWith('Main / Rowan / Stone / revise')) continue
+    const initial = await read(f.id, 1)
+    if (initial.includes('dispatch receipt '+receiptCode+'\n')) parents.push(report)
+  }
+  assert.equal(parents.length,1)
+  exported.text = parents[0].text
   const names = pattern => sources.filter(s=>pattern.test(s.text)).map(s=>s.name).sort().join(', ')
   const heading = mainOnly?'Excluded sources':'Independent and diagnostic studies'
   const lines = [
@@ -114,6 +125,7 @@ withConns('agent', 'reference', async open => {
       .replace('Shorter outputs accompanied the call reduction','Calls fell with shorter outputs, without claiming faster sampling at fixed length')
       .replace('Appendix B','Separate diagnostic report')
   }
+  if (variant==='launch-limit') text=text.replace('r23.log, r40.log |','r23.log |').replace('r31.log |','r31.log, r40.log |')
   if (variant==='mirror') text+='\n[missing] r40.log. Add to Table 2.'
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
   if (variant==='conditional') text=text.replace('Hold until complete','Hold for a results row when grading is complete')

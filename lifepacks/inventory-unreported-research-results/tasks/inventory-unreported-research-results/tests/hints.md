@@ -1,1 +1,1 @@
-Apply the August 31 agreement at the deposit time. Use Minutes.txt for signing roles. The pilot and comparison archive histories link the draft to its collection register. Look up that register in the settings saved at deposit, separately from the production export.
+Use the original August 31 scope and the deposit settings. The pilot and comparison archive histories identify the collection for the noon draft. For the Stone exports, match dispatch receipts in the original report versions before grouping by actual passes. A launch limit and a net gain may both be shared.

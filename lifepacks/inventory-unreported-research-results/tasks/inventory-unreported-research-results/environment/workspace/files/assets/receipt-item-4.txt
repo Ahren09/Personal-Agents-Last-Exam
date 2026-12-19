@@ -1,0 +1,2 @@
+Stone · Rowan / revise · September 8 · dispatch receipt K3
+Worker group 4. Pass limit 4. Preserve the receipt when exporting a delta report.
