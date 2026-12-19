@@ -267,6 +267,32 @@
       "expect": {
         "score": 2,
         "pass": false,
+        "forbidden": [
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "disavowed",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "asserted",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "covered-source",
+      "expect": {
+        "score": 2,
+        "pass": false,
         "forbidden": []
       }
     }

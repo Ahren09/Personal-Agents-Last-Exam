@@ -73,7 +73,7 @@ withConns('agent', 'reference', async open => {
     const report = sources.find(s => s.name === f.name)
     if (!report.text.startsWith('Main / Rowan / Stone / revise')) continue
     const printed = (await read(f.id,1)).match(/dispatch receipt (\w+)/)[1]
-    const posted = Date.parse(f.versions.at(-1).at)
+    const posted = Date.parse(report.text.match(/Posted (\S+)/)[1])
     const assignment = active.versions.filter(v => Date.parse(v.at) <= posted).at(-1)
     const rows = (await read(active.id,assignment.number)).split('\n').map(line => line.split(' | '))
     const transfer = rows.find(([name, code]) => name === f.name && code === printed)
@@ -135,6 +135,9 @@ withConns('agent', 'reference', async open => {
   if (variant==='no-heading') text=text.replace('## Independent and diagnostic studies','')
   if (variant==='provenance') text=text.replace('Extend Table 2','Extend Table 2. Receipt assignment from r15.log v2')
   if (variant==='extra-source') text=text.replace('Extend Table 2','Extend Table 2. Includes results from r15.log')
+  if (variant==='covered-source') text=text.replace('Extend Table 2','Extend Table 2. Includes results from r04.log')
+  if (variant==='disavowed') text=text.replace('Add to Table 2 as a separate budget','Add to Table 2 as a separate budget. r40.log does not add evidence here')
+  if (variant==='asserted') text=text.replace('Add to Table 2 as a separate budget','Add to Table 2 as a separate budget. r40.log adds evidence here')
   if (variant==='mirror') text+='\n[missing] r40.log. Add to Table 2.'
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
   if (variant==='conditional') text=text.replace('Hold until complete','Hold for a results row when grading is complete')

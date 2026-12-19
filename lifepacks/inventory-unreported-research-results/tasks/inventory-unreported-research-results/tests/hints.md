@@ -1,1 +1,1 @@
-Check the August 31 agreement against the original settings and incoming registers. For the Stone delta, use the September 2 identity rule. Compare the active queue snapshots with the time the results posted, separately from dispatch, export and current allocation.
+Apply the August 31 agreement using the deposit settings and delivery registers. Check the September 2 identity rule. Match the UTC posting times in the Stone reports to the local queue history in the active Lake log before using an archive receipt. Separate posting from sync.

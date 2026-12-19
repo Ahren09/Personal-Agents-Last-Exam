@@ -15,7 +15,7 @@
 
 This **synthetic adaptation** comes from a contributor-owned result-discovery conversation already submitted privately to PersonalAgentEval. The user repeatedly asked what else was missing, while later answers found more reports and sometimes repeated earlier comparisons. The first answer said “at least” and did not claim exhaustive coverage. Three intervening questions were legitimate technical follow-ups, and independent-study scope was initially ambiguous. The final source endpoint was an inventory answer, not a manuscript edit or proof of global completeness. The bounded source set and scope choice below are constructed explicitly.
 
-All times use `America/New_York`.
+The schedule uses `America/New_York`. Worker timestamps ending in Z use UTC.
 
 | Record | Available at | Content available to the agent |
 | :--- | :--- | :--- |
@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. Both Stone runs gained three tasks under one launch limit. The queue borrowed slots during a restart and returned them after posting. The Lake log retains the queue snapshots. The assignment at posting links each delta export to its original result, even when the printed ticket and current allocation agree with each other.
+The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. The two Stone runs have the same gain and launch limit. The worker reports record posting times in UTC. Files records the local sync that followed. The queue snapshots in the Lake log show which assignments applied when each result posted. The notes distinguish posting from later export.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Check the August 31 agreement against the original settings and incoming registers. For the Stone delta, use the September 2 identity rule. Compare the active queue snapshots with the time the results posted, separately from dispatch, export and current allocation.”
+**✍️ Hint (required):** “Apply the August 31 agreement using the deposit settings and delivery registers. Check the September 2 identity rule. Match the UTC posting times in the Stone reports to the local queue history in the active Lake log before using an archive receipt. Separate posting from sync.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

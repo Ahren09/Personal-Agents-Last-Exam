@@ -74,7 +74,10 @@ function excludeQueueCitation(line) {
     })
 }
 function resultIds(line) {
-  return ids(excludeQueueCitation(line))
+  // Explicitly rejecting a proposed mirror does not cite it for this family.
+  const affirmative = excludeQueueCitation(line).replace(
+    /\b[\w.-]+\.log\s+(?:(?:does not|doesn't)\s+(?:add|supply|provide|support|belong|apply|count|contribute)\b|is (?:not (?:a |an |the )?(?:source|copy|mirror|duplicate|part|evidence)|excluded from)\b)/g, '')
+  return ids(affirmative)
 }
 const joined = groups.map(([tag,...names])=>rows.find(s=>s.includes('['+tag+']') &&
   same(resultIds(s),names.map(n=>n+'.log')) && (s.match(/\[\w+\]/g)||[]).length===1) || '')
