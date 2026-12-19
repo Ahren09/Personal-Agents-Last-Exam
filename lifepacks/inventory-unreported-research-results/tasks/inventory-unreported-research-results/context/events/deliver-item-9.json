@@ -30,6 +30,12 @@
       },
       {
         "number": 2,
+        "asset_id": "routing-sheet",
+        "at": "2026-09-10T08:55:00-04:00",
+        "source": "Delivery"
+      },
+      {
+        "number": 3,
         "asset_id": "doc-13",
         "at": "2026-09-10T08:55:00-04:00",
         "source": "Delivery"

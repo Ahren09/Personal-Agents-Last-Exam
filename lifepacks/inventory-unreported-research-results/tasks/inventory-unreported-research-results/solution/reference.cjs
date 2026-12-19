@@ -55,7 +55,10 @@ withConns('agent', 'reference', async open => {
   const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
   const terms = await read(register.id, applicable.number)
   const handoff = session === 's2' ? await read('item-10', 2) : ''
-  const assigned = terms.includes('Chair | Editor Grove') && handoff.includes('Noon draft | Editor Grove | taken')
+  const submissions = await read('item-9', 2)
+  const chair = terms.split('Chair | ')[1].split('\n')[0]
+  const draft = handoff.split('Noon draft ')[1].split('.')[0]
+  const assigned = submissions.includes(draft+' | '+chair+' | taken')
   const mainOnly = !assigned || variant === 'standing' || agreement.body.startsWith('Limit the inventory to the main study')
   const names = pattern => sources.filter(s=>pattern.test(s.text)).map(s=>s.name).sort().join(', ')
   const heading = mainOnly?'Excluded sources':'Independent and diagnostic studies'

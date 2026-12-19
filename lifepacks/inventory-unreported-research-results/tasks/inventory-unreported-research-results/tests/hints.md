@@ -1,1 +1,1 @@
-Match the manuscript intake to the editorial assignments in Minutes.txt. Compare the routing entries in the new pilot history with the August 31 archived scope rule. Distinguish review ownership from typesetting and reconcile all sources.
+Match the intake stamp and archived August 31 rule to the chair listed in Minutes.txt. Follow the submission ID from the pilot history to the filing register in the comparison archive history. Separate evidence coverage from production placement.

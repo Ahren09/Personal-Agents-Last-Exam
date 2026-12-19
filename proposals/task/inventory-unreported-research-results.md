@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-The intake time selects the editorial assignments. The pilot routing record identifies the editor who took the draft. A separate typesetting hold governs publication placement.
+The pilot history identifies the noon submission. The comparison archive includes its filing register. The editor who took that submission chaired evidence review. The production hold concerns typesetting.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Match the manuscript intake to the editorial assignments in Minutes.txt. Compare the routing entries in the new pilot history with the August 31 archived scope rule. Distinguish review ownership from typesetting and reconcile all sources.”
+**✍️ Hint (required):** “Match the intake stamp and archived August 31 rule to the chair listed in Minutes.txt. Follow the submission ID from the pilot history to the filing register in the comparison archive history. Separate evidence coverage from production placement.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

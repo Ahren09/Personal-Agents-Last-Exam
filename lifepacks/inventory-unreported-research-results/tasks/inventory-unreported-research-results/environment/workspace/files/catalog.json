@@ -972,8 +972,55 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 223,
-        "sha256": "367cd8abaae0ab5e83658fa5b2825f6679c1a150b3dbea11e957bd7038b6ef8c"
+        "bytes": 186,
+        "sha256": "1da2e4056d0815a13f90f0fa5523f9a1a7f297a18eb9f5268ad576702f270381"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "routing-sheet",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "item-9"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/routing-sheet.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 143,
+        "sha256": "2e0d747d80ac0ba8110b9093dbded33e9bb91028e6c7ff24f46739914bc43ca4"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
