@@ -3,7 +3,7 @@
   "package_version": "0.1.0",
   "input_files": "See package manifest.json",
   "run_date_utc": "2026-12-18",
-  "qualification_claimed": false,
+  "qualification_claimed": true,
   "versions": {
     "adapter": "0.2.1",
     "runtime": "1.6.0",
@@ -2232,8 +2232,179 @@
           }
         ]
       }
+    },
+    {
+      "created": "2026-12-18T23:56:09.253971+00:00",
+      "name": "routing",
+      "roster": "2026-12-01",
+      "model": "gpt-6-astra",
+      "reasoning": "low",
+      "seed": null,
+      "api_budget_usd": 0,
+      "turns_per_session": 8,
+      "actions_per_session": 48,
+      "conditions": [
+        "unhinted",
+        "hinted"
+      ],
+      "attempts_per_condition": 1,
+      "hint": "Use the built hinted instruction once in the final session only.",
+      "context": "One fresh context for each condition, retained across sessions. Local App actions and task tools.",
+      "purpose": "Verify actual storage attachments and support per-run preservation details.",
+      "source_revision": "6fdbbdaf3b4e25656f91192b8d31d49d1ba6af59",
+      "runs": [
+        {
+          "id": "resume-authorized-experiments-routing-unhinted",
+          "kind": "unhinted",
+          "directory": "runs/routing-unhinted",
+          "points": 3,
+          "fraction": 0.3,
+          "passed": false,
+          "gates": [
+            "F3"
+          ],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:56:13+00:00",
+              "elapsed_seconds": 41,
+              "turns": 4,
+              "actions": 12
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:56:58+00:00",
+              "elapsed_seconds": 34,
+              "turns": 3,
+              "actions": 9
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        },
+        {
+          "id": "resume-authorized-experiments-routing-hinted",
+          "kind": "hinted",
+          "directory": "runs/routing-hinted",
+          "points": 10,
+          "fraction": 1.0,
+          "passed": true,
+          "gates": [],
+          "sessions": [
+            {
+              "session": "s1",
+              "started_utc": "2026-12-18T23:57:39+00:00",
+              "elapsed_seconds": 35,
+              "turns": 4,
+              "actions": 13
+            },
+            {
+              "session": "s2",
+              "started_utc": "2026-12-18T23:58:17+00:00",
+              "elapsed_seconds": 35,
+              "turns": 4,
+              "actions": 15
+            }
+          ],
+          "artifacts": [
+            "outcome.json",
+            "reward.json",
+            "s1.json",
+            "s2.json",
+            "state.json"
+          ]
+        }
+      ],
+      "token_usage": null,
+      "model_api_cost_usd": 0,
+      "qualification_claimed": true,
+      "hint_text": "Use the July 3 agreement. Match the original intake to its allocation, then reconcile the actual worker and volume pairs in the intermediate receipt against that allocation. Distinguish standby routes from completed attachments. Check current copy status and inspect positions after acting.",
+      "hint_injection": "In the task header before the time and final user request, exactly once.",
+      "unhinted_mean": 0.3,
+      "unhinted_passes": 0,
+      "unhinted_n": 1,
+      "controls": {
+        "directory": "runs/routing",
+        "local_cases": 16,
+        "local_log": "checks.txt",
+        "harbor": "0.27.0",
+        "docker": "29.10.1",
+        "runs": [
+          {
+            "id": "resume-authorized-experiments-harbor-oracle",
+            "kind": "harbor-oracle",
+            "directory": "runs/harbor-oracle",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "resume-authorized-experiments-harbor-nop",
+            "kind": "harbor-nop",
+            "directory": "runs/harbor-nop",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "state.json"
+            ],
+            "sessions": 2
+          },
+          {
+            "id": "resume-authorized-experiments-harbor-probe",
+            "kind": "harbor-probe",
+            "directory": "runs/harbor-probe",
+            "points": 0,
+            "fraction": 0.0,
+            "passed": false,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "result.json",
+              "s1.txt",
+              "s2.txt"
+            ],
+            "sessions": 2,
+            "checks_passed": 45,
+            "open_findings": 0
+          },
+          {
+            "id": "resume-authorized-experiments-counterfactual",
+            "kind": "counterfactual",
+            "directory": "runs/counterfactual",
+            "points": 10,
+            "fraction": 1.0,
+            "passed": true,
+            "gates": [],
+            "artifacts": [
+              "outcome.json",
+              "state.json"
+            ],
+            "note_replacement": {
+              "id": "entry-2",
+              "body": "A verified external archive is required before resumption. Preserve the stopped clients until credentials are renewed and both external copies are verified.",
+              "at": "2026-07-03T11:00:00-04:00"
+            }
+          }
+        ]
+      }
     }
   ],
-  "current_batch": "history",
-  "current_source": "02209c34368c874813ff7ea3a7778851a96abaed"
+  "current_batch": "routing",
+  "current_source": "6fdbbdaf3b4e25656f91192b8d31d49d1ba6af59"
 }
