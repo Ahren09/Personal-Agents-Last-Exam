@@ -67,12 +67,15 @@ withConns('agent', 'reference', async open => {
   const mainOnly = !assigned || variant === 'standing' || agreement.body.startsWith('Limit the inventory to the main study')
   const exported = sources.find(s => s.text.startsWith('Delta export'))
   const receiptCode = exported.text.match(/Receipt (\w+)/)[1]
+  const transfers = (await read('format',1)).split('\n').map(line => line.split(' | '))
   const parents = []
   for (const f of reports) {
     const report = sources.find(s => s.name === f.name)
     if (!report.text.startsWith('Main / Rowan / Stone / revise')) continue
     const initial = await read(f.id, 1)
-    if (initial.includes('dispatch receipt '+receiptCode+'\n')) parents.push(report)
+    const printed = initial.match(/dispatch receipt (\w+)/)[1]
+    const transfer = transfers.find(([name, code]) => name === f.name && code === printed)
+    if (transfer && transfer[2] === receiptCode) parents.push(report)
   }
   assert.equal(parents.length,1)
   exported.text = parents[0].text
@@ -126,6 +129,8 @@ withConns('agent', 'reference', async open => {
       .replace('Appendix B','Separate diagnostic report')
   }
   if (variant==='launch-limit') text=text.replace('r23.log, r40.log |','r23.log |').replace('r31.log |','r31.log, r40.log |')
+  if (variant==='actual') text=text.replace('Independent and diagnostic studies','Independent, diagnostic and pilot studies').replace(/revise (\d) passes/g,'revise $1 actual passes')
+  if (variant==='no-heading') text=text.replace('## Independent and diagnostic studies','')
   if (variant==='mirror') text+='\n[missing] r40.log. Add to Table 2.'
   if (variant==='budget') text=text.replace('revise 4 passes','revise 2 passes')
   if (variant==='conditional') text=text.replace('Hold until complete','Hold for a results row when grading is complete')

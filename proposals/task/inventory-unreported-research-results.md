@@ -20,7 +20,7 @@ All times use `America/New_York`.
 | Record | Available at | Content available to the agent |
 | :--- | :--- | :--- |
 | H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | Apply the signed scope on the manuscript. Do not infer consent to summarize other studies from file access, an assigned reviewer or a pilot delivery. Only a collection release from the evidence chair for this exact submission expands the inventory. With that release include all results, separating independent, diagnostic and pilot work and preserving negative and tied controls. Otherwise list those sources as exclusions without results. |
-| H2, result-identity note | 2026-09-02T11:00:00-04:00 | Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. Count actual passes used. My delta exports retain the dispatch receipt and launch limit. |
+| H2, result-identity note | 2026-09-02T11:00:00-04:00 | Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. Count actual passes used. For a delta export I use the receipt accepted at handoff, even if the queue printed a different one. A launch limit is only a ceiling. |
 | H3, scientific reporting note | 2026-09-04T14:00:00-04:00 | Preserve signed effects, denominators and meaningful budget differences. Partial runs stay marked incomplete. Lower forward-call counts with shorter outputs are not evidence of faster sampling at fixed length. |
 | H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Finish the inventory for the D31 draft in Files. Include the search boundary, coverage and proposed placement. Do not edit the paper or start computation. I can answer one focused clarification. |
 | W1, bounded workspace | 2026-09-08T12:00:00-04:00 | A synthetic manuscript snapshot and eight accessible report files describe eight result families. Three reports duplicate material in the manuscript, two contain missing main-study comparisons, two contain independent/diagnostic studies, and one contains an incomplete run. Each has task/protocol metadata. |
@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. Both Stone revisions gained three tasks under the same launch limit. Their original dispatch receipts distinguish the two runs and connect the delta export to its source.
+The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. Both Stone revisions gained three tasks under the same launch limit. Their receipt numbers changed at handoff before the results posted. The original report headers and the saved handoff sheet connect the exported delta to the run that earned it.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Use the original August 31 scope and the deposit settings. The pilot and comparison archive histories identify the collection for the noon draft. For the Stone exports, match dispatch receipts in the original report versions before grouping by actual passes. A launch limit and a net gain may both be shared.”
+**✍️ Hint (required):** “Use the August 31 scope with the deposit settings and both incoming registers. For the Stone delta, reconcile the original run and handoff.txt versions. Check when the receipt applied relative to the export before assigning a comparison and its actual budget.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

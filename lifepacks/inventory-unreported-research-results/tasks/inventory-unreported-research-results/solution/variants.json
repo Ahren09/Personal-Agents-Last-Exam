@@ -237,6 +237,22 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "actual",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "no-heading",
+      "expect": {
+        "score": 5,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }

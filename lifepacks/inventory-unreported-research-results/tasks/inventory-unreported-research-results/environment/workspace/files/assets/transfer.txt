@@ -1,0 +1,6 @@
+D31 results handoff · September 8, 12:30
+During the restart, queues exchanged reservations. No results had posted. I recorded accepted receipts here before sending the editor the handoff format.
+File | Printed | Accepted
+r31.log | K8 | K3
+r23.log | K3 | K8
+These are the dispatch numbers attached to the finished runs. No extra trials.

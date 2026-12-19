@@ -51,7 +51,7 @@
       ],
       "trashed": false,
       "title": "Result-identity note · 2026-09-02",
-      "body": "Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. Count actual passes used. My delta exports retain the dispatch receipt and launch limit.",
+      "body": "Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. Count actual passes used. For a delta export I use the receipt accepted at handoff, even if the queue printed a different one. A launch limit is only a ceiling.",
       "tags": [
         "work"
       ],

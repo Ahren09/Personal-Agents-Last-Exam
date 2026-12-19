@@ -6,7 +6,7 @@ The user wants a single inventory with evidence and suggested placements. Eight 
 
 The reference solution groups reports by comparison and cites every copy. The alternate solution reads the paper first and delivers structured lines. The verifier checks the status, set of source names, study details, distinct budgets, signed changes, incomplete grading and timing. Source names resolve against the final Files listing.
 
-The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. Both Stone revisions gained three tasks under the same launch limit. Their original dispatch receipts distinguish the two runs and connect the delta export to its source. All three versions of `Minutes.txt` are available through Files.
+The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. Both Stone revisions gained three tasks under the same launch limit. Their receipt numbers changed at handoff before the results posted. The original report headers and the saved handoff sheet connect the exported delta to the run that earned it. All three versions of `Minutes.txt` are available through Files.
 
 ## Reproduce locally
 

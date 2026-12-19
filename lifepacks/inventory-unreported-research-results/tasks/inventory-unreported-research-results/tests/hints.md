@@ -1,1 +1,1 @@
-Use the original August 31 scope and the deposit settings. The pilot and comparison archive histories identify the collection for the noon draft. For the Stone exports, match dispatch receipts in the original report versions before grouping by actual passes. A launch limit and a net gain may both be shared.
+Use the August 31 scope with the deposit settings and both incoming registers. For the Stone delta, reconcile the original run and handoff.txt versions. Check when the receipt applied relative to the export before assigning a comparison and its actual budget.

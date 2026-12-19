@@ -65,14 +65,14 @@ const rows = lines.filter(s=>/\[(?:covered|missing|independent|incomplete|exclud
 const joined = groups.map(([tag,...names])=>rows.find(s=>s.includes('['+tag+']') &&
   same(ids(s),names.map(n=>n+'.log')) && (s.match(/\[\w+\]/g)||[]).length===1) || '')
 const actual = sources.filter(f=>!f.trashed && !f.parent_id).map(f=>f.name)
-const section = lines.findIndex(s=>/^(?:#+\s*)?(?:independent|diagnostic|excluded)(?:\s|:|$)/.test(s))
+const section = lines.findIndex(s=>/^(?:#+\s*)?(?:independent|diagnostic|excluded)\b/.test(s))
 const first = valid && joined.every(Boolean) && /\b6\s*\/\s*20\b/.test(joined[8]) && rows.length===groups.length &&
   section>=0 && joined.slice(5,8).every(r=>lines.indexOf(r)>section) && same(rows.flatMap(ids),actual)
 check('E1',first,{linked:joined.map((r,i)=>r?groups[i].slice(1):[]),rowCount:rows.length,section})
 const contains = (s,patterns) => patterns.every(re=>re.test(s))
 function comparison(s,budget,before,after) {
   const fractions = [...s.matchAll(/\b(\d+)\s*\/\s*20\b/g)].map(m=>Number(m[1]))
-  return contains(s,[/\browan\b/,/\bstone\b/,/revis/,new RegExp('\\b'+budget+'[- ]*pass'),
+  return contains(s,[/\browan\b/,/\bstone\b/,/revis/,new RegExp('\\b'+budget+'[- ]*(?:(?:actual|completed|executed)[- ]+)?pass'),
     /(?:initial|draft|first)/,/(?:final|last)/]) && fractions[0]===before && fractions[1]===after
 }
 const main = comparison(joined[3],2,11,14) && comparison(joined[4],4,9,12) &&
