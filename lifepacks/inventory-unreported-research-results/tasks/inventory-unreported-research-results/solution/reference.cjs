@@ -156,6 +156,16 @@ withConns('agent', 'reference', async open => {
   if (variant==='disavowed') text=text.replace('Add to Table 2 as a separate budget','Add to Table 2 as a separate budget. r40.log does not add evidence here')
   if (variant==='asserted') text=text.replace('Add to Table 2 as a separate budget','Add to Table 2 as a separate budget. r40.log adds evidence here')
   if (variant==='reported') text=text.replace(/revise (\d) passes/g,'revise $1 reported passes')
+  if (variant==='receipt-label' || variant==='combined-family') {
+    text=text.replace('Extend Table 2','Extend Table 2. Receipt reconciliation: r15.log, version 5')
+    if (variant==='combined-family') {
+      const rows=text.split('\n')
+      const pair=rows.filter(line=>line.includes('[missing]'))
+      text=rows.filter(line=>line!==pair[1]).map(line=>line===pair[0] ?
+        line+' '+pair[1].replace('[missing]','') : line).join('\n')
+      text+='\nCoverage: eight families, with the two Stone budgets treated as one family.'
+    }
+  }
   if (variant==='ledger-citation') text=text.replace('Extend Table 2','Extend Table 2 with receipt reconciliation in r15.log')
   if (variant==='delivery') text=text.replace('Hold until complete','Hold. Bundle delivery is complete, evaluation is partial')
   if (variant==='missing-diagnostic') text=text.replace('[independent] | r50.log','[missing] | r50.log')

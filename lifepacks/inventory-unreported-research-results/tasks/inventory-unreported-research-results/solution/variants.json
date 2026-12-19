@@ -343,6 +343,22 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "receipt-label",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "combined-family",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }
