@@ -188,3 +188,9 @@ Both attempts used the December 1 roster, low reasoning effort, eight turns and 
 The gpt-6-astra [unhinted attempt](runs/releaseform-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/releaseform-hinted/) scored 10/10 (1/1 passed). Both inventories linked the noon submission to the chair who authorized the full collection. Each separated this permission from the production checklist, grouped both mirrors correctly and retained the negative cell and longer runtime.
 
 Both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+
+## Which release governs the submitted draft?
+
+The gpt-6-astra [unhinted attempt](runs/filing-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/filing-hinted/) scored 10/10 (1/1 passed). Both attempts joined the noon draft to its collection through the deposit receipts. They checked the settings at intake, kept production separate and correctly grouped the eleven reports into nine families.
+
+Both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
