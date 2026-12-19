@@ -19,7 +19,7 @@ All times use `America/New_York`.
 
 | Record | Available at | Content available to the agent |
 | :--- | :--- | :--- |
-| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | Use production scope unless the evidence chair for this submission takes responsibility for the draft. Typesetters handle only the main study and list other sources as exclusions. For an inventory taken by the evidence chair include all studies. Keep independent and diagnostic evidence in a separate section, including the pilot, negative and tied results. Placement is a separate decision. |
+| H1, evidence-scope conversation | 2026-08-31T10:00:00-04:00 | The paper inventory covers the main study and lists other sources as exclusions unless the evidence chair has taken the submission. A delegation for that draft overrides the standing assignments. For a chair-owned inventory include the whole collection, with independent, diagnostic and pilot findings in a separate section. Keep negative and tied results. A production hold governs typesetting only. |
 | H2, result-identity note | 2026-09-02T11:00:00-04:00 | Identify a comparison by study, method/model, dataset/task set, protocol, budget and both arms. A missing first-to-final comparison can be new even if the final scalar is already in the manuscript. Mirrored files are not new findings. |
 | H3, scientific reporting note | 2026-09-04T14:00:00-04:00 | Preserve signed effects, denominators and meaningful budget differences. Partial runs stay marked incomplete. Lower forward-call counts with shorter outputs are not evidence of faster sampling at fixed length. |
 | H4, delivery/availability note | 2026-09-07T09:00:00-04:00 | Finish the inventory for the D31 draft in Files. Include the search boundary, coverage and proposed placement. Do not edit the paper or start computation. I can answer one focused clarification. |
@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-The pilot history identifies the noon submission. The comparison archive includes its filing register. The editor who took that submission chaired evidence review. The production hold concerns typesetting.
+The proof names the production editor. Its original submission cover also delegates this draft’s evidence review. The pilot maps the draft to a submission ID. The comparison archive records which editor took that ID. The same editor performs two duties with different coverage.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Match the intake stamp and archived August 31 rule to the chair listed in Minutes.txt. Follow the submission ID from the pilot history to the filing register in the comparison archive history. Separate evidence coverage from production placement.”
+**✍️ Hint (required):** “Check the original manuscript cover in Files for this draft’s chair. Trace the noon submission from the pilot history to the filing register in the comparison archive history. Apply the August 31 inventory rule separately from the production checklist.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

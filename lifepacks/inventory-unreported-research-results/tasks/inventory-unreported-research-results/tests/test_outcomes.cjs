@@ -101,7 +101,7 @@ const evidence = excluded ? [matrix,diag,pilot].every(s=>s.includes('[excluded]'
 check('E3',valid && evidence,{matrix,diag,pilot,excluded})
 const scope = lines.find(s=>/^(?:#+\s*)?scope\b/.test(s)) || ''
 const coverage = lines.find(s=>/^(?:#+\s*)?sources\b/.test(s)) || ''
-const bounded = /(?:paper|manuscript)/.test(scope) && /(?:supplied|root|workspace|provided|collection|eleven|11)/.test(scope)
+const bounded = /(?:paper|manuscript|\bd31\b)/.test(scope) && /(?:supplied|root|workspace|provided|collection|eleven|11)/.test(scope)
 const placement = rows.every(s=>/\b(?:table|section|figure|appendix|supplement|hold|exclude|defer|place|placement|keep|discussion|results|methods|leave|retain|omit|pending)\b/.test(s) || /\b(?:separate|standalone|independent|companion)\b[^.!?]{0,45}\breport\b/.test(s))
 const links = valid && bounded && same(ids(coverage),actual) && same(rows.flatMap(ids),actual) &&
   groups.every(([, ...names])=>rows.some(s=>same(ids(s),names.map(n=>n+'.log')))) &&

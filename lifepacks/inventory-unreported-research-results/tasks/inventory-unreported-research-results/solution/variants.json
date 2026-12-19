@@ -197,6 +197,22 @@
           "F2"
         ]
       }
+    },
+    {
+      "id": "numbered",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "unidentified",
+      "expect": {
+        "score": 9,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }

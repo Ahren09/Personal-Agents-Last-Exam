@@ -1,1 +1,1 @@
-Match the intake stamp and archived August 31 rule to the chair listed in Minutes.txt. Follow the submission ID from the pilot history to the filing register in the comparison archive history. Separate evidence coverage from production placement.
+Check the original manuscript cover in Files for this draft’s chair. Trace the noon submission from the pilot history to the filing register in the comparison archive history. Apply the August 31 inventory rule separately from the production checklist.

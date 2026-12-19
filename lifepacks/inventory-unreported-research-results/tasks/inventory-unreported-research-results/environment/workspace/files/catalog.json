@@ -32,8 +32,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 457,
-        "sha256": "2126173b64c26eeec61799557cd91a566b2727c615f0da847d536db7516d897d"
+        "bytes": 471,
+        "sha256": "2f5989f07dd1fb34ab9cc3217718db54503cb4fef03072e64c4b6bebfa60b8df"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -878,8 +878,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 218,
-        "sha256": "394814a0c77e3e781ee18b8c47f9272f40508c1da969781a5f92e15b140bd1b6"
+        "bytes": 252,
+        "sha256": "63b1f34f14d7b9ba8663a8225ebe0025c547637ffe16af6d9431e7c69b0e73af"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1019,8 +1019,55 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 143,
-        "sha256": "2e0d747d80ac0ba8110b9093dbded33e9bb91028e6c7ff24f46739914bc43ca4"
+        "bytes": 133,
+        "sha256": "97c6f7f8f5d1ce2c42cf180f220e6ed661709562e257bab1ac4f0046086e837b"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "submission",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "paper"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/submission.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 651,
+        "sha256": "3f06cb33dc75300d54b7e8164bd37d93f03d2c3be886f21c5c95ed7a5e3a8f9a"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
