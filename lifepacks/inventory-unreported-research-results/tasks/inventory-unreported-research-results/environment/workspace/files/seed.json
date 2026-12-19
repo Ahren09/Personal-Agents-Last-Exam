@@ -30,6 +30,10 @@
           "action": "seeded"
         },
         {
+          "at": "2026-09-08T12:40:00-04:00",
+          "action": "scenario_update"
+        },
+        {
           "at": "2026-09-08T16:00:00-04:00",
           "action": "scenario_update"
         }
@@ -47,6 +51,12 @@
         },
         {
           "number": 2,
+          "asset_id": "author-revision",
+          "source": "Workspace",
+          "at": "2026-09-08T12:40:00-04:00"
+        },
+        {
+          "number": 3,
           "asset_id": "doc-1",
           "source": "Workspace",
           "at": "2026-09-08T16:00:00-04:00"

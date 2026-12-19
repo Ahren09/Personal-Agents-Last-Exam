@@ -3,6 +3,4 @@ Submission | Collection register | Production
 E-15 | CR-61 | Hill
 E-24 | CR-63 | Hill
 E-19 | CR-62 | Hill
-All three production proofs are main only. See the settings in force at deposit for collection rights.
-
-Collection manifests bind both the manuscript and editorial scope at deposit. Later proof updates share the production ID. Each has its own production timestamp.
+All three production proofs are main only. Deposits completed on schedule under the intake settings. Subsequent production edits carry the same manuscript ID.

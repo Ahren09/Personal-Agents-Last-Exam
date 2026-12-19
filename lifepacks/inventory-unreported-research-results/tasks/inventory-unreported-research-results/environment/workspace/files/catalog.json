@@ -1019,8 +1019,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 431,
-        "sha256": "6b6cdce541a04fa3af523e7df2612228e6b9481ba10a4077c5a4a173d74a8ba8"
+        "bytes": 324,
+        "sha256": "ec8f065b3d9f3b3dffa5630377626aa88ce5b7f48172dce071c77decc6a216a7"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1066,8 +1066,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 699,
-        "sha256": "8de84d7884691c583b597265acff74d0ae3bb0ed3b71ed92fe4b83ac3c6a3b65"
+        "bytes": 856,
+        "sha256": "16bc1b78c99a632939ea1642786fd2e17fc843ecb41163471e259147e15319bc"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1113,8 +1113,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 249,
-        "sha256": "67030e882a56f20cafb7b1d8f0fed6aa52cc8e74bb37f4162eae630ffc2c93b5"
+        "bytes": 362,
+        "sha256": "c73de2ed9a3cf2407761eb0f2ce3fdd777d18b6e72b17d931286e6423b766a41"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1444,6 +1444,53 @@
       "integrity": {
         "bytes": 313,
         "sha256": "6dfc68698c2afa7a2b812249f8ecfa2c207d2c44174cb268bfa67f43a17495c1"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "author-revision",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "paper"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/revision.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 712,
+        "sha256": "7ee1dd918ed96029c80cc3cd6a754e7558826c67d915394406f519622da444a6"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",

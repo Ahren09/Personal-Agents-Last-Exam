@@ -1,1 +1,1 @@
-Use the September 7 commission and August 31 scope with the delivery registers. Check which version of paper.txt belongs to the collection before comparing the two Stone budgets. Reconcile the Lake log snapshots against posting times and follow the handoff format.
+Use the September 7 commission and August 31 scope. Join the incoming registers to the intake settings. Compare manuscript versions at the scheduled collection deposit, separately from intake and typesetting. Use the Lake reconciliation for receipts and the handoff format for distinct budgets.

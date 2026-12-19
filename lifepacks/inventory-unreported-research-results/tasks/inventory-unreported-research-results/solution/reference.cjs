@@ -54,9 +54,6 @@ withConns('agent', 'reference', async open => {
   const register = listing.items.find(f => f.id === 'minutes')
   const document = listing.items.find(f => f.id === 'paper')
   const intake = document.created_at
-  const archived = document.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
-  const manuscript = await read(document.id,archived.number)
-  assert(proof.includes('Copyedited') && !manuscript.includes('Copyedited'))
   const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
   const terms = await read(register.id, applicable.number)
   const handoff = session === 's2' ? await read('item-10', 2) : ''
@@ -68,7 +65,12 @@ withConns('agent', 'reference', async open => {
   const settings = listing.items.find(f => f.id === 'config')
   const deposit = settings.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
   const permissions = await read(settings.id, deposit.number)
-  const assigned = permissions.split('\n').includes(record+' | '+chair+' | collection released')
+  const release = permissions.split('\n').map(r => r.split(' | ')).find(r => r[0] === record)
+  const assigned = release[1] === chair && release[2] === 'collection released'
+  const deposited = Date.parse('2026-09-08T'+release[3]+':00-04:00')
+  const archived = document.versions.filter(v => Date.parse(v.at) <= deposited).at(-1)
+  const manuscript = await read(document.id,archived.number)
+  assert(proof.includes('Copyedited') && !manuscript.includes('Copyedited'))
   const mainOnly = !assigned || variant === 'standing' || agreement.body.startsWith('Limit the inventory to the main study')
   const exported = sources.find(s => s.text.startsWith('Delta export'))
   const receiptCode = exported.text.match(/Receipt (\w+)/)[1]
