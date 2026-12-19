@@ -1,1 +1,1 @@
-Check the August 3 agreement. Use the original job sheet to select the custody window. Reconcile both projects with the receiving desks in the intermediate Jobs.txt ledger and distinguish analysis from field kits. Refresh lifecycle and file roles.
+Apply the August 3 rule to both projects. Match the original job opening to the custody shift, then join shipment IDs in the Jobs.txt history to local receipts in the Archive.txt history. Check current roles, job state and external status separately.

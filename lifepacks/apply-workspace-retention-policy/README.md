@@ -4,7 +4,7 @@ The final handoff must reflect the six late arrivals and the expired archive aut
 
 The workspace, people and records are synthetic. See [history](demo/apply-workspace-retention-policy/evidence/history.json) for the local dates before the first request. The count excludes the rollout and scheduled deliveries. [Validation notes](demo/apply-workspace-retention-policy/evidence/failure-analysis.md) describe what the controls and any pilot runs measure.
 
-The job sheet and the equipment register separate the receiving teams for analysis and field kits. Both analysis desks have acknowledged their work when W2 arrives. The field kits still have separate holds. All three versions of `Custody.txt` are available through Files.
+A shipment number connects the job sheet to each receiving desk. The archive history preserves local receipts as well as the later notice about external access. Both analysis shipments were received. Field shipments remain on hold. All three versions of `Custody.txt` are available through Files.
 
 ## Reproduce from the repository root
 

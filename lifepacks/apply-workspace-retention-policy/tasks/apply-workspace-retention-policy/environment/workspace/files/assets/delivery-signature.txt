@@ -1,6 +1,1 @@
-Preparation intake ledger, L14. Latest status per project and work type.
-Teal | field kit | Harbour | held
-Heron | analysis | Estuary | received
-Heron | field kit | Harbour | held
-Teal | analysis | Reed | received
-The job summary follows after preparation closes.
+L14 preparation ledger. Heron analysis shipment H-17, Teal analysis shipment T-29. Field shipments H-18 and T-30 remain on hold. Live input indexes stay on the laptop.

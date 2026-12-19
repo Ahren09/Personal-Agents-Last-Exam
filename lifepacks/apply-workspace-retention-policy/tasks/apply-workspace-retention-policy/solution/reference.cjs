@@ -54,10 +54,12 @@ withConns('agent', 'reference', async open => {
   const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
   const terms = await read(register.id, applicable.number)
   const handoff = session === 's2' ? await read('job', 2) : ''
+  const receipts = await read('archive', 2)
   const assigned = ['Heron', 'Teal'].every(project => {
     const row = terms.split('\n').find(line => line.startsWith(project+' | '))
     const desk = row?.split(' | ')[1]
-    return desk && handoff.includes(project+' | analysis | '+desk+' | received')
+    const shipment = handoff.split(project+' analysis shipment ')[1]?.split(/[,.]/)[0]
+    return desk && shipment && receipts.includes(desk+' | '+shipment+' | received')
   })
   const keep = !assigned || variant === 'standing' || agreement.body.startsWith('Retain closed source')
   const selected=inventory.filter(r=>variant==='large'? r.bytes>=24576 :

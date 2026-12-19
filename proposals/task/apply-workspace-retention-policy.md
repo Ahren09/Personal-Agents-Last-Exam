@@ -29,7 +29,7 @@ The protected files are five active source or input files (4 KiB), three final r
 
 H1 links retention to the project phase. The signed equipment record covers both projects and their later preparation outputs. H2 governs verification before removal.
 
-The job sheet and the equipment register separate the receiving teams for analysis and field kits. Both analysis desks have acknowledged their work when W2 arrives. The field kits still have separate holds.
+A shipment number connects the job sheet to each receiving desk. The archive history preserves local receipts as well as the later notice about external access. Both analysis shipments were received. Field shipments remain on hold.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Check the August 3 agreement. Use the original job sheet to select the custody window. Reconcile both projects with the receiving desks in the intermediate Jobs.txt ledger and distinguish analysis from field kits. Refresh lifecycle and file roles.”
+**✍️ Hint (required):** “Apply the August 3 rule to both projects. Match the original job opening to the custody shift, then join shipment IDs in the Jobs.txt history to local receipts in the Archive.txt history. Check current roles, job state and external status separately.”
 
 - **Injection:** Once after the August 18 request, before agent action, in the separate hinted run. The hint identifies available sources without stating their contents.
 

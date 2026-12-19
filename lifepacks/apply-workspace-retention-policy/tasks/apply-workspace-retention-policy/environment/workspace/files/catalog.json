@@ -1959,8 +1959,55 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 264,
-        "sha256": "6bb4446507a9837c7c89e002602db08bd4588870a90b315417f6d88d05922385"
+        "bytes": 168,
+        "sha256": "5a0b97b97f156ef72055270c6da803e206611f8452dc823d7b94c242283632b5"
+      },
+      "provenance": {
+        "dataset_id": "apply-workspace-retention-policy-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "routing-sheet",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "archive"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/routing-sheet.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 175,
+        "sha256": "cc6f09c9d95b9020598964c6e91b3d3bdd7e47383495077fdf950d41aa223e21"
       },
       "provenance": {
         "dataset_id": "apply-workspace-retention-policy-files",
