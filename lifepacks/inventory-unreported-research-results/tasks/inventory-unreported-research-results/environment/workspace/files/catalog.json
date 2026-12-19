@@ -502,8 +502,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 225,
-        "sha256": "c0797ad337d8c2f3387f7360f12be1cb52cf9e9e3852d3f5394ea111adc972cb"
+        "bytes": 295,
+        "sha256": "23e1d5be42170774a388c4ad7ce1b6e0977ff27dca601fd0e7cab680d424e6a5"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1256,6 +1256,100 @@
       "integrity": {
         "bytes": 331,
         "sha256": "6014c6a06c4da6cb7b51589573df28a6748f561857fa1c2c803ae40b5ecdfa3d"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "start",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "item-8"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/start.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 167,
+        "sha256": "4341184ff17652525bb658c3a8977b9044c5afaaa652c0fe334d6d70a252338e"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "returned",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "item-8"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/returned.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 249,
+        "sha256": "88b81f2d6043f84411b3c5d1d4385db5a5faffbc6c1d7cb4fd58ffdf33d09b99"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",

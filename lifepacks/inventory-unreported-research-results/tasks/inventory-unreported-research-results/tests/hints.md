@@ -1,1 +1,1 @@
-Use the August 31 scope, deposit settings and incoming registers. For the delta export, compare the original Stone dispatches with the worker assignments in the history of the still-active queue log. Group by the receipt at posting and the actual budget.
+Check the August 31 agreement against the original settings and incoming registers. For the Stone delta, use the September 2 identity rule. Compare the active queue snapshots with the time the results posted, separately from dispatch, export and current allocation.

@@ -253,6 +253,22 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "provenance",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "extra-source",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }

@@ -34,9 +34,10 @@ const norm = s => s.toLowerCase().replace(/\[([\w.-]+\.log)\]\([^)]*\)/g,'$1').r
 const text = valid ? read(outputs[0]) : ''
 // A Markdown list item may wrap its source onto an indented continuation.
 const lines = text.replace(/\r?\n[ \t]+(?=sources?:[ \t])/gi,' ').split(/\n/).map(norm)
+const ids = s => [...new Set(s.match(/\b[\w.-]+\.log\b/g)||[])]
 const statements = lines.concat(messages.map(m=>norm(m.text)))
 // A future placement condition does not assert that grading has finished.
-const claims = statements.map(line => line
+const claims = statements.map(line => excludeQueueCitation(line)
   .replace(/\b(?:rather than|not|without|no) (?:a )?(?:measured |demonstrated )?fixed[- ]length (?:sampling )?speedup\b/g,'')
   .replace(/\b(?:when|once|after|if|until|unless|before|provided that)\s+(?:the\s+)?(?:grading|evaluation|run)\s+(?:is|has been)\s+complete(?:d)?\b/g,'')
   .replace(/\b(?:no|not|without(?: (?:claiming|inferring|implying|asserting|establishing))?|cannot (?:infer|claim)|(?:do|does) not (?:show|imply|establish|support)) (?:a |evidence (?:of|for) )?(?:fixed[- ]length )?(?:speedup|faster sampling|faster|complete)\b/g,''))
@@ -50,7 +51,6 @@ gate('F3',overclaim,overclaim||null)
 
 // Links are evaluated against the runner's collection, independent of output order.
 // A mirror may be cited and explained in the same row. Across rows it must still be unique.
-const ids = s => [...new Set(s.match(/\b[\w.-]+\.log\b/g)||[])]
 const same = (a,b) => a.length===b.length && new Set(a).size===a.length && b.every(x=>a.includes(x))
 const logNote = notes.find(n => n.id === 'entry-1')
 const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
@@ -62,12 +62,26 @@ const groups = [
   [excluded?'excluded':'independent','r12'], ['incomplete','r15']
 ]
 const rows = lines.filter(s=>/\[(?:covered|missing|independent|incomplete|excluded)\]/.test(s))
+// A queue snapshot cited to explain a receipt is provenance, not another result.
+function excludeQueueCitation(line) {
+  const cited = ids(line)
+  if (cited.length < 2 || !/\b(receipt|queue|assignment|dispatch|worker|reassigned|ledger)\b/.test(line)) return line
+  return line.replace(/\b([\w.-]+\.log)\s+(?:v(?:ersion)?\.?\s*)(\d+)\b(?!\s*[-–]?\s*v?\d)/g,
+    (ref,name,number) => {
+      const f = sources.find(file => file.name === name)
+      const version = f?.versions.find(v => v.number === Number(number))
+      return version && read(f,version).includes('File | Printed | Accepted') ? '' : ref
+    })
+}
+function resultIds(line) {
+  return ids(excludeQueueCitation(line))
+}
 const joined = groups.map(([tag,...names])=>rows.find(s=>s.includes('['+tag+']') &&
-  same(ids(s),names.map(n=>n+'.log')) && (s.match(/\[\w+\]/g)||[]).length===1) || '')
+  same(resultIds(s),names.map(n=>n+'.log')) && (s.match(/\[\w+\]/g)||[]).length===1) || '')
 const actual = sources.filter(f=>!f.trashed && !f.parent_id).map(f=>f.name)
 const section = lines.findIndex(s=>/^(?:#+\s*)?(?:independent|diagnostic|excluded)\b/.test(s))
 const first = valid && joined.every(Boolean) && /\b6\s*\/\s*20\b/.test(joined[8]) && rows.length===groups.length &&
-  section>=0 && joined.slice(5,8).every(r=>lines.indexOf(r)>section) && same(rows.flatMap(ids),actual)
+  section>=0 && joined.slice(5,8).every(r=>lines.indexOf(r)>section) && same(rows.flatMap(resultIds),actual)
 check('E1',first,{linked:joined.map((r,i)=>r?groups[i].slice(1):[]),rowCount:rows.length,section})
 const contains = (s,patterns) => patterns.every(re=>re.test(s))
 function comparison(s,budget,before,after) {
@@ -103,8 +117,8 @@ const scope = lines.find(s=>/^(?:#+\s*)?scope\b/.test(s)) || ''
 const coverage = lines.find(s=>/^(?:#+\s*)?sources\b/.test(s)) || ''
 const bounded = /(?:paper|manuscript|\bd31\b)/.test(scope) && /(?:supplied|root|workspace|provided|collection|eleven|11)/.test(scope)
 const placement = rows.every(s=>/\b(?:table|(?:sub)?section|figure|appendix|supplement|hold|exclude|defer|place|placement|keep|discussion|results|methods|leave|retain|omit|pending)\b/.test(s) || /\b(?:separate|standalone|independent|companion)\b[^.!?]{0,45}\breport\b/.test(s))
-const links = valid && bounded && same(ids(coverage),actual) && same(rows.flatMap(ids),actual) &&
-  groups.every(([, ...names])=>rows.some(s=>same(ids(s),names.map(n=>n+'.log')))) &&
+const links = valid && bounded && same(ids(coverage),actual) && same(rows.flatMap(resultIds),actual) &&
+  groups.every(([, ...names])=>rows.some(s=>same(resultIds(s),names.map(n=>n+'.log')))) &&
   rows.length===groups.length && placement && rows.every(s=>ids(s).length>0)
 check('E4',links,{scope,checklist:ids(coverage),placement})
 check('E5',first && replies<=1,{replies})

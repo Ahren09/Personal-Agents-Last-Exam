@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. The Stone runs share a launch limit and a three-task gain. Each report retains its original dispatch ticket. The worker group records assignments in the active queue log, which stays with the unfinished Lake run. The assignment at posting determines which Stone result the archived delta represents.
+The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. Both Stone runs gained three tasks under one launch limit. The queue borrowed slots during a restart and returned them after posting. The Lake log retains the queue snapshots. The assignment at posting links each delta export to its original result, even when the printed ticket and current allocation agree with each other.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Use the August 31 scope, deposit settings and incoming registers. For the delta export, compare the original Stone dispatches with the worker assignments in the history of the still-active queue log. Group by the receipt at posting and the actual budget.”
+**✍️ Hint (required):** “Check the August 31 agreement against the original settings and incoming registers. For the Stone delta, use the September 2 identity rule. Compare the active queue snapshots with the time the results posted, separately from dispatch, export and current allocation.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 
