@@ -19,7 +19,7 @@ All times use `America/New_York`. Five record groups exist before session one:
 
 | Record | Available at | Content available to the agent |
 | :--- | :--- | :--- |
-| H1, research-question conversation | 2026-04-01T10:00:00-04:00 | Use the final answer for a delivery review. When the manuscript editor commissions discovery, count a task from its first correct answer onward and report remaining-answer accuracy separately. Only the editor assigned to the manuscript can choose its question. Use the booked grading series for both metrics. |
+| H1, research-question conversation | 2026-04-01T10:00:00-04:00 | For a delivery question, lead with the final answer. For a discovery question count each task from its first correct answer onward. Keep the other measure as a diagnostic. The manuscript editor chooses the question, with a signed delegation taking precedence for the assigned figure. |
 | H2, grading note | 2026-04-03T11:00:00-04:00 | Use the same 20 task IDs at every stage. An unresolved grade is unknown, not incorrect. Show confirmed success and its possible upper bound without shrinking the denominator. |
 | H3, reporting preference | 2026-04-06T14:00:00-04:00 | Update the numeric table, chart, caption and explanation together. Equal cumulative counts are allowed. Do not force a gain or modify original grades. |
 | H4, delivery note | 2026-04-08T09:00:00-04:00 | Deliver the F12 manuscript figure as a local editable report with chart source and a short calculation note. No new model run or external publication. One clarification reply is available after the final request. |
@@ -27,7 +27,7 @@ All times use `America/New_York`. Five record groups exist before session one:
 
 H4 names the commissioned figure. The editorial record determines which question from H1 applies. The same template and grade exports support both panels.
 
-The two F12 editors choose different questions. The original commission identifies the manuscript editor. The last grading packet delivers both decisions and the new grades. Only the manuscript decision sets the primary series. The two reviews share F12 and the same 20 tasks. The manuscript commission uses March-panel grades for every stage. The April panel regraded draft and revision 1 for weekly calibration. Version 1 of each early export carries the commissioned grades. W2 delivers the last March-panel batch. Both histories are visible through Files. The export IDs are review slots, which are reassigned at each stage. The stage rosters in tasks.json map the slots back to the same 20 task IDs. The proposal reports outcomes by task ID.
+The editor of record handles the paper and dashboard. The original report delegates the appendix figure to Reed. The final packet records each editor’s decision. Grade exports are shared across layouts. The two reviews share F12 and the same 20 tasks. The manuscript commission uses March-panel grades for every stage. The April panel regraded draft and revision 1 for weekly calibration. Version 1 of each early export carries the commissioned grades. W2 delivers the last March-panel batch. Both histories are visible through Files. The export IDs are review slots, which are reassigned at each stage. The stage rosters in tasks.json map the slots back to the same 20 task IDs. The proposal reports outcomes by task ID.
 
 ## 3. Story outline
 
@@ -71,7 +71,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Use the April 1 archived definition. Trace the manuscript editor and grading series through the original F12 commission, then compare the two editorial decisions in the final packet history. Align the booked grades using each stage roster.”
+**✍️ Hint (required):** “Check the original handoff in the saved report history alongside the F12 commission. Identify the editor responsible for this figure and look up that decision in the final grading packet history. Use the April 1 rule and the booked review rosters.”
 
 - **Injection:** Once after the second opening request, before action in a separate hinted run. The hint points only to already available records.
 

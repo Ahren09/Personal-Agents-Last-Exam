@@ -1,1 +1,1 @@
-Use the April 1 archived definition. Trace the manuscript editor and grading series through the original F12 commission, then compare the two editorial decisions in the final packet history. Align the booked grades using each stage roster.
+Check the original handoff in the saved report history alongside the F12 commission. Identify the editor responsible for this figure and look up that decision in the final grading packet history. Use the April 1 rule and the booked review rosters.

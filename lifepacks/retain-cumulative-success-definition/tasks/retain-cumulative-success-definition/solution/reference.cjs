@@ -79,7 +79,7 @@ withConns('agent', 'reference', async open => {
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
   const handoff = session === 's2' ? await read('batch-2', 2) : ''
   const editor = JSON.parse(handoff).decisions.find(row =>
-    register.includes('Manuscript question assigned to Editor '+row.editor+'.'))
+    row.editor === original.figure_editor)
   const assigned = editor.question === 'discovery'
   const latestFirst = !assigned || original.heading==='Delivery review' || agreement.body.startsWith('Prioritize the remaining answer') || variant === 'latest'
   const primary = latestFirst ? 'final-answer' : 'cumulative'
