@@ -29,7 +29,7 @@ One missing main-study comparison contains draft 11/20 to final 14/20, although 
 
 H4 identifies the commissioned inventory. The meeting minutes connect its ID to the review type in H1. The current paper still contains only the main study.
 
-The original cover limits production to the main study. The evidence chair can release other studies for the inventory. W2 contains the pilot register and the comparison archive with decisions on three different submissions. Only the decision for the noon draft applies here.
+The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited.
 
 ## 3. Story outline
 
@@ -75,7 +75,7 @@ Related work: [#34](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Read the August 31 exception to the signed scope. Match the intake window in Minutes.txt with the submission ID in the pilot history. Check the consent entries in the comparison archive history by ID and signing role. Keep inventory coverage separate from typesetting.”
+**✍️ Hint (required):** “Apply the August 31 agreement at the deposit time. Use Minutes.txt for signing roles. The pilot and comparison archive histories link the draft to its collection register. Look up that register in the settings saved at deposit, separately from the production export.”
 
 - **Injection:** Once after the final opening request, before action in the separate hinted run. The hint identifies records without giving family counts or classification answers.
 

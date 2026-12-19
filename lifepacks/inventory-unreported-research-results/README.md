@@ -6,7 +6,7 @@ The user wants a single inventory with evidence and suggested placements. Eight 
 
 The reference solution groups reports by comparison and cites every copy. The alternate solution reads the paper first and delivers structured lines. The verifier checks the status, set of source names, study details, distinct budgets, signed changes, incomplete grading and timing. Source names resolve against the final Files listing.
 
-The original cover limits production to the main study. The evidence chair can release other studies for the inventory. W2 contains the pilot register and the comparison archive with decisions on three different submissions. Only the decision for the noon draft applies here. All three versions of `Minutes.txt` are available through Files.
+The production proof covers the main study. The chair can separately release evidence for an inventory. The intake settings record those permissions by collection. W2 supplies the submission register and deposit receipts linking each draft to its collection. The noon draft retains the permissions in force when it was deposited. All three versions of `Minutes.txt` are available through Files.
 
 ## Reproduce locally
 

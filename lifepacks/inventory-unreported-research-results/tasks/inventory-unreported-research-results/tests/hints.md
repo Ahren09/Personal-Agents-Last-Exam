@@ -1,1 +1,1 @@
-Read the August 31 exception to the signed scope. Match the intake window in Minutes.txt with the submission ID in the pilot history. Check the consent entries in the comparison archive history by ID and signing role. Keep inventory coverage separate from typesetting.
+Apply the August 31 agreement at the deposit time. Use Minutes.txt for signing roles. The pilot and comparison archive histories link the draft to its collection register. Look up that register in the settings saved at deposit, separately from the production export.

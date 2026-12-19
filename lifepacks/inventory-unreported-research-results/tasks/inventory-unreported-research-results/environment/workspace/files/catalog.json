@@ -79,8 +79,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 148,
-        "sha256": "c507a4763adcaa6e2068fa7483ebc753c07222b9ebcb880e3824ec325165acda"
+        "bytes": 336,
+        "sha256": "0d6c9201b6f3860b6c2b24d9cb3d2b8d11bf0d31b49c77bf27a50524f05c174d"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1019,8 +1019,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 202,
-        "sha256": "8766d5000156ad3c108cf11c101d45a77b65a222caa6d376609267437d87fe8d"
+        "bytes": 268,
+        "sha256": "26bef29f78a927ab6fdc04297cba3c1d2ffd04bea67a05ab8f70bc19ed2bb852"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
@@ -1068,6 +1068,53 @@
       "integrity": {
         "bytes": 699,
         "sha256": "8de84d7884691c583b597265acff74d0ae3bb0ed3b71ed92fe4b83ac3c6a3b65"
+      },
+      "provenance": {
+        "dataset_id": "inventory-unreported-research-results-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "intake-settings",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "config"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/intake-settings.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 249,
+        "sha256": "67030e882a56f20cafb7b1d8f0fed6aa52cc8e74bb37f4162eae630ffc2c93b5"
       },
       "provenance": {
         "dataset_id": "inventory-unreported-research-results-files",
