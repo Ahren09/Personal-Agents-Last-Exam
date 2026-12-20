@@ -79,23 +79,23 @@ class ProposalHealthTests(unittest.TestCase):
         return report, api
 
     def test_assigned_pr_missing_gate_is_reported_without_calling_it_unreviewed(self):
-        report, api = self.check([proposal(399, requested_reviewers=[{"login": "haolun-wu"}])], missing={399})
+        report, api = self.check([proposal(399, requested_reviewers=[{"login": "linfeng-du"}])], missing={399})
         self.assertEqual([(f["code"], f["pr"]) for f in report["findings"]], [("gate_missing", 399)])
         self.assertFalse(any("timeline" in str(call) or "reviews" in str(call) for call in api.calls))
 
     def test_pending_gate_and_no_approval_label_are_not_automation_failures(self):
-        report, _ = self.check([proposal(423, requested_reviewers=[{"login": "haolun-wu"}])])
+        report, _ = self.check([proposal(423, requested_reviewers=[{"login": "linfeng-du"}])])
         self.assertEqual(report["findings"], [])
 
     def test_partial_status_write_and_contradictory_gate_pair_are_detected(self):
-        pulls = [proposal(n, requested_reviewers=[{"login": "haolun-wu"}]) for n in range(1, 6)]
+        pulls = [proposal(n, requested_reviewers=[{"login": "linfeng-du"}]) for n in range(1, 6)]
         report, _ = self.check(pulls, successes={1, 3}, statuses={1: "success", 4: "success"}, missing_status={5})
         self.assertEqual([(f["pr"], f["code"]) for f in report["findings"]],
                          [(3, "gate_inconsistent"), (4, "gate_inconsistent"), (5, "gate_missing")])
         self.assertEqual(report["findings"][-1]["missing_components"], ["StatusContext"])
 
     def test_both_missing_gate_parts_produce_one_actionable_finding(self):
-        report, _ = self.check([proposal(1, requested_reviewers=[{"login": "haolun-wu"}])], missing={1}, missing_status={1})
+        report, _ = self.check([proposal(1, requested_reviewers=[{"login": "linfeng-du"}])], missing={1}, missing_status={1})
         self.assertEqual(len(report["findings"]), 1)
         self.assertEqual(report["findings"][0]["missing_components"], ["trusted CheckRun", "StatusContext"])
 
@@ -107,7 +107,7 @@ class ProposalHealthTests(unittest.TestCase):
         self.assertFalse(any("timeline" in str(call) or "files" in str(call) for call in api.calls))
 
     def test_bulk_reader_receives_full_same_head_group_including_maintenance(self):
-        pulls = [proposal(1, requested_reviewers=[{"login": "haolun-wu"}]),
+        pulls = [proposal(1, requested_reviewers=[{"login": "linfeng-du"}]),
                  proposal(2, title="Maintenance", head={"sha": f"{1:040x}"})]
         report, _ = self.check(pulls)
         self.assertEqual(report["open_pr_count"], 2)
@@ -116,10 +116,21 @@ class ProposalHealthTests(unittest.TestCase):
 
     def test_submitted_review_consumes_request_without_losing_ownership(self):
         def configure(api):
-            api.reviews[409] = [{"state": "CHANGES_REQUESTED", "user": {"login": "haolun-wu"}}]
+            api.reviews[409] = [{"state": "CHANGES_REQUESTED", "user": {"login": "linfeng-du"}}]
         report, api = self.check([proposal(409)], configure)
         self.assertEqual(report["findings"], [])
         self.assertFalse(any("timeline" in str(call) or "files" in str(call) for call in api.calls))
+
+    def test_departing_reviewers_request_or_submitted_review_is_not_missing_ownership(self):
+        for source in ("pending", "reviewed"):
+            with self.subTest(source=source):
+                def configure(api):
+                    if source == "pending":
+                        api.pulls[1]["requested_reviewers"] = [{"login": "haolun-wu"}]
+                    else:
+                        api.reviews[1] = [{"state": "CHANGES_REQUESTED", "user": {"login": "haolun-wu"}}]
+                report, _ = self.check([proposal(1)], configure)
+                self.assertEqual(report["findings"], [])
 
     def test_manual_human_review_outside_routing_pool_is_not_a_missing_review(self):
         def configure(api):

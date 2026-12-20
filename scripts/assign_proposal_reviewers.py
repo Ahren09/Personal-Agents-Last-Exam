@@ -13,12 +13,17 @@ import sys
 
 try:
     from .review_identity import can_self_review, is_automated_reviewer
-    from .sync_proposals import APIError, GitHub, RateLimited, rate_limit_notice, PROPOSAL_PATH, TITLE, decode_file, domains_from_readme, field, labels, track
+    from .sync_proposals import APIError, GitHub, RateLimited, ReviewerNotCollaborator, rate_limit_notice, PROPOSAL_PATH, TITLE, decode_file, domains_from_readme, field, labels, track
 except ImportError:
     from review_identity import can_self_review, is_automated_reviewer
-    from sync_proposals import APIError, GitHub, RateLimited, rate_limit_notice, PROPOSAL_PATH, TITLE, decode_file, domains_from_readme, field, labels, track
+    from sync_proposals import APIError, GitHub, RateLimited, ReviewerNotCollaborator, rate_limit_notice, PROPOSAL_PATH, TITLE, decode_file, domains_from_readme, field, labels, track
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+# Limit extra writes during a scheduled run. GitHub request history acts as
+# the checkpoint, including after the new reviewer responds or is removed.
+HANDOFF_BATCH = 30
 
 
 def validate_policy(rules, domains):
@@ -27,6 +32,11 @@ def validate_policy(rules, domains):
         owners = rules["routing"]["domain_owners"][kind]
         if len(pool) != len(set(pool)) or set(owners) != domains or not set(owners.values()) <= set(pool):
             raise ValueError("Routing must cover every canonical domain with a reviewer from its Track")
+    for kind, move in rules["routing"].get("handoffs", {}).items():
+        pool = rules["reviewers"].get(kind, [])
+        if (not move.get("from") or move["from"] in pool or move.get("to") not in pool
+                or not isinstance(move.get("through_pr"), int) or move["through_pr"] < 1):
+            raise ValueError("Handoff requires a retired source, an active destination and a PR cutoff")
     for number, override in rules["routing"].get("overrides", {}).items():
         if not number.isdigit() or not override.get("reason"):
             raise ValueError("Overrides need a PR number and an explanation")
@@ -120,10 +130,17 @@ class Router:
         self.meta_cache[key] = result
         return result
 
-    def history(self, pr, refresh=False):
+    def events(self, pr, refresh=False):
         n = pr["number"]
         if refresh or n not in self.history_cache:
             events = list(self.api.pages(f"{self.base}/issues/{n}/timeline"))
+            self.history_cache[n] = (events, None)
+        return self.history_cache[n][0]
+
+    def history(self, pr, refresh=False):
+        n = pr["number"]
+        events = self.events(pr, refresh)
+        if self.history_cache[n][1] is None:
             reviews = list(self.api.pages(f"{self.base}/pulls/{n}/reviews"))
             self.history_cache[n] = (events, reviews)
         return self.history_cache[n]
@@ -131,7 +148,7 @@ class Router:
     def established(self, pr, refresh=False):
         if human_requested(pr) or pr.get("requested_teams"):
             return True
-        events, reviews = self.history(pr, refresh)
+        events = self.events(pr, refresh)
         # Preserve human/team routing, including deliberate removals. Requests
         # to Copilot or another bot do not fill the human reviewer position.
         if any(e.get("event") in {"review_requested", "review_request_removed"}
@@ -139,7 +156,28 @@ class Router:
                     and not is_automated_reviewer(e["requested_reviewer"]))) for e in events):
             return True
         pool = self.rules["reviewers"][named_track(pr)]
-        return bool(history_owners(pr, events, reviews, pool))
+        return bool(history_owners(pr, *self.history(pr), pool))
+
+    def handoff(self, pr, refresh=False):
+        """Only transfer an existing assignment in the configured legacy PR range."""
+        move = self.rules["routing"].get("handoffs", {}).get(named_track(pr))
+        if (not move or pr["number"] > move["through_pr"] or pr.get("draft")
+                or self.rules["routing"]["manual_label"] in labels(pr)
+                or pr.get("requested_teams") or move["to"] in requested(pr)):
+            return None
+        old, new = move["from"], move["to"]
+        if human_requested(pr) and old not in human_requested(pr):
+            return None
+        events = self.events(pr, refresh)
+        # A previous request to the successor, even a withdrawn one, is final.
+        if any(e.get("event") in {"review_requested", "review_request_removed"}
+               and (e.get("requested_reviewer") or {}).get("login") == new for e in events):
+            return None
+        if old not in history_owners(pr, events, [], [old]):
+            return None
+        if any((r.get("user") or {}).get("login") == new for r in self.history(pr)[1]):
+            return None
+        return new
 
     def choose(self, pr, meta, all_prs, loads):
         pool = self.rules["reviewers"][meta["track"]]
@@ -176,6 +214,8 @@ class Router:
         opened = sorted([p for p in all_prs if p["state"] == "open" and track(p)], key=lambda p: p["number"])
         loads = Counter(u for p in opened if not p.get("draft") for u in requested(p))
         rows = []
+        unavailable = set()
+        transfers = 0
         for pr in opened:
             if numbers is not None and pr["number"] not in numbers:
                 continue
@@ -185,7 +225,8 @@ class Router:
             rows.append(row)
             if pr["base"]["ref"] != self.branch:
                 row.update(status="manual", reason="Proposal does not target the default branch"); continue
-            if human_requested(pr) or pr.get("requested_teams"):
+            successor = self.handoff(pr)
+            if not successor and (human_requested(pr) or pr.get("requested_teams")):
                 continue
             if can_self_review(pr["user"]["login"], pr["user"].get("id"), self.rules):
                 row.update(status="self-managed", reason="Owner reviews and accepts their own changes; no automatic reviewer request")
@@ -195,25 +236,46 @@ class Router:
                     raise ValueError("Use a valid proposal title with a consistent Track")
                 if pr.get("draft"):
                     row.update(status="draft", reason="Wait for Ready for review"); continue
-                if self.established(pr):
+                if not successor and self.established(pr):
                     row.update(reason="Prior review or explicit reviewer change; preserve human routing"); continue
+                if successor and (successor in unavailable or (apply and transfers >= HANDOFF_BATCH)):
+                    row.update(status="deferred", reviewer=successor, reason="Retry handoff on next reconciliation")
+                    continue
                 meta = self.metadata(pr)
                 row.update(domain=meta["domain"])
                 if self.rules["routing"]["manual_label"] in labels(pr):
                     row.update(status="manual", reason="Manual routing label"); continue
-                reviewer, reason = self.choose(pr, meta, all_prs, loads)
+                if successor:
+                    if successor.casefold() in meta["authors"]:
+                        row.update(status="manual", reason="Handoff conflicts with authorship"); continue
+                    reviewer, reason = successor, "Add incoming reviewer to existing assignment"
+                else:
+                    reviewer, reason = self.choose(pr, meta, all_prs, loads)
                 row.update(reviewer=reviewer, reason=reason)
+                if reviewer in unavailable:
+                    row.update(status="deferred", reason="Waiting for collaborator access"); continue
                 if apply:
                     current = self.api.request(f"{self.base}/pulls/{pr['number']}")
                     if (current["state"] != "open" or current.get("draft") or fingerprint(current) != fingerprint(pr)
-                            or self.established(current, refresh=True)):
+                            or (self.handoff(current, refresh=True) != successor if successor
+                                else self.established(current, refresh=True))):
                         row.update(status="deferred", reason="PR or review assignment changed during routing"); continue
+                    if successor:
+                        transfers += 1
                     # Collaborator visibility differs between an owner's PAT and
                     # GITHUB_TOKEN. The review-request API is authoritative for
                     # eligibility; a hidden collaborator lookup is not evidence
                     # that a configured reviewer lacks access.
                     try:
                         response = self.api.request(f"{self.base}/pulls/{pr['number']}/requested_reviewers", "POST", {"reviewers": [reviewer]})
+                    except ReviewerNotCollaborator:
+                        move = self.rules["routing"].get("handoffs", {}).get(meta["track"])
+                        if not move or reviewer != move["to"]:
+                            raise
+                        unavailable.add(reviewer)
+                        print(f"::warning::{reviewer} needs collaborator access. Retrying on the next routing scan.")
+                        row.update(status="deferred", reason="Waiting for collaborator access")
+                        continue
                     except APIError as error:
                         if error.status != 422:
                             raise
@@ -226,7 +288,7 @@ class Router:
                 else:
                     row["status"] = "would-request"
                 # Simulate successful assignments in dry runs for stable batch routing.
-                pr["requested_reviewers"] = [{"login": reviewer}]
+                pr.setdefault("requested_reviewers", []).append({"login": reviewer})
                 loads[reviewer] += 1
             except (ValueError, UnicodeError) as error:
                 row.update(status="invalid", reason=str(error))

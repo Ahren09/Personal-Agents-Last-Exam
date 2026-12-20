@@ -15,7 +15,7 @@ The proposal file's **Primary domain** selects the owner. Secondary domains prov
 | Environment | Chenngzz | Travel & commuting; Shopping & groceries; Social & communities; Media & entertainment; Games & play; Public service & law |
 | Task | TianyuCodings | Work & business; Money & insurance; Public service & law; News & information |
 | Task | Yeechin-is-here | Health & care; Fitness & wellbeing; Home & utilities; Food & dining; Weather & outdoors |
-| Task | haolun-wu | Travel & commuting; Shopping & groceries; Learning & research; Social & communities; Media & entertainment; Games & play |
+| Task | linfeng-du | Travel & commuting; Shopping & groceries; Learning & research; Social & communities; Media & entertainment; Games & play |
 
 ## Selection order
 
@@ -25,7 +25,15 @@ The proposal file's **Primary domain** selects the owner. Secondary domains prov
 4. Otherwise, use the domain owner above.
 5. Exclude the PR author and declared coauthors. If the domain owner is an author, use the remaining configured reviewer with the fewest pending requests within that Track; policy order breaks ties. This is not a general round-robin rebalance.
 
-GitHub's review-request endpoint validates the selected reviewer's eligibility. A rejected request is reported for maintainer attention and makes the workflow fail visibly, without silently substituting someone else. An override that conflicts with authorship also requires a maintainer decision. The workflow does not rely on collaborator-list visibility, which can differ between an owner's token and the built-in Actions token.
+GitHub's review-request endpoint validates the selected reviewer's eligibility. The workflow reports rejected requests as failures, except for the pending collaborator case below. It never silently substitutes a different reviewer. An override that conflicts with authorship also requires a maintainer decision. The workflow does not rely on collaborator-list visibility, which can differ between an owner's token and the built-in Actions token.
+
+## Task reviewer handoff
+
+Linfeng Du (`linfeng-du`) takes over the six Task domains above from `haolun-wu`. New assignments and same-author routing use the active roster. Historical approvals and their original authors remain valid.
+
+For open Task proposals through #646, the policy also adds Linfeng to Haolun's existing assignments, including those whose pending request cleared after a review. The workflow checks the original request history, preserves existing requests and skips drafts, manual routing, author conflicts and explicit removals. A previous request to Linfeng or a review by Linfeng prevents a duplicate request.
+
+Each run attempts up to 30 handoffs. If GitHub reports that the incoming reviewer is not yet a collaborator, the run warns and defers remaining requests for that reviewer. The next regular scan retries automatically. Maintainers can run **Assign proposal reviewers** manually to advance another batch. Once the handoff is complete, the bounded entry under `routing.handoffs` can be removed without changing the active roster.
 
 ## Drafts, corrections and manual control
 

@@ -41,6 +41,10 @@ class APIError(RuntimeError):
         self.status = status
 
 
+class ReviewerNotCollaborator(APIError):
+    """GitHub cannot request this reviewer until they join the repository."""
+
+
 class RateLimited(APIError):
     """GitHub refused the request because the token's API quota is exhausted."""
 
@@ -100,6 +104,9 @@ class GitHub:
                 diagnostic = (f"GitHub API {error.code} for {method} {path}; "
                     f"remaining={h.get('x-ratelimit-remaining', 'unknown')}, "
                     f"reset={reset}, retry_after={retry_after}, request_id={h.get('x-github-request-id', 'unknown')}")
+                if (method == "POST" and path.endswith("/requested_reviewers") and error.code == 422
+                        and "reviews may only be requested from collaborators" in message):
+                    raise ReviewerNotCollaborator(error.code, diagnostic) from None
                 if limited:
                     delay = int(retry_after) if retry_after and retry_after.isdigit() else (
                         max(1, reset - int(time.time()) + 1) if reset and h.get("x-ratelimit-remaining") == "0" else 60)

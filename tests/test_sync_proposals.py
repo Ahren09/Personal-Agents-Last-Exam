@@ -305,7 +305,7 @@ class ProposalSyncTests(unittest.TestCase):
         self.assertIn("200 KB", issue)
 
     def test_workload_counts_only_pending_open_non_draft_requests(self):
-        api = FakeAPI(pr(requested_reviewers=[{"login": "haolun-wu"}]), self.task)
+        api = FakeAPI(pr(requested_reviewers=[{"login": "linfeng-du"}]), self.task)
         active = sync.collect(api, self.domains, "main")[0]
         records = [active, {**active, "number": 43, "status": "Draft"},
                    {**active, "number": 44, "status": "Accepted"},
@@ -314,8 +314,20 @@ class ProposalSyncTests(unittest.TestCase):
                    {**active, "number": 47, "reviewers": [], "review": "Awaiting review"}]
         rendered = sync.render(records, api.repository)
         self.assertIn("3 open non-draft proposals · 1 awaiting initial review · 1 drafts", rendered)
-        line = next(x for x in rendered.splitlines() if x.startswith("| Task | [haolun-wu]"))
+        line = next(x for x in rendered.splitlines() if x.startswith("| Task | [linfeng-du]"))
         self.assertTrue(line.endswith("| 1 |"), line)
+
+    def test_departing_reviewer_remains_in_pr_history_but_not_active_pool_workload(self):
+        api = FakeAPI(pr(requested_reviewers=[{"login": "haolun-wu"}]), self.task,
+                      [review("APPROVED", 1, "haolun-wu")])
+        records = sync.collect(api, self.domains, "main")
+        self.assertEqual(records[0]["reviewers"], ["haolun-wu"])
+        self.assertEqual(records[0]["review"], "Approved (1)")
+        rendered = sync.render(records, api.repository)
+        self.assertIn("@haolun-wu", rendered)
+        self.assertNotIn("| Task | [haolun-wu]", rendered)
+        line = next(x for x in rendered.splitlines() if x.startswith("| Task | [linfeng-du]"))
+        self.assertTrue(line.endswith("| 0 |"), line)
 
     def test_exhausted_quota_is_reported_as_a_rate_limit(self):
         from email.message import Message
@@ -344,6 +356,23 @@ class ProposalSyncTests(unittest.TestCase):
             sync.rate_limit_notice("Proposal sync", sync.RateLimited(403, "limited", 1795305600))
         self.assertTrue(out.getvalue().startswith("::error title=GitHub API rate limit::Proposal sync is incomplete"))
         self.assertIn("00:00 UTC", out.getvalue())
+
+    def test_only_explicit_missing_collaborator_error_is_deferred_for_handoff(self):
+        from email.message import Message
+        from io import BytesIO
+        from urllib.error import HTTPError
+
+        api = sync.GitHub("example/benchmark", None)
+        path = "/repos/example/benchmark/pulls/123/requested_reviewers"
+        missing = b'{"message":"Reviews may only be requested from collaborators. One or more users are not collaborators."}'
+        for endpoint, body, expected in [(path, missing, sync.ReviewerNotCollaborator),
+                                         (path, b'{"message":"Validation failed"}', sync.APIError),
+                                         ("/other", missing, sync.APIError)]:
+            error = HTTPError("https://api.github.com" + endpoint, 422, "Rejected", Message(), BytesIO(body))
+            with patch.object(sync, "urlopen", side_effect=error), patch.object(sync.time, "sleep"):
+                with self.assertRaises(sync.APIError) as raised:
+                    api.request(endpoint, "POST", {"reviewers": ["linfeng-du"]})
+                self.assertIs(type(raised.exception), expected)
 
     def test_cache_reuses_unchanged_proposals_and_refreshes_changed_ones(self):
         live = pr(head={"sha": "h1"}, updated_at="2026-11-21T10:00:00Z")
