@@ -87,6 +87,7 @@
   "files": {
     "README.md": "68b636aff1fadef19fb0ef461fe9fd2634c7ab136e8e0e54498f6c069e6af7bc",
     "demo/choose-shared-puzzle-hints/evidence/config.json": "208b6a8de2452811301efde051ec85c7c9332bb9f7af598e4125a3e71c9349f5",
+    "demo/choose-shared-puzzle-hints/evidence/second-model.json": "2d0f05342db1abba5c1f96cc33176eb7cde9af03c7c8bad0441f88b377d3ba7a",
     "tasks/choose-shared-puzzle-hints/context/events/crossings.json": "f32aa0e1cd7087fc648ea38808fa34ad718d70296fdf3d047f766f290c9d3b0f",
     "tasks/choose-shared-puzzle-hints/context/permissions.yaml": "d7afd128bb9eada899bee1dfea4b7e99405a7e22d47abfd2f16f3544a9a870da",
     "tasks/choose-shared-puzzle-hints/context/timeline.yaml": "00b16f4987960c2112410bd5aac46a8728f4e6e51789f2cb3b9cc6af7f564e36",
