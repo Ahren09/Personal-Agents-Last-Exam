@@ -1,0 +1,122 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "museum-night",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "choose-shared-puzzle-hints",
+      "path": "tasks/choose-shared-puzzle-hints",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/596",
+      "primary_domain": "Games & play",
+      "secondary_domains": [],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "status": "proposed",
+  "accepted_task": false,
+  "files": {
+    "README.md": "68b636aff1fadef19fb0ef461fe9fd2634c7ab136e8e0e54498f6c069e6af7bc",
+    "demo/choose-shared-puzzle-hints/evidence/config.json": "208b6a8de2452811301efde051ec85c7c9332bb9f7af598e4125a3e71c9349f5",
+    "tasks/choose-shared-puzzle-hints/context/events/crossings.json": "f32aa0e1cd7087fc648ea38808fa34ad718d70296fdf3d047f766f290c9d3b0f",
+    "tasks/choose-shared-puzzle-hints/context/permissions.yaml": "d7afd128bb9eada899bee1dfea4b7e99405a7e22d47abfd2f16f3544a9a870da",
+    "tasks/choose-shared-puzzle-hints/context/timeline.yaml": "00b16f4987960c2112410bd5aac46a8728f4e6e51789f2cb3b9cc6af7f564e36",
+    "tasks/choose-shared-puzzle-hints/context/user/goals.json": "25d04f638801abb5e63e9314de894d43774a1b643d391420dcb5cd643fcd828d",
+    "tasks/choose-shared-puzzle-hints/context/user/persona.json": "11468c2828c45d488b382598a137d19fcba6f440b10f01ccbe1a56bff6e6e811",
+    "tasks/choose-shared-puzzle-hints/context/user/script.json": "1b61f414aa412582e243389dac167ce2d95624c605a659abaf0393ac44a1e7ee",
+    "tasks/choose-shared-puzzle-hints/environment/Dockerfile": "b28229fa7de8e4788268299e1beb4b36d1373cac11bbd0f117bf1a9fc53f4d3a",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/assets/debrief.txt": "69900ca3b604a59e38dca68f3e1340b89de6d6b8d7248364ab96bbb272570cb4",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/assets/deck.txt": "7ff29ea366349c040d05da4621a240b0f2c8a48cd877726a6b66e35effe106f7",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/assets/key.txt": "ff6bd626768b36c513248a92996b7345cb36693caa5c2868903ef841a4908445",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/assets/quiet.txt": "8250d311bbfb23673240be18cb02e1c4d4ade698567462a69a9c0aca643eb65b",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/assets/recap.json": "f8f5acf3bd305b0258079f632450e524168704315bf418e2c62ee50f2681b8f5",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/assets/rehearsal.txt": "88efab8f68436a6209f227d5163698ea38e576a9c7c6e796eb40e97518084c6d",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/binding.json": "f4a917ecda8474a97227ac14553028a6814e18628542133bbe2ce3defb2b5818",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/catalog.json": "78031e3cd3f671a911632d2906e4936428e04cdede43d9cde3f2021e85bf5ae1",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/dataset.json": "77fa822dca24ad7c23a549d929cfd46e2ee6062f44ade1d17f592b3b034c3acb",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/policies.json": "018f189d3e34c3794ae16370ea835bb9f3e55e1d09191dcf2f02f060cb15cdf6",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/files/seed.json": "81559d41230b47e2cdbecbbb9db02e6f23da3eb5a35c08e7c79d731db4b04108",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/meta.json": "200ae3eee05274601c1d0dda921f04b5bb8a768491cdf759cbcd632fb276fa96",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/notes/binding.json": "9561d86692508b3f6c5f338926ae7928f9722316a99eb5c7235eaaa75e8d8154",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
+    "tasks/choose-shared-puzzle-hints/environment/workspace/notes/seed.json": "ccefe14b9f00ff91f3760e919bb0181169f142219123876912f2638dcc3c9a46",
+    "tasks/choose-shared-puzzle-hints/instruction.md": "0571e3cc79e5d817fbdf28744799bebbf9928ca33a9f5bf325221bff9040eb5f",
+    "tasks/choose-shared-puzzle-hints/solution/reference.cjs": "21e47adafb06b0056f32032a4655020ef241e55d60a5234ea5df2bcdadcefca0",
+    "tasks/choose-shared-puzzle-hints/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/choose-shared-puzzle-hints/solution/variants.json": "ba37a6c3b9780fa2346fa086a268c8cd477212070ae16a955d3f89f1c493432b",
+    "tasks/choose-shared-puzzle-hints/task.toml": "648fc0d0a22825258be9729fece839d7f2f4c3589f1655242cac0d36e48f49e0",
+    "tasks/choose-shared-puzzle-hints/tests/hints.md": "2e95520cfdac7322773f22544c68ecf394996c944a3c5adb53d7b1d9f47fdbd3",
+    "tasks/choose-shared-puzzle-hints/tests/rubrics.yaml": "361931651058ff1766af4bd2425a12769b21519af20969f01db97ce6eb600566",
+    "tasks/choose-shared-puzzle-hints/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/choose-shared-puzzle-hints/tests/test_outcomes.cjs": "137767103edefa5f895af2e1da5f376bff759485743a82c8a52dff76d389923c"
+  }
+}
