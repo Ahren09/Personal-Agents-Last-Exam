@@ -173,8 +173,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 604,
-        "sha256": "7ff29ea366349c040d05da4621a240b0f2c8a48cd877726a6b66e35effe106f7"
+        "bytes": 826,
+        "sha256": "ba318187762ae5eba80afbf5bca8d4fe6fda4b62f13a4b1d113b4c6e3dd62db4"
       },
       "provenance": {
         "dataset_id": "choose-shared-puzzle-hints-files",

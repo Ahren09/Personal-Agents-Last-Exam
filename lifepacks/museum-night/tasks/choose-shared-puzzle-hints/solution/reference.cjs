@@ -34,7 +34,7 @@ withConns('agent', 'reference', async open => {
   assert.match(await read('season', 2), /Same gap/)
   assert.match(await read('season'), /at least two/)
   const key = (await read('key')).trim().split('\n').slice(1)
-  const deck = (await read('deck')).trim().split('\n').slice(3).map(line => {
+  const deck = (await read('deck')).trim().split('\n').filter(line => /^\d{2} /.test(line)).map(line => {
     const [, number, feature] = line.match(/^(\d+) +Skip the rooms with (?:an? )?(.+)\.$/)
     const mask = key.filter(s => s.slice(1).trim().split(', ').includes(feature)).map(s => s[0])
     return { number, mask }
