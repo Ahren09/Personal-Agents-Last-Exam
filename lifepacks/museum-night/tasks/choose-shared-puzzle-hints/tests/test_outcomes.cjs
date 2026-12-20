@@ -6,7 +6,7 @@ const out = process.argv[3]
 const rubric = require('./rubrics.json')
 const files = state.apps.files
 const read = version => Buffer.from(files.resources.bundle.blobs[version.asset_id], 'base64').toString('utf8')
-const firstEntry = files.initial_data.files.find(f => f.id === 'season').versions[0]
+const firstEntry = files.initial_data.files.find(f => f.id === 'season').versions.find(v => v.asset_id === 'debrief')
 const fewestFirst = read(firstEntry).includes('fewest rooms in total')
 
 // The printed deck and floor plan can be edited. Replay from the original key.

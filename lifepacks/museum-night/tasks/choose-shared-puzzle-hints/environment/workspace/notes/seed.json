@@ -11,10 +11,6 @@
         {
           "at": "2026-10-09T17:30:00-04:00",
           "action": "seeded"
-        },
-        {
-          "at": "2026-10-09T17:30:00-04:00",
-          "action": "flags"
         }
       ],
       "trashed": false,
@@ -24,7 +20,7 @@
         "club"
       ],
       "pinned": false,
-      "archived": true,
+      "archived": false,
       "attachments": [],
       "revisions": []
     },

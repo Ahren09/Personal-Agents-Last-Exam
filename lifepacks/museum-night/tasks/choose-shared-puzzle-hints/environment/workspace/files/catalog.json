@@ -173,8 +173,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 826,
-        "sha256": "ba318187762ae5eba80afbf5bca8d4fe6fda4b62f13a4b1d113b4c6e3dd62db4"
+        "bytes": 793,
+        "sha256": "118317e4792d847ce03e6021968b3d424c8de3d1c3113a879e1bdd8f6585e21f"
       },
       "provenance": {
         "dataset_id": "choose-shared-puzzle-hints-files",
@@ -269,6 +269,241 @@
       "integrity": {
         "bytes": 341,
         "sha256": "f8f5acf3bd305b0258079f632450e524168704315bf418e2c62ee50f2681b8f5"
+      },
+      "provenance": {
+        "dataset_id": "choose-shared-puzzle-hints-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "pens",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "season"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/pens.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 128,
+        "sha256": "9bf97ec549620780fe49405ab13c270729f1b795c3111ddcbf246a797493832c"
+      },
+      "provenance": {
+        "dataset_id": "choose-shared-puzzle-hints-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "screen",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "season"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/screen.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 147,
+        "sha256": "3ccf67277c273e182c688d058c4cb5868d3b9d8cbb442200e636b2a3c05f3e81"
+      },
+      "provenance": {
+        "dataset_id": "choose-shared-puzzle-hints-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "chairs",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "season"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/chairs.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 128,
+        "sha256": "f1712b3e61826d7ccc6672f9c8c757fe440854518d207b1c28ffc91e86ee2ee0"
+      },
+      "provenance": {
+        "dataset_id": "choose-shared-puzzle-hints-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "close",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "season"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/close.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 124,
+        "sha256": "6505f38c384c9bec83bf667346b3f31364c66ebfedefb73b9494d9a5253ef668"
+      },
+      "provenance": {
+        "dataset_id": "choose-shared-puzzle-hints-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "station",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-a",
+          "object_type": "file",
+          "object_id": "season"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/station.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 292,
+        "sha256": "8a067355cdef6ddcc355b0708a4ddbc29f223fc86f89546afaa3addf7fc87187"
       },
       "provenance": {
         "dataset_id": "choose-shared-puzzle-hints-files",
