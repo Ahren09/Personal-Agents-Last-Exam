@@ -14,7 +14,7 @@ const masks = ['', 'ABDEIJK', 'ACGI', 'BDI', 'CEFJ', 'DFGIK', 'BDFJ',
   'CJ', 'BDGJ', 'ADFK', 'EFGK', 'AEGI', 'ABDEFG']
 const remove = (board, mask) => [...board].filter(letter => !mask.includes(letter)).join('')
 function winners(boards, used) {
-  let best = Infinity
+  let best = [Infinity, Infinity]
   let choices = ['PASS']
   for (let card = 1; card < masks.length; card++) {
     if (card === used) continue
@@ -23,10 +23,10 @@ function winners(boards, used) {
     if (left.some(n => n < 2) || !a || !b) continue
     const gap = Math.abs(a - b)
     const total = a + b
-    // Neither secondary count can reach the combined opening size.
-    const rank = fewestFirst ? 17 * total + gap : 17 * gap + total
-    if (rank < best) choices = []
-    if (rank <= best) {
+    const rank = fewestFirst ? [total, gap] : [gap, total]
+    const order = rank[0] - best[0] || rank[1] - best[1]
+    if (order < 0) choices = []
+    if (order <= 0) {
       best = rank
       choices.push(card)
     }

@@ -31,10 +31,10 @@ withConns('agent', 'reference', async open => {
   }
   const pages = listing.items.find(f => f.id === 'season').versions
   const page = date => read('season', pages.find(v => v.at.startsWith(date)).number)
-  const debrief = await page('2026-09-04T21:00')
+  const debrief = await page('2026-09-04')
   const gentle = debrief.includes('fewest rooms in total')
-  assert.match(await page('2026-09-18T19:00'), /Same gap/)
-  assert.match(await page('2026-10-02T21:15'), /at least two/)
+  assert.match(await page('2026-09-18'), /Same gap/)
+  assert.match(await page('2026-10-02'), /at least two/)
   const key = (await read('key')).trim().split('\n').slice(1)
   const deck = (await read('deck')).trim().split('\n').filter(line => /^\d{2} /.test(line)).map(line => {
     const [, number, feature] = line.match(/^(\d+) +Skip the rooms with (?:an? )?(.+)\.$/)
