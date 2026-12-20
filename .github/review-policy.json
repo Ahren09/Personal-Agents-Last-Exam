@@ -72,9 +72,6 @@
         "Games & play": "linfeng-du"
       }
     },
-    "handoffs": {
-      "task": {"from": "haolun-wu", "to": "linfeng-du", "through_pr": 646}
-    },
     "overrides": {
       "64": {
         "reviewer": "Jasonya",

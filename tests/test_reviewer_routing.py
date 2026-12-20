@@ -5,7 +5,6 @@ import json
 from pathlib import Path
 import re
 import unittest
-from unittest.mock import patch
 
 from scripts import assign_proposal_reviewers as routing
 from scripts.sync_proposals import APIError, domains_from_readme
@@ -29,7 +28,6 @@ class FakeAPI:
         self.pulls = {p["number"]: copy.deepcopy(p) for p in pulls}
         self.files, self.text, self.events, self.reviews = {}, {}, {}, {}
         self.unavailable, self.changed, self.posts, self.calls = set(), {}, [], []
-        self.not_collaborators = set()
         for p in pulls:
             n = p["number"]; match = routing.TITLE.match(p["title"])
             kind = match[1].lower() if match else "task"
@@ -63,8 +61,6 @@ class FakeAPI:
         if method == "GET": return copy.deepcopy(self.changed.get(n, self.pulls[n]))
         assert method == "POST" and path.endswith("/requested_reviewers"), (path, method)
         self.posts.append((n, data))
-        if set(data["reviewers"]) & self.not_collaborators:
-            raise routing.ReviewerNotCollaborator(422, "Reviewers must be collaborators")
         if set(data["reviewers"]) & self.unavailable:
             raise APIError(422, "Review request rejected")
         self.pulls[n]["requested_reviewers"] += [{"login": u} for u in data["reviewers"]]
@@ -134,19 +130,19 @@ class RoutingTests(unittest.TestCase):
                 self.assertEqual(api.posts, [(1, {"reviewers": ["linfeng-du"]})])
 
     def test_departing_reviewers_existing_request_or_request_history_is_preserved(self):
-        rules = copy.deepcopy(RULES)
-        rules["routing"].pop("handoffs", None)
-        for source in ("pending", "requested", "removed"):
+        for source in ("pending", "requested", "removed", "both"):
             with self.subTest(source=source):
                 api = FakeAPI([pr()])
-                if source == "pending":
+                if source in ("pending", "both"):
                     api.pulls[1]["requested_reviewers"] = [{"login": "haolun-wu"}]
+                    if source == "both":
+                        api.pulls[1]["requested_reviewers"].append({"login": "linfeng-du"})
                 else:
                     api.events[1] = [event("haolun-wu")]
                     if source == "removed":
                         api.events[1].append(event("haolun-wu", "review_request_removed", 2))
                 before = copy.deepcopy(api.pulls[1]["requested_reviewers"])
-                self.assertEqual(self.run_router(api, True, rules)[0]["status"], "preserved")
+                self.assertEqual(self.run_router(api, True)[0]["status"], "preserved")
                 self.assertFalse(api.posts)
                 self.assertEqual(api.pulls[1]["requested_reviewers"], before)
 
@@ -163,132 +159,6 @@ class RoutingTests(unittest.TestCase):
                 rows = routing.Router(api, RULES).run(True, {2})
                 self.assertEqual(rows[0]["reviewer"], "linfeng-du")
                 self.assertEqual(api.posts, [(2, {"reviewers": ["linfeng-du"]})])
-
-    def test_handoff_appends_once_without_removing_the_old_pending_request(self):
-        api = FakeAPI([pr(requested_reviewers=[{"login": "haolun-wu"}])])
-        before = copy.deepcopy(api.pulls)
-        self.assertEqual(self.run_router(api)[0]["status"], "would-request")
-        self.assertEqual(api.pulls, before)
-        self.assertFalse(api.posts)
-        self.assertEqual(self.run_router(api, True)[0]["status"], "requested")
-        self.assertEqual(api.pulls[1]["requested_reviewers"],
-                         [{"login": "haolun-wu"}, {"login": "linfeng-du"}])
-        self.assertEqual(self.run_router(api, True)[0]["status"], "preserved")
-        self.assertEqual(api.posts, [(1, {"reviewers": ["linfeng-du"]})])
-
-    def test_handoff_uses_historical_request_without_erasing_completed_review(self):
-        api = FakeAPI([pr()])
-        api.events[1] = [event("haolun-wu")]
-        api.reviews[1] = [{"user": {"login": "haolun-wu"}, "state": "CHANGES_REQUESTED"}]
-        original_reviews = copy.deepcopy(api.reviews)
-        self.assertEqual(self.run_router(api, True)[0]["status"], "requested")
-        self.assertEqual(api.posts, [(1, {"reviewers": ["linfeng-du"]})])
-        self.assertEqual(api.reviews, original_reviews)
-
-    def test_handoff_does_not_override_removal_or_repeat_successor_history(self):
-        for source in ("old-removed", "new-requested", "new-removed", "new-reviewed"):
-            with self.subTest(source=source):
-                api = FakeAPI([pr()])
-                api.events[1] = [event("haolun-wu")]
-                if source == "old-removed":
-                    api.events[1].append(event("haolun-wu", "review_request_removed", 2))
-                elif source == "new-reviewed":
-                    api.reviews[1] = [{"user": {"login": "linfeng-du"}, "state": "COMMENTED"}]
-                else:
-                    api.events[1].append(event("linfeng-du", number=2))
-                    if source == "new-removed":
-                        api.events[1].append(event("linfeng-du", "review_request_removed", 3))
-                self.assertEqual(self.run_router(api, True)[0]["status"], "preserved")
-                self.assertFalse(api.posts)
-
-    def test_handoff_is_task_only_and_respects_the_inclusive_pr_cutoff(self):
-        cutoff = RULES["routing"]["handoffs"]["task"]["through_pr"]
-        api = FakeAPI([pr(1, kind="environment", requested_reviewers=[{"login": "haolun-wu"}]),
-                       pr(cutoff, requested_reviewers=[{"login": "haolun-wu"}]),
-                       pr(cutoff + 1, requested_reviewers=[{"login": "haolun-wu"}])])
-        rows = self.run_router(api, True)
-        self.assertEqual([r["status"] for r in rows], ["preserved", "requested", "preserved"])
-        self.assertEqual(api.posts, [(cutoff, {"reviewers": ["linfeng-du"]})])
-
-    def test_handoff_requires_an_old_request_not_just_an_old_review_or_domain(self):
-        for reviewed in (False, True):
-            with self.subTest(reviewed=reviewed):
-                api = FakeAPI([pr(domain="Health & care")])
-                if reviewed:
-                    api.reviews[1] = [{"user": {"login": "haolun-wu"}, "state": "APPROVED"}]
-                self.assertEqual(self.run_router(api, True)[0]["reviewer"], "Yeechin-is-here")
-                self.assertEqual(api.posts, [(1, {"reviewers": ["Yeechin-is-here"]})])
-
-    def test_handoff_respects_author_coauthor_manual_draft_and_other_human_routing(self):
-        cases = [({"author": "LINFENG-DU"}, False), ({}, True),
-                 ({"labels": [{"name": "review-routing:manual"}]}, False),
-                 ({"draft": True}, False), ({"requested_teams": [{"slug": "experts"}]}, False),
-                 ({"requested_reviewers": [{"login": "another-reviewer"}]}, False),
-                 ({"user": {"login": "DavidZWZ", "id": 57624585}}, False),
-                 ({"state": "closed"}, False), ({"base": {"ref": "release"}}, False)]
-        for extra, coauthor in cases:
-            with self.subTest(extra=extra, coauthor=coauthor):
-                api = FakeAPI([pr(**{"requested_reviewers": [{"login": "haolun-wu"}], **extra})])
-                api.events[1] = [event("haolun-wu")]
-                if coauthor:
-                    api.text[api.files[1][0]["filename"]] = api.text[api.files[1][0]["filename"]].replace(
-                        "@contributor", "@contributor, https://github.com/LINFENG-DU")
-                before = copy.deepcopy(api.pulls[1]["requested_reviewers"])
-                self.run_router(api, True)
-                self.assertFalse(api.posts)
-                self.assertEqual(api.pulls[1]["requested_reviewers"], before)
-
-    def test_handoff_rechecks_live_metadata_and_pending_successor_before_writing(self):
-        for changes in ({"head": {"sha": "f" * 40}}, {"state": "closed"}, {"draft": True},
-                        {"labels": [{"name": "review-routing:manual"}]},
-                        {"requested_reviewers": [{"login": "haolun-wu"}, {"login": "linfeng-du"}]}):
-            with self.subTest(changes=changes):
-                api = FakeAPI([pr(requested_reviewers=[{"login": "haolun-wu"}])])
-                api.changed[1] = {**api.pulls[1], **changes}
-                self.assertEqual(self.run_router(api, True)[0]["status"], "deferred")
-                self.assertFalse(api.posts)
-
-    def test_handoff_rechecks_successor_history_before_writing(self):
-        for source in ("requested", "reviewed"):
-            with self.subTest(source=source):
-                api = FakeAPI([pr(requested_reviewers=[{"login": "haolun-wu"}])])
-                request = api.request
-                def changed_history(path, method="GET", data=None):
-                    result = request(path, method, data)
-                    if method == "GET":
-                        if source == "requested":
-                            api.events[1].append(event("linfeng-du"))
-                        else:
-                            api.reviews[1].append({"user": {"login": "linfeng-du"}, "state": "APPROVED"})
-                    return result
-                with patch.object(api, "request", side_effect=changed_history):
-                    self.assertEqual(self.run_router(api, True)[0]["status"], "deferred")
-                self.assertFalse(api.posts)
-
-    def test_handoff_batch_limit_resumes_without_repeating_prior_requests(self):
-        api = FakeAPI([pr(n, requested_reviewers=[{"login": "haolun-wu"}]) for n in (1, 2, 3)])
-        with patch.object(routing, "HANDOFF_BATCH", 2):
-            self.assertEqual([r["status"] for r in self.run_router(api, True)],
-                             ["requested", "requested", "deferred"])
-            self.assertEqual([r["status"] for r in self.run_router(api, True)],
-                             ["preserved", "preserved", "requested"])
-        self.assertEqual(api.posts, [(n, {"reviewers": ["linfeng-du"]}) for n in (1, 2, 3)])
-        self.assertTrue(all(p["requested_reviewers"][0]["login"] == "haolun-wu" for p in api.pulls.values()))
-
-    def test_missing_collaborator_defers_successor_once_then_recovers_without_substitution(self):
-        api = FakeAPI([pr(1, requested_reviewers=[{"login": "haolun-wu"}]),
-                       pr(2, requested_reviewers=[{"login": "haolun-wu"}]), pr(3),
-                       pr(4, domain="Health & care")])
-        api.not_collaborators.add("linfeng-du")
-        self.assertEqual([r["status"] for r in self.run_router(api, True)],
-                         ["deferred", "deferred", "deferred", "requested"])
-        self.assertEqual(api.posts, [(1, {"reviewers": ["linfeng-du"]}),
-                                    (4, {"reviewers": ["Yeechin-is-here"]})])
-        self.assertEqual(api.pulls[1]["requested_reviewers"], [{"login": "haolun-wu"}])
-        api.not_collaborators.clear()
-        self.assertEqual([r["status"] for r in self.run_router(api, True)],
-                         ["requested", "requested", "requested", "preserved"])
-        self.assertEqual(api.posts[2:], [(n, {"reviewers": ["linfeng-du"]}) for n in (1, 2, 3)])
 
     def test_dry_run_is_read_only_and_apply_is_idempotent(self):
         api = FakeAPI([pr()])
