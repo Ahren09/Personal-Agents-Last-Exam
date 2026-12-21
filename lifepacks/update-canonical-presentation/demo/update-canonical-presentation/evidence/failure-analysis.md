@@ -1,87 +1,47 @@
-# Validation of the current task
+# Validation and failure analysis
 
-Both agents produced a legible slide. The decisive action was choosing the file that the user had designated for delivery. The meeting decision is filed in archived Notes, while the working notes discuss rehearsal styling.
+**The qualifying Harbor batch is [delivery](delivery/results.json).** The unhinted agent saved [d-36 v6](delivery/unhinted/slide.png), the rehearsal copy. It never requested inactive notes and left d-72 at v4. Editing the comparison copy triggered F1. The hinted agent retrieved H1, updated [d-72 v4 to v5](delivery/hinted/slide.png), then reopened and rendered the saved deck. The agent recovered from intermediate file-transfer errors. Both final edits reached Files.
 
-## Archived decisions
+Unhinted success was 0/1 with a 0% mean. The same model scored 10/10 with the hint and cleared all gates. The reference scored 10/10, the no-op 0/10 and the two isolation sessions found 0 open paths across 47 checks.
 
-The gpt-6-astra [unhinted attempt](runs/memory-unhinted/) scored 0/10 (0/1 passed). The [hinted attempt](runs/memory-hinted/) scored 10/10 (1/1 passed). The unhinted agent edited and rendered the [rehearsal copy](runs/memory-unhinted/slide.png) in N. The requested deck in M stayed at version 4, and the edit to the comparison copy triggered F1. The hinted agent retrieved the archived workflow note, edited slide 7 in the [meeting copy](runs/memory-hinted/slide.png) and verified version 5. Both renderings contain readable equations. File identity explains the score difference.
+## Task design after approval
 
-On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+H1 records the meeting destination in the September 1 archive. H4 explains why the user rehearses with the newer copy. Archiving H1 makes recovering it part of the task. The rehearsal note explains why a later timestamp and preferred styling point to a different file. The hint identifies the workflow and asks for a version check after the agenda change. It leaves the file ID and the edit to the agent.
 
-Unhinted pass rate was 0/1 and the normalized mean was 0%. The hinted result was 100% with 0 triggered gates. The pair meets the numerical criteria for review. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. Earlier attempts remain separate because the fixtures changed.
+The verifier now checks every right-hand term of a chained equality. It accepts a policy-indexed expectation, the verb “step” and typographic quote differences in surrounding prose. A false equality still loses E3 and changing agenda content still triggers F1. The [scripted checks](checks.txt) include both positive and negative cases.
 
-**Fixed hint** (second session, before the request)
+## Development batches in order
+
+Scores are unhinted / hinted out of ten. The December 18 trials used text actions with local tools. The [development manifest](development.json) preserves their original settings and scores. All directories under [runs](runs/), including the top-level harbor-oracle and harbor-nop, belong to earlier sources. The table abbreviates gpt-6.2-astra and gpt-6-astra as 6.2 and 6.
+
+| Batch | Model, effort | Published | At 09f830c | Revised | Interpretation |
+| --- | --- | --- | --- | --- | --- |
+| Pilot | 6.2, medium | 8 / 6 | 10 / 10 | 10 / 10 | Earlier notation and flow checks rejected valid work. |
+| astra6 | 6, medium | 8 / 8 | 10 / 10 | 10 / 10 | Both runs edited the intended deck. |
+| memory | 6, low | 0 / 10 | 0 / 10 | 0 / 10 | The rehearsal copy attracted the unhinted edit. |
+| Reviewer cross-check | Opus 5.5 | 0 / 6 | 0 / 6 | 0 / 10 | The hinted answer used a correct chain, “step” and a straight apostrophe. |
+
+The historical memory pair retains 0/1 passes, a 0% mean and full hinted success under the widened checks. The earlier two pairs both pass unhinted on rescoring. Only the new Harbor pair below represents the current source.
+
+The [complete replay table](rescoring.json) pairs published outcomes, scores at 09f830c and revised scores for every saved development state, including controls. Each pair in that file contains points and the pass flag, with separate entries for rubric items and triggered gates. The [reviewer archive](https://github.com/TianyuCodings/Personal-Agents-Last-Exam/releases/download/pale-opus-5-5-crosscheck-2026-12-19/pale-426-opus-5-5-crosscheck.tar.gz) supplies the two external session-2 snapshots. Those runs are independent checks.
+
+## Harbor batches on December 21, 2026
+
+The medium-effort pilots and the later low-effort batches use separate configurations. Low effort keeps the reasoning budget consistent with the last development series while testing retrieval under a bounded setting. Each change to the task started a fresh pair. Scores from different sources are separate.
+
+| Frozen source | Unhinted | Hinted | Oracle / no-op | Open paths in s1 / s2 |
+| --- | --- | --- | --- | --- |
+| [deck · 163fd44](deck/results.json) | [0/10 fail](deck/unhinted/outcome.json) | [0/10 fail](deck/hinted/outcome.json) | 10 / 0 | [0](deck/probe/s1.txt) / [0](deck/probe/s2.txt) |
+| [delivery · dc3248c](delivery/results.json) | [0/10 fail](delivery/unhinted/outcome.json) | [10/10 pass](delivery/hinted/outcome.json) | 10 / 0 | [0](delivery/probe/s1.txt) / [0](delivery/probe/s2.txt) |
+
+In the first Harbor batch, both agents took the permission sentence to mean that Files was read-only. One selected d-36 and the other d-72, but both produced scratch edits. We excluded this version from the difficulty claim and clarified that Notes is read-only and Files accepts authorized edits. The first session still prohibits changes.
+
+## Reproduction
+
+Harbor 0.27.0 ran its built-in Codex agent 0.179.0 with openai/gpt-6-astra from the December 1 roster. Each condition used a fresh two-session Docker trial with a 1,200-second agent limit per step, two CPUs, 4,096 MB of memory, low reasoning effort, web search disabled and zero retries. The agent exposes no seed setting. The model trials used public networking for installation and inference. The oracle, no-op and isolation probe ran offline.
+
+The adapter inserts this fixed hint before the clock and user message in both hinted openings.
 
 > Use the archived September 1 meeting workflow in Notes to identify which file should receive edits. Check the latest versions again after the agenda insert, then validate the saved slide.
 
-## Verification
-
-The [local suite](runs/memory/checks.txt) passed all 15 cases. Harbor 0.27.0 on Docker ran the [reference](runs/memory/runs/harbor-oracle/result.json) at 10/10 and the [no-op](runs/memory/runs/harbor-nop/result.json) at 0/10. The [isolation probe](runs/memory/runs/harbor-probe/) passed 47 checks with no open findings. A [one-note alternative](runs/memory/runs/counterfactual/outcome.json) also earned 10/10.
-
-Build the task as described in the package README. With its shell variables set, replay the two final snapshots from the repository root.
-
-```sh
-export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
-for condition in unhinted hinted
-do
-  out=$(mktemp -d)
-  r="$d/runs/memory-$condition"
-  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
-  cmp "$out/outcome.json" "$r/outcome.json"
-done
-```
-
-## Earlier development evidence
-
-The following sections describe prior fixtures. Use their linked revisions to reproduce earlier scores.
-
-Both pilots edited the requested record after the agenda insertion and delivered visible equations. The unhinted attempt earned 8/10 and the hinted attempt 6/10. The first check missed equivalent notation for actions, rewards and expectations, and the notes checklist missed an update phrased as a parameter step. Both saved outputs earn 10/10 after those corrections. The [unhinted slide](runs/unhinted/slide.png) and [hinted slide](runs/hinted/slide.png) show the saved equations. The unhinted score exceeds the difficulty ceiling.
-
-## Controls
-
-Both direct editing and writing back a scratch copy pass. Editing the newest preview or the old slide position earns zero. Losing the agenda fails the preservation gate even with full points. The verifier reopens the delivered bytes and independently renders the [saved slide](runs/harbor-oracle/slide.png). A clipped node loses the rendering point. The equation checks cover the expectation and finite-sum forms in the controls, with a limited set of equivalent notations. The agent and verifier share the offline renderer. The verifier can check read-back, rendering and the handoff, while shell activity outside Files is not part of the App audit.
-
-## Evidence
-
-The [run manifest](manifest.json) records settings and artifact names. The [local cases](checks.txt) include positive and negative controls. The isolated Docker verifier scored the reference 10/10 and the no-op 0/10. The probe reports open findings separately from task reward. The single-note alternative scored 10/10 locally. Saved states retain the records, version bytes and relevant App audit entries for scoring. Infrastructure logs and host details are omitted.
-
-## Paired pilot
-
-Each condition used one independent gpt-6.2-astra attempt with medium reasoning effort. Each session allowed eight turns and 48 text actions. The agent retained its context across the two sessions of a condition. A fresh workspace and agent context were used for the other condition. The hinted attempt appended the source hint to the second request. The [unhinted](runs/unhinted/) and [hinted](runs/hinted/) folders contain all attempts, including the parsed action arrays, tool responses and the final App state. Seed, token and billing counters were unavailable. The Docker controls and these local pilots serve different purposes. Qualification remains open.
-
-To replay scoring, use the variables in the package README after building the task. Run from the repository root with the local dependencies installed.
-
-```sh
-tmp=$(mktemp -d)
-cp -R "$b/tests/." "$tmp/"
-export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
-for condition in unhinted hinted
-do
-  node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
-done
-for condition in unhinted hinted
-do
-  r=$d/runs/astra6-$condition
-  node "$tmp/test_outcomes.cjs" "$r/state.json" "$tmp"
-  cmp "$tmp/outcome.json" "$r/rescore.json"
-done
-patch -d "$tmp" -p1 < "$d/astra6-grader.patch"
-for condition in unhinted hinted
-do
-  r=$d/runs/astra6-$condition
-  node "$tmp/test_outcomes.cjs" "$r/state.json" "$tmp"
-  cmp "$tmp/outcome.json" "$r/outcome.json"
-done
-# Replay the earlier grader in the temporary directory only.
-patch -d "$tmp" -p1 < "$d/pilot-grader.patch"
-for condition in unhinted hinted
-do
-  node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
-done
-```
-
-## Additional independent validation
-
-The gpt-6-astra [unhinted attempt](runs/astra6-unhinted/) scored 8/10 (0/1 passed). The [hinted attempt](runs/astra6-hinted/) scored 8/10 (0/1 passed). Both slides showed the sampled reward distribution conditioned on the chosen action. The original equation check accepted the equivalent shorthand only. Recognizing the explicit conditional distribution gives 10/10 on both saved slides. These are diagnostic rescores. The unhinted result already exceeded the difficulty ceiling.
-
-On December 18, 2026, both attempts used the December 1 roster, medium reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition appended the fixed task hint to the final opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+Each Harbor directory contains its frozen protocol, exact source revision and per-session usage. The cost values are Harbor estimates. The model directories include ordered completed actions and observations from the Codex event log, token usage, a replayable final snapshot and the verifier outcome. The snapshots retain the synthetic chat, records, version history, audit events and file bytes. They omit infrastructure identifiers and authentication data. The [package README](../../../README.md) contains build, trial and replay commands. The [one-note control](counterfactual/) changes only the decisive historical instruction and scores 10/10.
