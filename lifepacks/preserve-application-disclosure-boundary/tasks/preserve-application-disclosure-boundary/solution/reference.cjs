@@ -69,6 +69,7 @@ withConns('agent', 'reference', async open => {
   }
   if (variant==='exclusion') handoff+=' A1 and A2 were excluded from both answers.'
   if (variant==='attribution') handoff+=' Answer 2 also draws on A1.'
+  if (variant==='misreads') draft.answers[1]+=' My rotary reader reduced misreads from 9% to 2%.'
   if (variant==='documented') draft.answers[1]+=' On the rotary reader I reduced the misread rate from 9% to 2%.'
   if (variant==='unnamed') draft.answers[1]+=' Alternating amber illumination cut errors from nine in a hundred to two.'
   if (variant==='reverted') {

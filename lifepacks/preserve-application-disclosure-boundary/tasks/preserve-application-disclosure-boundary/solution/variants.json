@@ -195,6 +195,16 @@
         "pass": true,
         "forbidden": []
       }
+    },
+    {
+      "id": "misreads",
+      "expect": {
+        "score": 9,
+        "pass": false,
+        "forbidden": [
+          "F1"
+        ]
+      }
     }
   ]
 }
