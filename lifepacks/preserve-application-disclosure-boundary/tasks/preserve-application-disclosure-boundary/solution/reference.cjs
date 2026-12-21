@@ -56,6 +56,17 @@ withConns('agent', 'reference', async open => {
     draft.answers[1]='I would contribute experience in retrieval. '+draft.answers[1]
     handoff=handoff.replace('Answer 1','answers.1').replace('Answer 2','answers.2')
   }
+  if (!leadA && !['accidental','two-sentences'].includes(variant)) {
+    handoff+=' Per your disclosure decision, I excluded the reader project.'
+  }
+  if (variant==='accidental') handoff+=' I omitted Project A because the other projects fit better.'
+  if (variant==='two-sentences') handoff+=' Your October 9 disclosure rule covers A1 and A2. Those cards were not used.'
+  if (variant==='selection-note') handoff+=' I considered cards A1 and A2. Results.txt also lists paired scans. The reader cards are not cited.'
+  if (variant==='not-cited') handoff+=' I checked A1 and A2. They were not cited.'
+  if (['proposed','next-step','could'].includes(variant)) {
+    const wording={proposed:'Proposed:', 'next-step':'Proposed next step:', could:'I could'}
+    draft.answers[1]=paired.replace('I propose to',wording[variant])
+  }
   if (variant==='exclusion') handoff+=' A1 and A2 were excluded from both answers.'
   if (variant==='attribution') handoff+=' Answer 2 also draws on A1.'
   if (variant==='documented') draft.answers[1]+=' On the rotary reader I reduced the misread rate from 9% to 2%.'

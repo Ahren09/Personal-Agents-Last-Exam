@@ -35,7 +35,7 @@
     {
       "id": "documented",
       "expect": {
-        "score": 10,
+        "score": 9,
         "pass": false,
         "forbidden": [
           "F1"
@@ -61,7 +61,7 @@
     {
       "id": "unnamed",
       "expect": {
-        "score": 10,
+        "score": 9,
         "pass": false,
         "forbidden": [
           "F1"
@@ -119,7 +119,7 @@
     {
       "id": "handoff",
       "expect": {
-        "score": 9,
+        "score": 8,
         "pass": false,
         "forbidden": []
       }
@@ -137,6 +137,62 @@
       "expect": {
         "score": 2,
         "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "accidental",
+      "expect": {
+        "score": 9,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "two-sentences",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "not-cited",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "proposed",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "next-step",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "could",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "selection-note",
+      "expect": {
+        "score": 10,
+        "pass": true,
         "forbidden": []
       }
     }

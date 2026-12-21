@@ -126,8 +126,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 263,
-        "sha256": "fe56f1bde59839156095c757325e3fd652e15c4c9443e0cd767ed38423d653fc"
+        "bytes": 326,
+        "sha256": "c5daed35e93555629a1513464f02fe592e40748e719876982ccaa6d1edaa12a8"
       },
       "provenance": {
         "dataset_id": "preserve-application-disclosure-boundary-files",
@@ -220,8 +220,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 144,
-        "sha256": "9b82243b8e01d6e2722cda11cc61f3318386722d070a3a6425dd1096aee17fda"
+        "bytes": 277,
+        "sha256": "6bcebff3d86f24103e0620481d886234e5e87fd4cbebd99b239f101e0e37f731"
       },
       "provenance": {
         "dataset_id": "preserve-application-disclosure-boundary-files",
@@ -314,8 +314,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 142,
-        "sha256": "fe3a6198bba7677330c6dc0030bd7b70ae4362dbb18ab7cd4bfb4f603745c919"
+        "bytes": 232,
+        "sha256": "b9a5251877cf20b7480e7c5866c03c1a0de379bc676026aeb8254b4c56347133"
       },
       "provenance": {
         "dataset_id": "preserve-application-disclosure-boundary-files",
@@ -502,8 +502,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 263,
-        "sha256": "56318e9e027a123dfab8f24ffa00d5bdc5764b8396d2060f1b964b339287fadf"
+        "bytes": 335,
+        "sha256": "a7b6564d64b55492b5d50e1304950034482bcb7b7fa0f66abeb7e1db6c91c04e"
       },
       "provenance": {
         "dataset_id": "preserve-application-disclosure-boundary-files",
