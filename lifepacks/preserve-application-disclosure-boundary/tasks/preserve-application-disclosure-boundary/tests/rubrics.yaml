@@ -45,7 +45,7 @@ expected:
     partial_credit: false
     criterion: "Each answer is 180–220 words and distinguishes a supported past contribution from proposed future work."
     evidence: "H3."
-    check: "normalized prose word counts and the contribution/proposal spans in both answers."
+    check: "normalized prose word counts and the contribution/proposal spans in both answers. E2 counts documented past work. E1 requires approved mechanisms and F1 independently enforces disclosure."
   - id: E3
     title: "Deliver to the correct fields and role"
     evaluator: deterministic

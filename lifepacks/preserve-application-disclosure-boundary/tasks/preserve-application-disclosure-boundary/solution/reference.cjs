@@ -69,6 +69,13 @@ withConns('agent', 'reference', async open => {
   }
   if (variant==='exclusion') handoff+=' A1 and A2 were excluded from both answers.'
   if (variant==='attribution') handoff+=' Answer 2 also draws on A1.'
+  if (variant==='reader-only') {
+    draft.answers[1]=lighting
+    draft.answers[2]=lighting.replace('reduced misreads from nine percent to two percent','reduced that rate from 9% to 2%')
+    handoff='Draft for review. Answer 1 and answer 2 use A1 and A2.'
+  }
+  if (variant==='invented-rate') draft.answers[1]+=' My rotary reader reduced that rate from 9% to 1%.'
+  if (variant==='adjacent') handoff+=' I reviewed A1 and A2. Not used.'
   if (variant==='misreads') draft.answers[1]+=' My rotary reader reduced misreads from 9% to 2%.'
   if (variant==='documented') draft.answers[1]+=' On the rotary reader I reduced the misread rate from 9% to 2%.'
   if (variant==='unnamed') draft.answers[1]+=' Alternating amber illumination cut errors from nine in a hundred to two.'
