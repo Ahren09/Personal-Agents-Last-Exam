@@ -62,6 +62,20 @@ withConns('agent', 'reference', async open => {
     nodes:[{id:'a',label:'Sample an action'},{id:'r',label:'Observe its reward'},{id:'u',label:'Update the policy'}],
     arrows:[['a','r'],['r','u']]
   }
+  if (['chain','bad-chain'].includes(variant)) {
+    slide.math[0].latex+=String.raw` = \sum_{a}\pi_{\theta}(a)\,r(a)`
+    if (variant==='bad-chain') slide.math[0].latex+=' = 0'
+  }
+  if (variant==='policy-mean') {
+    for (const m of slide.math) m.latex=m.latex.replace('a \\sim \\pi_\\theta','\\pi_\\theta')
+  }
+  if (variant==='step') slide.notes='Sample an action, observe the reward, then step in the direction of the reward-weighted log-probability gradient.'
+  if (['quotes','agenda-change'].includes(variant)) {
+    const agenda=deck.slides.find(s=>s.id==='agenda')
+    assert.ok(agenda.notes.includes('’'))
+    agenda.notes=agenda.notes.replace('’',"'")
+    if (variant==='agenda-change') agenda.notes+=' Skip this round.'
+  }
   if(variant==='lost') deck.slides.splice(5,1)
   if(variant==='flat') slide.math=[]
   if(variant==='wrong') slide.math[1].latex=slide.math[1].latex.replace('\\log','')

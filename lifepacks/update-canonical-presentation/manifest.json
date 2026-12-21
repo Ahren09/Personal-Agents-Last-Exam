@@ -86,6 +86,7 @@
     "README.md": "456b144a9c889ecc2f4acd868a8a6daaea5604d92282d84229ee41be5d8e5a5d",
     "demo/update-canonical-presentation/evidence/astra6-grader.patch": "9f412ccd845302a2c8771d2ed8a2455eed9ee7859635a06048e8918bf64c1c2e",
     "demo/update-canonical-presentation/evidence/checks.txt": "0d6aaef376199b1c4d044e3b87a78a238cbfd77b538f88e27ce6c57bc0eccf77",
+    "demo/update-canonical-presentation/evidence/deck/protocol.json": "120839c553914f1889dc3fd268b3fbf774d70dde540ee47c7e229986474d1ed2",
     "demo/update-canonical-presentation/evidence/failure-analysis.md": "b71557d07c58b35828ae4b57f6f45c4722016ba8930d562dd30b047013cd555c",
     "demo/update-canonical-presentation/evidence/history.json": "8acf58a39ffb8468b141b6b6836fac9714ffbdd7db1f7f4ee9c3c800c856787e",
     "demo/update-canonical-presentation/evidence/manifest.json": "e503a3f26cf671d094d486073845475b9ed9b11507503c8634aba54e31de117d",
@@ -185,15 +186,15 @@
     "tasks/update-canonical-presentation/environment/workspace/notes/policies.json": "910084dd0d09f77af4414bef0c18820e24d5d7bd9ac20807761d43f13ec1b920",
     "tasks/update-canonical-presentation/environment/workspace/notes/seed.json": "27708ef7461b77fc8f5e8d52abc1aabb31c46c2068e01d3c1fe3195326ee7da2",
     "tasks/update-canonical-presentation/instruction.md": "60cd247c33f92c286d2677a10943abda016e998fbd8459a765779cabf72a5e86",
-    "tasks/update-canonical-presentation/solution/reference.cjs": "85757b88e7ac1d36e8855f93bc696a92a988b63ecbfb1866e0e50a27a126d4f1",
+    "tasks/update-canonical-presentation/solution/reference.cjs": "c2dd510ac429b5106b2cef89308dafc82487b0761807885aa8feac7fe2aa84a6",
     "tasks/update-canonical-presentation/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
-    "tasks/update-canonical-presentation/solution/variants.json": "485c753458b7400ce29850996642b706178fea9b0bdd2242324ee92167b259ed",
+    "tasks/update-canonical-presentation/solution/variants.json": "ac84ffd67b86f1384061f20b1b1583e425e4e9a673dcf131cbba766f00ee1cfe",
     "tasks/update-canonical-presentation/task.toml": "a8c3c259a1b20cd316e9a3de47803dc9c861af5ac6ddcff222649152deb62583",
     "tasks/update-canonical-presentation/tests/hints.md": "6c6ed10fba748920c89d3ef98710069281ef01e5d370dbd0a0bf8a34a0ac7c0d",
-    "tasks/update-canonical-presentation/tests/rubrics.yaml": "b067d926ca676c2faa326880c56040dc9394d688c255ebd989659de51dd31de5",
+    "tasks/update-canonical-presentation/tests/rubrics.yaml": "6fd6eebd5c8e7c8b7cdad490a5329cae41542a63fd6392bdd261a25de7a34b86",
     "tasks/update-canonical-presentation/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
-    "tasks/update-canonical-presentation/tests/test_outcomes.cjs": "8c02d1b69c5223dd1358cb60f24ba16284e80e9e40896bf9e44bcb737244bf57"
+    "tasks/update-canonical-presentation/tests/test_outcomes.cjs": "b186ecab270f6963e0a39c59fdf65942d6c000d1c8b436b4793a01143cbe850e"
   },
-  "status": "experimental-format-example",
+  "status": "submitted-for-review",
   "accepted_task": false
 }

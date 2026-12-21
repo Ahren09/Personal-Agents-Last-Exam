@@ -119,6 +119,56 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "chain",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "bad-chain",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "policy-mean",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "step",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "quotes",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "agenda-change",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F1"
+        ]
+      }
     }
   ]
 }

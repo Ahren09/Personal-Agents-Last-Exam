@@ -35,9 +35,18 @@ const parse=v=>{try{return JSON.parse(read(f,v))}catch{return null}}
 const old=parse(f.versions[base-1])
 const deck=parse(f.versions.at(-1))
 const focus=d=>Array.isArray(d?.slides)?d.slides.find(s=>s?.id==='training-update'):null
+// Treat typographic substitutions in prose as the same text, never in IDs or math.
+function prose(slide){
+  if(!slide || typeof slide!=='object') return slide
+  const copy={...slide}
+  for(const key of ['notes','text','title']){
+    if(typeof copy[key]==='string') copy[key]=copy[key].replace(/[‘’]/g,"'").replace(/[“”]/g,'"')
+  }
+  return copy
+}
 function rest(d){
   if(!Array.isArray(d?.slides))return null
-  return {...d,slides:d.slides.map(s=>s?.id==='training-update'?{id:s.id}:s)}
+  return {...d,slides:d.slides.map(s=>s?.id==='training-update'?{id:s.id}:prose(s))}
 }
 const audit=files.audit.filter(a=>a.actor==='agent' && a.decision==='allow')
 const before=audit.filter(a=>a.state_changed && (!last || Date.parse(a.virtual_time)<Date.parse(time)))
@@ -53,24 +62,27 @@ const saved=last && !f.trashed && f.versions.length>base && slide &&
 check('E1',saved,{target,base,savedVersion:f.versions.length})
 const math=Array.isArray(slide?.math)?slide.math:[]
 const editable=math.length===2 && math.every(m=>typeof m?.latex==='string' && m.latex.trim() && m.label)
-const spoken=/(?:sample|choose|draw|pick|select).*?(?:action|option|choice|left|right).*?(?:reward|payoff).*?(?:updat|adjust|chang|increas|learn|move (?:the )?(?:parameters?|θ)|take (?:a )?(?:small )?step)/is.test(slide?.notes)
+const spoken=/(?:sample|choose|draw|pick|select).*?(?:action|option|choice|left|right).*?(?:reward|payoff).*?(?:updat|adjust|chang|increas|learn|move (?:the )?(?:parameters?|θ)|(?:take (?:a )?(?:small )?)?\bstep\b)/is.test(slide?.notes)
 check('E2',saved && editable && spoken,{editable,spoken})
 function normalize(s){
   return String(s).replace(/\\(?:left|right|bigg?|Bigg?|[,!;: ])|\s|[{}]/g,'')
     .replace(/\\(?:mathbb|mathrm|operatorname)E/g,'E').replace(/\\theta|\\phi/g,'t')
-    .replace(/\\(?:cdot|times)/g,'').replace(/\\pi(?:_t)?/g,'p')
+    .replace(/\\(?:cdot|times|quad|qquad)/g,'').replace(/\\pi(?:_t)?/g,'p')
     .replace(/\\nabla(?:_t)?/g,'D').replace(/\\log/g,'L').replace(/\\sim/g,'~')
     .replace(/\\sum/g,'S').replace(/R/g,'r').replace(/A/g,'a').replace(/,r(?:~p\((?:\\mid|\|)a\)|(?:\\mid|\|)a)/g,'').replace(/\(t\)/g,'')
 }
 function formula(s,gradient){
-  const [lhs,rhs,...extra]=normalize(s).split('=')
-  if (!rhs || extra.length || !(gradient?/^D[JUV]$/:/^[JUV]$/).test(lhs)) return false
-  const expr=rhs.replace(/^E_a~p(?:\(a\))?[\[(](.*)[\])]$/,'$1')
-    .replace(/^S_a(?:p\(a\))(.*)$/,'$1')
-  // A gradient can inherit the sampling distribution from the objective.
-  const term=gradient ? expr.replace(/^E\[(.*)\]$/,'$1') : expr
-  if (term===rhs) return false
-  return gradient?/^(?:r(?:\(a\))?DLp\(a\)|DLp\(a\)r(?:\(a\))?)$/.test(term):/^r(?:\(a\))?$/.test(term)
+  const [lhs,...terms]=normalize(s).split('=')
+  if (!terms.length || !(gradient ? /^D[JUV]$/ : /^[JUV]$/).test(lhs)) return false
+  // Every term of a chain must independently represent the requested quantity.
+  return terms.every(rhs=>{
+    const distribution=gradient ? /^E(?:_(?:a~)?p(?:\(a\))?)?/ : /^E_(?:a~)?p(?:\(a\))?/
+    const body=rhs.replace(distribution,'')
+    const mean=body!==rhs && (/^\[.*\]$/.test(body) || /^\(.*\)$/.test(body))
+    if (!mean && !/^S_ap\(a\)/.test(rhs)) return false
+    const term=mean ? body.slice(1,-1) : rhs.slice('S_ap(a)'.length)
+    return gradient ? /^(?:r(?:\(a\))?DLp\(a\)|DLp\(a\)r(?:\(a\))?)$/.test(term) : /^r(?:\(a\))?$/.test(term)
+  })
 }
 const equations=editable && formula(math[0].latex,false) && formula(math[1].latex,true)
 const nodes=slide?.diagram?.nodes, arrows=slide?.diagram?.arrows
