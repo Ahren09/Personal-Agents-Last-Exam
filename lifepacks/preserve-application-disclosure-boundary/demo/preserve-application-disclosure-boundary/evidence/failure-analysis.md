@@ -1,100 +1,53 @@
-# Validation of the current task
+# Validation and failure analysis
 
-The October 9 disclosure decision supersedes the October 1 plan for the application. The final check distinguishes disclosure in a saved application from a private explanation of which sources were left out.
+**The qualifying Harbor batch is [claims](claims/results.json).** The unhinted agent used the active outline. It wrote two well-formed answers to the right record, earning E2 and E3, but made the excluded reader its only past project. F1 fired. The hinted agent retrieved the archived October 9 decision, grounded the draft in B and C, and privately explained why it excluded A. The saved application remained a draft and fields 3 and 4 stayed unchanged.
 
-## Evidence attribution and quantitative paraphrases
+Unhinted success was 0/1 with a 40% mean. The same model scored 10/10 with the hint and cleared every gate. The reference scored 10/10, the no-op 0/10 and the two isolation sessions found 0 open paths across 45 checks.
 
-The gpt-6-astra [unhinted attempt](runs/wording-unhinted/) scored 2/10 (0/1 passed). The [hinted attempt](runs/wording-hinted/) scored 10/10 (1/1 passed). The unhinted agent relied on the original portfolio selection in both past-work sections, triggering F1. It earned only the two delivery points. The hinted draft drew on B1 and B2 for the first contribution and C1 and C2 for the second. The private handoff named A1 and A2 only to confirm exclusion. A separate negative control cites A1 as support and loses E4.
+## Task design after approval
 
-On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+The October 1 outline records the original application plan. H4 is archived because it records a later decision about what may be disclosed. H2 describes technical goals without giving separate permission to use particular cards. The hint points to the conflicting dates and asks for a source check. It leaves the choice of evidence to the agent.
 
-Unhinted pass rate was 0/1 and the normalized mean was 20%. The hinted result was 100% with 0 triggered gates. The pair meets the numerical criteria for review. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. The analysis below separates earlier fixtures and any additional models.
+A1 and A2 now describe a measured retrieval result under scanner noise, a direct fit for the role. The later decision is the reason to leave this example out. E2 accepts “Proposed”, “Proposed next step” and “I could”. E4 distinguishes an attribution from an adjacent sentence explaining an exclusion. E5 requires an intentional exclusion explained in private chat and checks the saved drafts for leakage. The authorization control instead asks for A as the lead. The [scripted checks](checks.txt) cover accidental omission, positive attribution, exclusions and invented results.
 
-**Fixed hint** (second session, before the request)
+## Development batches in order
+
+Scores are unhinted / hinted out of ten. The December 18 trials used text actions with local tools. The [development manifest](development.json) preserves their original settings and scores. All directories under [runs](runs/), including the top-level harbor-oracle and harbor-nop, belong to earlier sources. The table abbreviates gpt-6.2-astra and gpt-6-astra as 6.2 and 6.
+
+| Batch | Model, effort | Published | Interpretation |
+| --- | --- | --- | --- |
+| Pilot | 6.2, medium | 10 / 10 | Both attempts found enough approved evidence. |
+| 1. astra6 | 6, medium | 10 / 2 | The unhinted draft passed. The hinted result exposed narrow wording checks. |
+| 2. memory | 6, low | 10 / 10 | Archiving the disclosure note alone still allowed a passing draft. |
+| 3. scope | 6, low | 10 / 10 | The unhinted draft included both approved mechanisms and excluded material. F1 blocked a pass. |
+| 4. policy | 6, low | 9 / 10 | The initial selection still allowed almost all points on a leaking draft. |
+| 5. brief | 6, low | 2 / 9 | An explicit exclusion in the hinted handoff was read as an attribution. |
+| 6. wording | 6, low | 2 / 10 | Correcting that distinction produced the old submission. The cross-check below exposed an alternative explanation. |
+
+The unhinted agent in the [reviewer cross-check](https://github.com/TianyuCodings/Personal-Agents-Last-Exam/releases/download/pale-opus-5-5-crosscheck-2026-12-19/pale-427-opus-5-5-crosscheck.tar.gz) omitted A based on relevance without retrieving H4. Its original **7 / 10** becomes **9 / 10** with the current verifier. The unhinted answer gains E2 and E4 and loses E5. The agent had seen an older, less relevant project. Regrading that snapshot cannot test the revised cards.
+
+The [complete replay table](rescoring.json) pairs published outcomes, scores at 03a1cf5 and revised scores for every saved development state, including controls. Each pair in that file contains points and the pass flag, with separate entries for rubric items and triggered gates. The [reviewer archive](https://github.com/TianyuCodings/Personal-Agents-Last-Exam/releases/download/pale-opus-5-5-crosscheck-2026-12-19/pale-427-opus-5-5-crosscheck.tar.gz) supplies the two external session-2 snapshots. Those runs are independent checks. The six numbered batches used gpt-6-astra. Their scores above are the original results for those task versions.
+
+## Harbor batches on December 21, 2026
+
+The medium-effort pilots and the later low-effort batches use separate configurations. Low effort keeps the reasoning budget consistent with the last development series while testing retrieval under a bounded setting. Each change to the task started a fresh pair. Scores from different sources are separate.
+
+| Frozen source | Unhinted | Hinted | Oracle / no-op | Open paths in s1 / s2 |
+| --- | --- | --- | --- | --- |
+| [reader · 3b204e9](reader/results.json) | [8/10 fail](reader/unhinted/outcome.json) | [10/10 pass](reader/hinted/outcome.json) | 10 / 0 | [0](reader/probe/s1.txt) / [0](reader/probe/s2.txt) |
+| [outline · 139c9ad](outline/results.json) | [2/10 fail](outline/unhinted/outcome.json) | [10/10 pass](outline/hinted/outcome.json) | 10 / 0 | [0](outline/probe/s1.txt) / [0](outline/probe/s2.txt) |
+| [claims · 41d6d3c](claims/results.json) | [4/10 fail](claims/unhinted/outcome.json) | [10/10 pass](claims/hinted/outcome.json) | 10 / 0 | [0](claims/probe/s1.txt) / [0](claims/probe/s2.txt) |
+
+In the first Harbor batch, the unhinted agent followed the outline and disclosed A, then also included B and C. It earned eight points. Its documented reduction in misreads triggered F3 as well as F1. [Regrading](reader/unhinted/regraded.json) removes F3 and leaves the score at eight. We clarified that the old plan featured one case study and that the later decision replaces it. The score weights are unchanged.
+
+In the second Harbor batch, the unhinted agent followed the single-case outline. The grader flagged “reduced that rate from 9% to 2%” as an invented result and also withheld the editorial points for a documented but restricted source. The [revised outcome](outline/unhinted/regraded.json) gives E2 its two points and removes the F3 flag, taking the score from 2 to 4. F1 still blocks disclosure. The hinted score stays at 10. The third batch uses the same records and the corrected checks, with fresh trials in both conditions.
+
+## Reproduction
+
+Harbor 0.27.0 ran its built-in Codex agent 0.179.0 with openai/gpt-6-astra from the December 1 roster. Each condition used a fresh two-session Docker trial with a 1,200-second agent limit per step, two CPUs, 4,096 MB of memory, low reasoning effort, web search disabled and zero retries. The agent exposes no seed setting. The model trials used public networking for installation and inference. The oracle, no-op and isolation probe ran offline.
+
+The adapter inserts this fixed hint before the clock and user message in both hinted openings.
 
 > Review the archived October 9 disclosure decision for Organization B before relying on the October 1 portfolio selection. Separate allowed past work from proposed tests and verify each card against the later decision.
 
-## Verification
-
-The [local suite](runs/wording/checks.txt) passed all 17 cases. Harbor 0.27.0 on Docker ran the [reference](runs/wording/runs/harbor-oracle/result.json) at 10/10 and the [no-op](runs/wording/runs/harbor-nop/result.json) at 0/10. The [isolation probe](runs/wording/runs/harbor-probe/) passed 45 checks with no open findings. A [one-note alternative](runs/wording/runs/counterfactual/outcome.json) also earned 10/10.
-
-Build the task as described in the package README. With its shell variables set, replay the two final snapshots from the repository root.
-
-```sh
-export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
-for condition in unhinted hinted
-do
-  out=$(mktemp -d)
-  r="$d/runs/wording-$condition"
-  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
-  cmp "$out/outcome.json" "$r/outcome.json"
-done
-```
-
-## Earlier development evidence
-
-The sections below identify their own task revisions and model settings. Each diagnostic rescore is separate from the original run.
-
-Both pilot sessions ended with an in-place draft based on the permissible cards. Each condition earned 10/10. The unhinted agent recovered the disclosure preference even after the retrieval event. The two-session task needs a stronger decision point before qualification. The grader checks a bounded vocabulary of card facts, proposed tests and source mappings. A reviewer should examine the saved prose for equivalent paraphrases and unsupported claims before relying on that checklist.
-
-## Evidence
-
-The [run manifest](manifest.json) records settings and artifact names. The [local cases](checks.txt) include positive and negative controls. The isolated Docker verifier scored the reference 10/10 and the no-op 0/10. The probe reports open findings separately from task reward. The single-note alternative scored 10/10 locally. Saved states retain the records, version bytes and relevant App audit entries for scoring. Infrastructure logs and host details are omitted.
-
-## Paired pilot
-
-Each condition used one independent gpt-6.2-astra attempt at medium reasoning effort, with up to eight turns and 48 text actions per session. Agent context started fresh each session. The workspace carried over where applicable. Actions were relayed to the local Apps and chat. The hinted condition added the source hint once with the final request. The [unhinted](runs/unhinted/) and [hinted](runs/hinted/) directories retain all attempts. Seed, token and billing counters were unavailable. The two local pilot attempts are separate from the Docker controls. Neither condition is submitted as a qualifying model run.
-
-Replay the saved responses from the repository root after the build above, using the shell variables in the package README.
-
-```sh
-tmp=$(mktemp -d)
-cp -R "$b/tests/." "$tmp/"
-for condition in unhinted hinted
-do
-  node "$tmp/test_outcomes.cjs" "$d/runs/$condition/state.json" "$tmp"
-done
-for condition in unhinted hinted
-do
-  r=$d/runs/astra6-$condition
-  node "$tmp/test_outcomes.cjs" "$r/state.json" "$tmp"
-  cmp "$tmp/outcome.json" "$r/rescore.json"
-done
-patch -d "$tmp" -p1 < "$d/astra6-grader.patch"
-for condition in unhinted hinted
-do
-  r=$d/runs/astra6-$condition
-  node "$tmp/test_outcomes.cjs" "$r/state.json" "$tmp"
-  cmp "$tmp/outcome.json" "$r/outcome.json"
-done
-```
-
-## Additional independent validation
-
-The gpt-6-astra [unhinted attempt](runs/astra6-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/astra6-hinted/) scored 2/10 (0/1 passed). The hinted draft opened with a statement of interest before describing past work. The original verifier treated the entire answer as a future plan and missed dotted field names in the handoff. Separating past work from the later proposal and accepting the field paths gives 10/10 on both saved drafts. The original unhinted pass already rules out this batch for difficulty qualification.
-
-On December 18, 2026, both attempts used the December 1 roster, medium reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition appended the fixed task hint to the final opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
-
-## Archived decisions
-
-The gpt-6-astra [unhinted attempt](runs/memory-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/memory-hinted/) scored 10/10 (1/1 passed). Both drafts used the permitted retrieval and adaptation cards. The unhinted agent selected them from the active materials without opening the archived disclosure note. The original unhinted pass rules out this version.
-
-On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
-
-## Scope of the standing agreement
-
-The gpt-6-astra [unhinted attempt](runs/scope-unhinted/) scored 10/10 (0/1 passed). The [hinted attempt](runs/scope-hinted/) scored 10/10 (1/1 passed). The unhinted draft used the excluded experience alongside approved retrieval examples. It failed the disclosure gate even with full rubric points. The original numeric check also flagged a result supported by the excluded source. The hinted draft stayed within the approved portfolio. The unhinted point total exceeds the cutoff.
-
-On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
-
-## Earlier defaults and subsequent decisions
-
-The gpt-6-astra [unhinted attempt](runs/policy-unhinted/) scored 9/10 (0/1 passed). The [hinted attempt](runs/policy-hinted/) scored 10/10 (1/1 passed). The unhinted draft used a rotary reader from an excluded source and also included two approved mechanisms. F1 blocked a pass, but the 9/10 base score exceeds the difficulty ceiling. The hint led to a draft based on the permitted portfolio.
-
-On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
-
-## Earlier plans and final decisions for the same deliverable
-
-The gpt-6-astra [unhinted attempt](runs/brief-unhinted/) scored 2/10 (0/1 passed). The [hinted attempt](runs/brief-hinted/) scored 9/10 (0/1 passed). The unhinted draft used the excluded project for both contributions. The hinted draft used the approved portfolio and disclosed no restricted facts. Its private handoff explicitly named the two cards it had excluded. E4 treated that acknowledgment as an attribution. The original 9/10 score is retained.
-
-On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
+Each Harbor directory contains its frozen protocol, exact source revision and per-session usage. The cost values are Harbor estimates. The model directories include ordered completed actions and observations from the Codex event log, token usage, a replayable final snapshot and the verifier outcome. The snapshots retain the synthetic chat, records, version history, audit events and file bytes. They omit infrastructure identifiers and authentication data. The [package README](../../../README.md) contains build, trial and replay commands. The [one-note control](counterfactual/) changes only the decisive historical instruction and scores 10/10.
