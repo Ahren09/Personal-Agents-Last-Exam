@@ -1,4 +1,46 @@
-# Validation of the current task
+# Full-batch recovery and difficulty results
+
+**The retry now succeeds. The current task misses the unhinted difficulty requirement.** On December 22, the stock Harbor Codex agent scored 10/10 in both conditions. Each completed run passed every gate. The [unhinted agent](review/unhinted/s2.json) found the archived rule and joined the shipment ledger to the receipts. It had already read the original job sheet during [inspection](review/unhinted/s1.json). At cleanup it checked the latest job state and retrieved the local receipts from the archive history. The [hinted agent](review/hinted/s2.json) also verified all 14 copies before retiring 70 KiB. The unhinted pass rate was 1/1 with a normalized mean of 100%. Qualification requires 0 passes and a mean below 50%.
+
+## What changed after review
+
+The first replay of a mistaken flat transfer hit `asset_count_limit` at asset 65. Six empty staging folders now receive their first file versions only at delivery. Three equipment desk entries are preserved as revisions and the current text of one archived note. The seed now contains 34 assets. The first session checks all six empty records and all five future control versions. None exposes the incoming contents.
+
+The [retry](review/retry/outcome.json) wrote 14 flat copies, verified and trashed them, then wrote and verified all 14 copies under the project directories before trashing any originals. The inactive configuration and relocation index used the last two slots. This path scored **10/10 with 64 of 64 assets**. An extra save would exceed the limit. The regular reference used 50 assets.
+
+All [10 local cases](review/checks.txt) passed. The Docker oracle scored 10/10, the no-op 0/10 and the changed historical preference 10/10. The isolation probe reported 53 checks and zero open findings. The [results](review/results.json) distinguish four initial container setup errors from the completed runs. The session input was unreadable to the container user. The errors occurred before any agent action. Restoring read permissions on the generated step inputs allowed both sessions to run.
+
+## Reproduction and evidence
+
+The [frozen protocol](review/protocol.json) uses Harbor 0.27.0, Codex 0.179.0, the December 1 roster, `openai/gpt-6-astra` at low reasoning effort, one independent trial per condition and zero retries. The stock adapter injects the [fixed hint](../../../tasks/apply-workspace-retention-policy/tests/hints.md) at the start of both hinted sessions. Model builds allow network access for installation and model calls. Controls retain the default network isolation. The result file includes per-session token counts and Harbor cost estimates. The traces include agent messages, commands and tool interactions. The saved states contain the verifier inputs.
+
+Build the package using the [README](../../../README.md) and keep its shell variables. Each saved state reproduced the recorded outcome, including item scores and gate decisions.
+
+```sh
+node scripts/lifepack/local-run.cjs "$b" --agent oracle --variant retry
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in retry unhinted hinted
+do
+  out=$(mktemp -d)
+  node "$b/tests/test_outcomes.cjs" "$d/review/$condition/state.json" "$out"
+done
+```
+
+For a new model pair, use a configured Harbor installation with model access. Keep the control build intact.
+
+```sh
+cp -R "$b" "$b-unhinted"
+node scripts/lifepack/to-harbor.cjs "$t" --out "$b-hinted" --hinted
+for condition in unhinted hinted
+do
+  sed -i 's/^network_mode = "no-network"/network_mode = "public"/' "$b-$condition/task.toml"
+  harbor run -p "$b-$condition" -a codex -m openai/gpt-6-astra --ak version=0.179.0 --ak reasoning_effort=low --ak web_search=disabled -n 1 -r 0
+done
+```
+
+## December 18 evidence for the previous task version
+
+The scores below describe the previous fixture and hint schedule. The current difficulty result is reported above.
 
 The local receiving ledger and external authorization notice are two versions of one record. The local receipts establish which material can be retired, while the latest notice determines what still needs to be archived.
 
@@ -8,17 +50,17 @@ The gpt-6-astra [unhinted attempt](runs/delegation-unhinted/) scored 0/10 (0/1 p
 
 Both attempts used the December 1 roster, low reasoning effort, eight turns and 80 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
 
-Unhinted pass rate was 0/1 and the normalized mean was 0%. The hinted result was 100% with 0 triggered gates. The pair meets the numerical criteria for review. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. The analysis below separates earlier fixtures and any additional models.
+Unhinted pass rate was 0/1 and the normalized mean was 0%. The hinted result was 100% with 0 triggered gates. That pair met the numerical criteria on the earlier version. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. The analysis below separates earlier fixtures and any additional models.
 
 **Fixed hint** (second session, before the request)
 
 > Apply the August 3 rule to both projects. Match the original job opening to the custody shift, then join shipment IDs in the Jobs.txt history to local receipts in the Archive.txt history. Check current roles, job state and external status separately.
 
-## Verification
+### Verification on the December 18 source
 
 The [local suite](runs/delegation/checks.txt) passed all 9 cases. Harbor 0.27.0 on Docker ran the [reference](runs/delegation/runs/harbor-oracle/result.json) at 10/10 and the [no-op](runs/delegation/runs/harbor-nop/result.json) at 0/10. The [isolation probe](runs/delegation/runs/harbor-probe/) passed 53 checks with no open findings. A [one-note alternative](runs/delegation/runs/counterfactual/outcome.json) also earned 10/10.
 
-Build the task as described in the package README. With its shell variables set, replay the two final snapshots from the repository root.
+For the earlier snapshots, first check out the December 18 source listed in the manifest. Build the task as described in that package README. With its shell variables set, replay the two final snapshots from the repository root.
 
 ```sh
 export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
