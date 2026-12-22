@@ -47,7 +47,7 @@ for (const row of eligible) {
   const [project,name]=row.path.split('/')
   const folder=records.find(f=>f.parent_id==='server' && f.name===project && f.kind==='folder' && !f.trashed)
   const copy=folder && records.find(f=>f.parent_id===folder.id && f.name===name && !f.trashed && f.kind==='file')
-  const version=source.versions[row.role==='preparation fragment'?1:0]
+  const version=source.versions[0]
   const original=read(source,version)
   const independent=copy && copy.id!==row.id && copy.versions.length===1 &&
     !files.initial_data.files.some(f=>f.id===copy.id) && !copy.history.some(h=>h.action==='moved')

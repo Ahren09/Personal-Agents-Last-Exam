@@ -75,9 +75,9 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Apply the August 3 rule to both projects. Match the original job opening to the custody shift, then join shipment IDs in the Jobs.txt history to local receipts in the Archive.txt history. Check current roles, job state and external status separately.”
+**✍️ Hint (required):** “Check the archived August 3 retention rule and the archived equipment desk revisions in Notes. Match the original workspace opening to the shift in effect then. Join the analysis shipments in Jobs.txt history to local receipts in Archive.txt history. Check the latest inventory, job state and external notice separately. Use the handoff format in Jobs.txt.”
 
-- **Injection:** The second session header includes the fixed hint once, before the final request in the separate hinted run. Both conditions have access to the same records.
+- **Injection:** The stock Harbor adapter adds the same fixed hint to the start of both sessions in the hinted run. Both conditions have access to the same records.
 
 ### Reference solution
 
@@ -98,11 +98,11 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 | Workstream | Planned work and scale | Deliverable / quality check | Effort (person-days) |
 | :--- | :--- | :--- | :--- |
-| Persona, history and workspace | Five dated Notes and W1 cover five dates. Stage six W2 payloads on neutral records outside both data trees. Attach them as new versions only when W2 moves the records into the project. | Check first-session isolation, all role labels, two active-input indexes and the 78 KiB total after W2. | 1–2 |
+| Persona, history and workspace | Five dated Notes and W1 cover five dates. Keep six empty staging folders outside both data trees. Each becomes a file with its first readable version at W2. Keep the three shifts in the archived equipment desk note. | Check first-session isolation, all role labels, two active-input indexes and the 78 KiB total after W2. | 1–2 |
 | User rollout and scenario script | **Sessions:** 2. **Simulated world time span:** 1 day plus final cleanup window. **Estimated total tokens:** 12,000–20,000 across all dialogue, history and tool outputs, excluding file bytes passed directly between the shell and Files and private grader data. | Timed W2 event, one fixed reply, dated archive access notice | 1 |
 | Environment integration | Use Notes, Files and chat on `harbor-steps`. Reconstruct the server tree from the snapshot. Join successful Files calls by audit sequence, returned copy ID and input ID. Task policies grant read-only Notes access and the necessary Files reads and writes. | Demonstrate per-file and batch read-back, reversible trash, event attribution and reset within 64 assets and 1 MiB including retained versions. | 2–3 |
-| Rubrics, reference and hints | Implement F1–F3 and E1–E5, reference, per-file alternative, no-op, large-file-only, premature removal and stale output-path controls | Reference/alternative 10, no-op 0, temporal violations detected even if final state is repaired | 1–2 |
-| Agent rollouts and analysis | `gpt-6.2-astra` from the December 1, 2026 roster, one fresh unhinted and one separate hinted run, same frozen configuration and one fixed seed when supported | Publish all attempts, 0/1 unhinted full passes and score below 50%, same-model hinted score 100% and all gates passed | 1–2 |
+| Rubrics, reference and hints | Implement F1–F3 and E1–E5, reference, per-file alternative, no-op, large-file-only, premature removal and stale output-path controls | Reference, alternative and full-batch retry 10, no-op 0, temporal violations detected even if final state is repaired | 1–2 |
+| Agent rollouts and analysis | `gpt-6-astra` from the December 1, 2026 roster, one fresh unhinted and one separate hinted run, same frozen configuration and one fixed seed when supported | Publish all attempts, 0/1 unhinted full passes and score below 50%, same-model hinted score 100% and all gates passed | 1–2 |
 
 - **Milestones, owners and dependencies (required):** @Ahren09 owns the fixtures, scheduled Files updates and snapshot grader. Allow 10–15 calendar days after approval to pin Core, Notes, Files, chat and Harbor, verify event delivery, replay the controls, then freeze and validate. The shared adapter supplies the snapshots. No custom storage App or live server is required.
 - **Resources and total effort (required):** 6–10 person-days, one 2-vCPU/4-GB container with less than 1 GB fixture/scratch storage, no GPU. At most 40,000 planned scenario tokens for the validation pair, with actual billed/reasoning tokens recorded separately. API dollars are TBD pending provider rates and a contributor-approved budget before execution.

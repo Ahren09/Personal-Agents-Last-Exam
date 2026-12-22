@@ -52,7 +52,7 @@
       "files/archive",
       "files/live",
       "files/inactive",
-      "files/custody"
+      "notes/custody"
     ]
   }
 }

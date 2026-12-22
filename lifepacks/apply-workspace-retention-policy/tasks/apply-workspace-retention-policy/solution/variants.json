@@ -69,6 +69,14 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "retry",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
     }
   ]
 }

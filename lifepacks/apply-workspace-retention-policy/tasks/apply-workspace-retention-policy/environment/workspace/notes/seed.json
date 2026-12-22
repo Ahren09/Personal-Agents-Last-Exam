@@ -125,6 +125,51 @@
       "archived": false,
       "attachments": [],
       "revisions": []
+    },
+    {
+      "id": "custody",
+      "account_id": "notes-a",
+      "created_at": "2026-08-14T08:00:00-04:00",
+      "updated_at": "2026-08-14T15:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-14T08:00:00-04:00",
+          "action": "seeded"
+        },
+        {
+          "at": "2026-08-14T10:30:00-04:00",
+          "action": "update"
+        },
+        {
+          "at": "2026-08-14T15:00:00-04:00",
+          "action": "update"
+        },
+        {
+          "at": "2026-08-14T15:00:00-04:00",
+          "action": "flags"
+        }
+      ],
+      "trashed": false,
+      "title": "L14 equipment desk · August 14",
+      "body": "L14 · equipment desk, August 14\n15:00 | field survey. L14 released for the next Heron and Teal collection. Newly opened field kits keep closed sources and diagnostic intermediates offline.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": true,
+      "attachments": [],
+      "revisions": [
+        {
+          "at": "2026-08-14T08:00:00-04:00",
+          "title": "L14 equipment desk · August 14",
+          "body": "L14 · equipment desk, August 14\n08:00 | field survey. Offline kit issued to field crew for Heron and Teal. Retain working materials locally for kits opened on this shift."
+        },
+        {
+          "at": "2026-08-14T10:30:00-04:00",
+          "title": "L14 equipment desk · August 14",
+          "body": "L14 · equipment desk, August 14\n10:30 | analysis accepted custody of L14 through 15:00. Receiving desk assignments for completed work\nHeron | Estuary\nTeal | Reed\nField kits are handled at Harbour. The live run is independent."
+        }
+      ]
     }
   ]
 }

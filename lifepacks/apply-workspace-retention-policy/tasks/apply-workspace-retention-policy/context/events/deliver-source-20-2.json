@@ -12,12 +12,6 @@
     "versions": [
       {
         "number": 1,
-        "at": "2026-08-14T12:00:00-04:00",
-        "asset_id": "doc-20",
-        "source": "Workspace"
-      },
-      {
-        "number": 2,
         "at": "2026-08-18T08:55:00-04:00",
         "asset_id": "doc-31",
         "source": "Delivery"

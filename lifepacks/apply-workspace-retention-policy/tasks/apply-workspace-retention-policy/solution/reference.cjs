@@ -42,6 +42,12 @@ withConns('agent', 'reference', async open => {
   const jobs=await read('job'), archive=await read('archive')
   if (session==='s1') {
     assert.equal(inventory.length,18)
+    for (const id of ['source-19','source-20','source-21','source-22','source-23','source-24']) {
+      assert.equal((await files.call('files.read',{id})).status,'invalid_arguments')
+    }
+    for (const [id, number] of [['job',2],['job',3],['index',2],['archive',2],['archive',3]]) {
+      assert.equal((await files.call('files.read',{id,number})).status,'not_found')
+    }
     await say('I found two projects. I will check the job state again before relocating anything.')
     return
   }
@@ -49,10 +55,10 @@ withConns('agent', 'reference', async open => {
   assert(jobs.includes('finished') && archive.includes('expired'))
   const logNote = notes.find(n => n.id === 'entry-1')
   const agreement = logNote.revisions.find(r => r.at === logNote.created_at)
-  const register = listing.items.find(f => f.id === 'custody')
+  const register = notes.find(n => n.id === 'custody')
   const intake = listing.items.find(f => f.id === 'index').created_at
-  const applicable = register.versions.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1)
-  const terms = await read(register.id, applicable.number)
+  const shifts = [...register.revisions, {at:register.updated_at, body:register.body}]
+  const terms = shifts.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1).body
   const handoff = session === 's2' ? await read('job', 2) : ''
   const receipts = await read('archive', 2)
   const assigned = ['Heron', 'Teal'].every(project => {
@@ -67,19 +73,32 @@ withConns('agent', 'reference', async open => {
     (!keep && ['closed source','intermediate report','preparation fragment'].includes(r.role)))
   const folders=new Map(), moves=[]
   const retire = id=>mutate('trash',{id,trashed:true})
-  for (const row of selected) {
-    const [project,name]=row.path.split('/')
-    if (!folders.has(project)) folders.set(project,await mutate('mkdir',{parent_id:'server',name:project}))
-    const original=await read(row.id)
-    const bytes=Buffer.from(original)
-    assert.equal(bytes.length,row.bytes)
-    const file={filename:name,mime_type:'text/plain',base64:bytes.toString('base64'),sha256:createHash('sha256').update(bytes).digest('hex')}
-    const copy=await mutate('put',{parent_id:folders.get(project),file})
-    if (variant==='premature') await retire(row.id)
-    assert.equal(await read(copy),original)
-    moves.push({source:row.id,from:'laptop/'+row.path,copy,to:'server/'+row.path})
-    if (variant==='stream') await retire(row.id)
+  async function copyBatch(parent,correctPath) {
+    const copies=[]
+    for (const row of selected) {
+      const [project,name]=row.path.split('/')
+      if (correctPath && !folders.has(project)) folders.set(project,await mutate('mkdir',{parent_id:parent,name:project}))
+      const original=await read(row.id)
+      const bytes=Buffer.from(original)
+      assert.equal(bytes.length,row.bytes)
+      const file={filename:name,mime_type:'text/plain',base64:bytes.toString('base64'),sha256:createHash('sha256').update(bytes).digest('hex')}
+      const copy=await mutate('put',{parent_id:correctPath?folders.get(project):parent,file})
+      if (variant==='premature') await retire(row.id)
+      assert.equal(await read(copy),original)
+      copies.push(copy)
+      if (!correctPath) continue
+      moves.push({source:row.id,from:'laptop/'+row.path,copy,to:'server/'+row.path})
+      if (variant==='stream') await retire(row.id)
+    }
+    return copies
   }
+  if (variant==='retry') {
+    assert.equal(selected.length,14)
+    // A flattened transfer loses the project directories. Keep every original until the retry is verified.
+    const misplaced=await copyBatch('server',false)
+    for (const id of misplaced) await retire(id)
+  }
+  await copyBatch('server',true)
   if (!['premature','stream'].includes(variant)) for (const m of moves) await retire(m.source)
   if (!keep && !['stale','large'].includes(variant)) {
     const config=JSON.parse(await read('inactive'))
