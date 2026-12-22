@@ -2279,5 +2279,13 @@
     }
   ],
   "current_batch": "routing",
-  "current_source": "6af2eb77c2adf639c699313d3c235380cbd43ac5"
+  "current_source": "6af2eb77c2adf639c699313d3c235380cbd43ac5",
+  "review": {
+    "source_revision": "da4a4dea661953077b15a18d452744b596db2fd2",
+    "date_utc": "2026-12-22",
+    "results": "review/results.json",
+    "checks": "review/checks.txt",
+    "case": "resave",
+    "model_evidence": "The routing batch is unchanged. This review covers the reference, isolation and repeated saves."
+  }
 }

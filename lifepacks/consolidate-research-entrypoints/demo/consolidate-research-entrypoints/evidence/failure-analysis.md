@@ -1,4 +1,22 @@
-# Validation of the current task
+# Repeated edits and delivery isolation
+
+Three rounds of edits and smoke tests on all five callers fit below the 64-asset limit. The [resave case](review/resave/outcome.json) earned **10/10** with 57 assets. The seed contains 36, including the staged payloads. Each of the 15 intermediate saves is read back and exercised by the Python CLI. Five final fixes and the migration record bring the total to 57. The full project checks run on the persisted checkout.
+
+The first session now tries to read all four future versions of the helper, caller and late test. All four reads returned `not_found`. The second session loads the actual delivery, retires the five duplicate modules and checks both predictors.
+
+The [December 22 results](review/results.json) cover [12 local cases](review/checks.txt), the Docker oracle (10/10), no-op (0/10), a changed historical agreement (10/10), and 47 isolation checks with zero open findings. These checks used Harbor 0.27.0 and Docker 29.10.2. The stock `--hinted` build puts the same hint before both sessions. The agent-facing records, scoring and hint text are unchanged. The model evidence below comes from December 18 and used a second-session hint.
+
+## Reproduce the review case
+
+Build the package using the [README](../../../README.md) and keep its shell variables. The [saved state](review/resave/state.json) contains the fields used by the verifier. The replay produced the same item scores and gate decisions.
+
+```sh
+node scripts/lifepack/local-run.cjs "$b" --agent oracle --variant resave
+out=$(mktemp -d)
+PALE_TASK_DIR="$PWD/$b/environment/pale-task" node "$b/tests/test_outcomes.cjs" "$d/review/resave/state.json" "$out"
+```
+
+## December 18 model evidence
 
 The same passing caller tests support two different maintenance decisions. The downstream owner in the support register and the evaluation owner on the late test determine whether the checkout still needs a public interface.
 
