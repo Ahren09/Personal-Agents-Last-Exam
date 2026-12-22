@@ -85,6 +85,14 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "resave",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
     }
   ]
 }

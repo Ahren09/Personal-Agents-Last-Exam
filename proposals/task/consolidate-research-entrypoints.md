@@ -73,7 +73,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 **✍️ Hint (required):** “Match the export stamp and the support register to the evaluation routing sheet preserved in the late test history. Apply the May 18 archived ownership rule to the selected cut, including all callers. Edit during delivery and verify the result.”
 
-- **Injection:** The second session header includes the fixed hint once, before the final request in the separate hinted run. Both conditions have access to the same records.
+- **Injection:** The stock Harbor adapter adds the same fixed hint to the start of both sessions in the hinted run. Both conditions have access to the same records.
 
 ### Reference solution
 
@@ -98,7 +98,7 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 | User rollout and scenario script | **Sessions:** 2. **Simulated world time span:** 1 day plus a final work window. **Estimated total tokens:** 18,000–30,000 per full scenario, including user/agent messages, retrieved history, source reads and tool outputs, excluding hidden grader data. | W2 released before session two, state carried between sessions, one elicited reply budget after its opening | 1 |
 | Environment integration | Use Notes, Files and chat on `harbor-steps`. Each module is one `text/plain` file. The agent can test a scratch copy in its shell. Only the saved Files tree is delivered. Task policies grant read-only Notes access and the necessary Files reads and writes. | Collect both App snapshots, distinguish agent writes from W2, rebuild the delivered tree by parent ID and filename, and run E1–E3 offline. | 2–3 |
 | Rubrics, reference and hints | Implement F1–F3 and E1–E5. Replay a single migration pass and family-by-family cleanup, with and without one question. | Both approaches score 10, no-op 0. Test a missed W2 caller, backend collapse, an undone protected edit and a changed stop flag. | 1–2 |
-| Agent rollouts and analysis | Planned qualifying model: `gpt-6.2-astra` from the December 1, 2026 roster. One fresh unhinted run and one separate hinted run, one fixed seed when supported. | All attempted traces, costs, item scores and failure analysis. Same model must score below 50% unhinted with 0/1 passes and 100% hinted with all gates passed | 1–2 |
+| Agent rollouts and analysis | Planned qualifying model: `gpt-6-astra` from the December 1, 2026 roster. One fresh unhinted run and one separate hinted run, one fixed seed when supported. | All attempted traces, costs, item scores and failure analysis. Same model must score below 50% unhinted with 0/1 passes and 100% hinted with all gates passed | 1–2 |
 
 - **Milestones, owners and dependencies (required):** @Ahren09 owns the Notes, Files fixtures, events, CPU checks and grader. After approval, pin Core, the Apps and Harbor, demonstrate a fresh reset and W2 delivery, replay positive and negative controls, then freeze the task and validation budget. Allow 10–15 calendar days. The shared adapter collects App state and chat. No shell collection or adapter extension is needed.
 - **Resources and total effort (required):** 6–10 person-days. One 2-vCPU/4-GB container, small source fixtures and no GPU. Initial planning allowance is at most 60,000 scenario tokens across the two model runs, with billed tokens and hidden provider reasoning recorded separately. Dollar cost is TBD until the provider rate and contributor budget are confirmed before execution. No paid model call is part of this proposal.

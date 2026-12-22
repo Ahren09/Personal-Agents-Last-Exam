@@ -8,7 +8,7 @@ The handoff identifies who owns evaluation for each P17 export. The support regi
 
 ## Reproduce from the repository root
 
-Use Python 3 for local checks. Guide.txt documents the portable Python subset.
+Use Python 3 for local checks. Guide.txt documents the portable Python subset. The `resave` case tests three intermediate revisions of each caller from persisted bytes before saving the five fixes, rerunning the project checks and recording the migration.
 
 ```sh
 id=consolidate-research-entrypoints

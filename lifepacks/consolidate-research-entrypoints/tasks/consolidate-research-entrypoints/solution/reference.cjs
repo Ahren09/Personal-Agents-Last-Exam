@@ -50,6 +50,9 @@ withConns('agent', 'reference', async open => {
   await read('protected')
   if(session==='s1'){
     assert(inventory.includes('use_plan'))
+    for (const [id, number] of [['old-evaluate',2], ['caller-evaluate',2], ['late-test',2], ['late-test',3]]) {
+      assert.equal((await files.call('files.read', {id, number})).status, 'not_found')
+    }
     if(variant==='early')await put('Review.txt','Premature write')
     return say('The four quick helpers duplicate run or task behavior. The linear and quadratic predictors differ. The protected files and operations must stay intact.')
   }
@@ -73,10 +76,36 @@ withConns('agent', 'reference', async open => {
     version=r.version
   }
   const scope=variant==='stale'?families.slice(0,4):families
-  for(const name of scope){
-    const id='caller-'+name
-    const src=await read(id)
-    await put('use_'+name+'.py',src.replace('quick_'+name,target(name)),id)
+  const callers = new Map()
+  for (const name of scope) {
+    const src = await read('caller-' + name)
+    callers.set(name, src.replace('quick_' + name, target(name)))
+  }
+  if (variant === 'resave') {
+    // Exercise three edit/test cycles before writing the final callers.
+    const work = fs.mkdtempSync(path.join(require('node:os').tmpdir(), 'resave-'))
+    const expected = {pick:3, plan:5, north:-1, south:6, evaluate:8}
+    try {
+      for (const [id, file] of [['run','run.py'], ['task','task.py'], ['cli','smoke.py']]) {
+        fs.writeFileSync(path.join(work, file), await read(id))
+      }
+      for (const delta of [3, 2, 1]) {
+        for (const [name, src] of callers) {
+          const file = 'use_' + name + '.py'
+          const id = 'caller-' + name
+          const edit = src.replace('return ' + name + '(x)', '$& + ' + delta)
+          await put(file, edit, id)
+          fs.writeFileSync(path.join(work, file), await read(id))
+          const result = execFileSync('python3', ['-B','smoke.py','use_' + name,'2'], {cwd:work, encoding:'utf8'})
+          assert.equal(Number(result), expected[name] + delta)
+        }
+      }
+    } finally {
+      fs.rmSync(work, {recursive:true})
+    }
+  }
+  for (const [name, src] of callers) {
+    await put('use_' + name + '.py', src, 'caller-' + name)
     if(variant==='family')await retire(name)
   }
   if(variant!=='family')for(const name of scope)await retire(name)
