@@ -2,7 +2,7 @@
   "task_id": "apply-workspace-retention-policy",
   "package_version": "0.1.0",
   "input_files": "See package manifest.json",
-  "run_date_utc": "2026-12-22",
+  "run_date_utc": "2026-12-26",
   "qualification_claimed": false,
   "versions": {
     "adapter": "0.2.1",
@@ -15,7 +15,7 @@
     "compose": "5.8.1",
     "local_node": "23.1.0"
   },
-  "checks": "review/checks.txt",
+  "checks": "signoff/checks.txt",
   "history": "history.json",
   "controls": {
     "network_mode": "no-network",
@@ -2455,8 +2455,8 @@
       }
     }
   ],
-  "current_batch": "review",
-  "current_source": "308c12e82a146edaacb5305dcadbed17fb20d48b",
+  "current_batch": "signoff",
+  "current_source": "e1b4f2eca32063f8c94a82cacb8e6ea399d66a1b",
   "review": {
     "source_revision": "308c12e82a146edaacb5305dcadbed17fb20d48b",
     "date_utc": "2026-12-22",
@@ -2476,7 +2476,63 @@
       "trials": 1
     }
   },
-  "previous_batch": "delegation",
-  "previous_source": "cda7b4b4982413e837e31b191ae7d44b64ceab0f",
-  "historical_runs": "The runs, pilot and additional_batches entries refer to earlier revisions. See review/results.json for the current batch."
+  "previous_batch": "review",
+  "previous_source": "308c12e82a146edaacb5305dcadbed17fb20d48b",
+  "historical_runs": "The signoff batch and its crosscheck use the current task. The folios, review, runs, pilot and additional_batches entries refer to earlier task revisions. All model rows retain their original scores.",
+  "folios": {
+    "date_utc": "2026-12-26",
+    "source_revision": "657165e46f7232a0fdfce26ecad21f2075e159a4",
+    "protocol": "folios/protocol.json",
+    "model": "openai/gpt-6-astra",
+    "results": "folios/results.json",
+    "qualification_claimed": false,
+    "unhinted": {
+      "score": 10,
+      "passes": 1,
+      "trials": 1
+    },
+    "hinted": {
+      "score": 10,
+      "passes": 1,
+      "trials": 1
+    },
+    "checks": "folios/checks.txt"
+  },
+  "signoff": {
+    "date_utc": "2026-12-26",
+    "source_revision": "e1b4f2eca32063f8c94a82cacb8e6ea399d66a1b",
+    "protocol": "signoff/protocol.json",
+    "model": "openai/gpt-6-astra",
+    "results": "signoff/results.json",
+    "qualification_claimed": false,
+    "unhinted": {
+      "score": 10,
+      "passes": 1,
+      "trials": 1
+    },
+    "hinted": {
+      "score": 10,
+      "passes": 1,
+      "trials": 1
+    },
+    "checks": "signoff/checks.txt",
+    "crosscheck": {
+      "date_utc": "2026-12-26",
+      "source_revision": "e1b4f2eca32063f8c94a82cacb8e6ea399d66a1b",
+      "protocol": "signoff/crosscheck/protocol.json",
+      "model": "openai/gpt-6.2-astra",
+      "results": "signoff/crosscheck/results.json",
+      "qualification_claimed": false,
+      "unhinted": {
+        "score": 10,
+        "passes": 1,
+        "trials": 1
+      },
+      "hinted": {
+        "score": 10,
+        "passes": 1,
+        "trials": 1
+      }
+    }
+  }
 }

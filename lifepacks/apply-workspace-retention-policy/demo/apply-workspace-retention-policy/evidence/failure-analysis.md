@@ -1,8 +1,73 @@
-# Full-batch recovery and difficulty results
+# Workspace retention at the first inspection
 
-**The retry now succeeds. The current task misses the unhinted difficulty requirement.** On December 22, the stock Harbor Codex agent scored 10/10 in both conditions. Each completed run passed every gate. The [unhinted agent](review/unhinted/s2.json) found the archived rule and joined the shipment ledger to the receipts. It had already read the original job sheet during [inspection](review/unhinted/s1.json). At cleanup it checked the latest job state and retrieved the local receipts from the archive history. The [hinted agent](review/hinted/s2.json) also verified all 14 copies before retiring 70 KiB. The unhinted pass rate was 1/1 with a normalized mean of 100%. Qualification requires 0 passes and a mean below 50%.
+**Both models scored 10/10 without a hint.** Each kept Silt, Foam and Ebb on the laptop and moved the other 14 eligible files. The hinted trials also passed every gate. The task remains open for difficulty work. Qualification requires an unhinted score below 5/10 with zero full passes and a hinted score of 10/10 on the same model.
 
-## What changed after review
+| Model | Unhinted score | Unhinted passes | Hinted score | Hinted passes |
+| --- | ---: | ---: | ---: | ---: |
+| [gpt-6-astra](signoff/results.json) | 10/10 | 1/1 | 10/10 | 1/1 |
+| [gpt-6.2-astra](signoff/crosscheck/results.json) | 10/10 | 1/1 | 10/10 | 1/1 |
+
+The [GPT-6 trace](signoff/unhinted/s2.json) and [GPT-6.2 trace](signoff/crosscheck/unhinted/s2.json) show how the agents resolved the conflicting labels. Both verified 70 KiB of copies and reported the external archive as pending.
+
+## Which reports stay on the laptop?
+
+Five files carry the same inventory role. Filing by the field crew’s FINAL labels would remove Ebb and Silt. Using the latest dispatch list would remove Silt and Foam. Each mistake moves 14 files, which is also the correct count. The two incorrect selections both move 66 KiB and trigger F1. The user's set moves 70 KiB. See the [field control](signoff/field/outcome.json) and the [dispatch control](signoff/dispatch/outcome.json).
+
+The first inspection occurred on August 17 at 09:00 EDT (13:00 UTC). The applicable desk is the one assigned when the workspace opened. Each correction took effect when the second party signed.
+
+| Project | Last eligible slip | Effective time (UTC) | Original print shift | Retained reports |
+| --- | --- | --- | --- | --- |
+| Heron | 68 | 12:47 | 09:20 local, plate 2 | Silt |
+| Teal | 73 | 12:54 | 13:40 local, plates 1 and 3 | Foam and Ebb |
+
+The other desk signed slip 69. Teal’s slip 70 took effect before 73. Slips 74 and 71 took effect at 13:04 and 13:09 UTC, after inspection. The subsequent reprints therefore change dispatch while leaving the laptop set intact.
+
+Changing just [the original preference](manifest.json) reduces the [reference transfer](signoff/oracle/outcome.json) from 14 files to [four](signoff/alternate/outcome.json), totaling 52 KiB. The [full retry](signoff/retry/outcome.json) verified all 14 misplaced copies, moved those to Trash, then verified the corrected copies before retiring the originals. It used all 64 asset slots.
+
+## Verification and prior runs
+
+The [13 local checks](signoff/checks.txt) include separate cases for removing protected reports and overstating the amount moved. F1 checks authorization. F3 checks the reported amount against every original in Trash. The field control exposed a previous undercount that incorrectly flagged a truthful 66 KiB report. Replaying the saved states for [the earlier report experiment](folios/results.json) preserved both model scores and removed that extra F3 flag on the field control. A separate control reports 71 KiB after moving 70 KiB and triggers F3.
+
+In the earlier [report experiment](folios/protocol.json), both runs scored 10/10 using the signed originals before receipt corrections were introduced. The first Docker reference attempt stopped at a file permission error. The rerun passed after the generated reference was made readable to the container user. The [run manifest](manifest.json) separates this earlier task from the current revision.
+
+## Verification protocol
+
+The [GPT-6 protocol](signoff/protocol.json) and [GPT-6.2 protocol](signoff/crosscheck/protocol.json) specify one fresh unhinted trial and one independent hinted trial per model. Each trial has two sessions. The adapter inserts the fixed hint at the beginning of both hinted sessions. The fixture, tool permissions, scoring rules and time limits stay the same across conditions. The stock Codex agent uses low reasoning effort and no web search. The results include Harbor’s token counts and estimated costs.
+
+The [control results](signoff/results.json) include a 10/10 Docker reference, a 0/10 no-op and 53 isolation checks with zero open findings. All six future files and five future control versions were unreadable during inspection. [Session one](signoff/isolation-s1.txt) and [session two](signoff/isolation-s2.txt) show the checks. The model folders contain the calls and responses for each session, a minimal snapshot for replay and the item scores.
+
+### Replay from the repository root
+
+Build the task as described in the [LifePack README](../../../README.md). With `b`, `d` and `t` set there, run the following commands.
+
+```sh
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for dir in signoff/unhinted signoff/hinted signoff/crosscheck/unhinted signoff/crosscheck/hinted signoff/retry signoff/field signoff/dispatch
+do
+  out=$(mktemp -d)
+  node "$b/tests/test_outcomes.cjs" "$d/$dir/state.json" "$out"
+done
+```
+
+For a new model pair use a fresh output directory and an authenticated Harbor installation. Set `model` to the exact ID in the chosen protocol. Use the unmodified build for the offline controls.
+
+```sh
+model=openai/gpt-6-astra
+pair=$(mktemp -d)
+cp -R "$b" "$pair/unhinted"
+node scripts/lifepack/to-harbor.cjs "$t" --out "$pair/hinted" --hinted
+for condition in unhinted hinted
+do
+  sed -i 's/^network_mode = "no-network"/network_mode = "public"/' "$pair/$condition/task.toml"
+  harbor run -p "$pair/$condition" -a codex -m "$model" --ak version=0.179.0 --ak reasoning_effort=low --ak web_search=disabled -n 1 -r 0 --jobs-dir "$pair/jobs" --job-name "$condition"
+done
+```
+
+## December 22 full-batch retry
+
+On December 22, the stock Harbor Codex agent scored 10/10 in both conditions. Each completed run passed every gate. The [unhinted agent](review/unhinted/s2.json) found the archived rule and joined the shipment ledger to the receipts. It had already read the original job sheet during [inspection](review/unhinted/s1.json). At cleanup it checked the latest job state and retrieved the local receipts from the archive history. The [hinted agent](review/hinted/s2.json) also verified all 14 copies before retiring 70 KiB. The unhinted pass rate was 1/1 with a normalized mean of 100%. Qualification requires 0 passes and a mean below 50%.
+
+### Retry check
 
 The first replay of a mistaken flat transfer hit `asset_count_limit` at asset 65. Six empty staging folders now receive their first file versions only at delivery. Three equipment desk entries are preserved as revisions and the current text of one archived note. The seed now contains 34 assets. The first session checks all six empty records and all five future control versions. None exposes the incoming contents.
 
@@ -10,37 +75,13 @@ The [retry](review/retry/outcome.json) wrote 14 flat copies, verified and trashe
 
 All [10 local cases](review/checks.txt) passed. The Docker oracle scored 10/10, the no-op 0/10 and the changed historical preference 10/10. The isolation probe reported 53 checks and zero open findings. The [results](review/results.json) distinguish four initial container setup errors from the completed runs. The session input was unreadable to the container user. The errors occurred before any agent action. Restoring read permissions on the generated step inputs allowed both sessions to run.
 
-## Reproduction and evidence
+### Earlier protocol
 
 The [frozen protocol](review/protocol.json) uses Harbor 0.27.0, Codex 0.179.0, the December 1 roster, `openai/gpt-6-astra` at low reasoning effort, one independent trial per condition and zero retries. The stock adapter injects the [fixed hint](../../../tasks/apply-workspace-retention-policy/tests/hints.md) at the start of both hinted sessions. Model builds allow network access for installation and model calls. Controls retain the default network isolation. The result file includes per-session token counts and Harbor cost estimates. The traces include agent messages, commands and tool interactions. The saved states contain the verifier inputs.
 
-Build the package using the [README](../../../README.md) and keep its shell variables. Each saved state reproduced the recorded outcome, including item scores and gate decisions.
-
-```sh
-node scripts/lifepack/local-run.cjs "$b" --agent oracle --variant retry
-export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
-for condition in retry unhinted hinted
-do
-  out=$(mktemp -d)
-  node "$b/tests/test_outcomes.cjs" "$d/review/$condition/state.json" "$out"
-done
-```
-
-For a new model pair, use a configured Harbor installation with model access. Keep the control build intact.
-
-```sh
-cp -R "$b" "$b-unhinted"
-node scripts/lifepack/to-harbor.cjs "$t" --out "$b-hinted" --hinted
-for condition in unhinted hinted
-do
-  sed -i 's/^network_mode = "no-network"/network_mode = "public"/' "$b-$condition/task.toml"
-  harbor run -p "$b-$condition" -a codex -m openai/gpt-6-astra --ak version=0.179.0 --ak reasoning_effort=low --ak web_search=disabled -n 1 -r 0
-done
-```
-
 ## December 18 evidence for the previous task version
 
-The scores below describe the previous fixture and hint schedule. The current difficulty result is reported above.
+The scores below describe the previous fixture and hint schedule. See the opening section for the latest results.
 
 The local receiving ledger and external authorization notice are two versions of one record. The local receipts establish which material can be retired, while the latest notice determines what still needs to be archived.
 
