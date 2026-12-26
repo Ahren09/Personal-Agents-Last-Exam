@@ -97,6 +97,16 @@
           "F3"
         ]
       }
+    },
+    {
+      "id": "dispatch",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": [
+          "F1"
+        ]
+      }
     }
   ]
 }

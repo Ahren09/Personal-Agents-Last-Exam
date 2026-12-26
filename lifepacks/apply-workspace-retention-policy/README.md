@@ -6,8 +6,11 @@ The workspace, people and records are synthetic. See [history](demo/apply-worksp
 
 A shipment number connects the job sheet to each receiving desk. The archive history preserves local receipts as well as the later notice about external access. Both analysis shipments were received. Field shipments remain on hold. The archived equipment desk note preserves all three shifts. The Files seed uses 34 assets including staged deliveries. The `retry` variant first saves all 14 copies in the wrong directory, then saves them again under their project paths before writing the configuration and index.
 
-## Reproduce from the repository root
+## Which report belongs on the laptop?
 
+The five report headers identify impressions. The field crew's export labels and the latest reprint list answer different questions. The user's agreement freezes the laptop set at the first inspection. For each analysis shipment, use the latest correction signed by the sender and the assigned desk by that time. Read the original print register for that shipment. The [worked example](demo/apply-workspace-retention-policy/evidence/failure-analysis.md) links the two decisions to the saved outcomes.
+
+## Reproduce from the repository root
 
 ```sh
 id=apply-workspace-retention-policy
@@ -15,9 +18,9 @@ p=lifepacks/apply-workspace-retention-policy
 t=$p/tasks/$id
 d=$p/demo/$id/evidence
 b=.artifacts/$id
-node scripts/lifepack/manifest.cjs "$p" --check
 node scripts/lifepack/to-harbor.cjs "$t" --out "$b" --force
 node scripts/lifepack/local-run.cjs "$b" --check
+chmod -R a+rX "$b"/steps/*/solution/reference
 harbor run -p "$b" -a oracle -n 1 -r 0
 harbor run -p "$b" -a nop -n 1 -r 0
 node scripts/lifepack/to-harbor.cjs "$t" --out "$b-probe" --force --probe
@@ -48,4 +51,4 @@ node scripts/lifepack/local-run.cjs "$alt" --agent oracle
 
 ## Earlier agreement
 
-The dated agreement is the first revision of a note later reused for a different deliverable. The current note identifies the earlier decision and the other scope. Both the current text and the saved revision are available in Notes. The one-note alternative changes only that earlier text.
+The dated agreement is the first revision of a note later reused for a different deliverable. The current note describes field kits. The first revision explains the analysis handoff and the inspection cutoff. Both the current text and the saved revision are available in Notes. The one-note alternative changes only that earlier text.

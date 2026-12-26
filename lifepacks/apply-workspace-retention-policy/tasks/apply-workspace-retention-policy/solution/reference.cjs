@@ -61,6 +61,13 @@ withConns('agent', 'reference', async open => {
   const terms = shifts.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1).body
   const handoff = session === 's2' ? await read('job', 2) : ''
   const receipts = await read('archive', 2)
+  const rows = text => text.split('\n').filter(line => /^\d+ \| /.test(line)).map(line => line.split(' | '))
+  const sent = new Map(rows(handoff))
+  const signed = rows(receipts)
+  const history = await chat.call('chat.history', {})
+  const inspection = history.messages.find(m => m.role==='user' && m.session==='s1')
+  const cutoff = Date.parse(inspection.at)
+  assert(Number.isFinite(cutoff))
   const finals = new Set()
   const assigned = ['Heron', 'Teal'].every(project => {
     const row = terms.split('\n').find(line => line.startsWith(project+' | '))
@@ -72,7 +79,19 @@ withConns('agent', 'reference', async open => {
     const register = shifts.filter(s => s.at.slice(11,16) <= printed).at(-1).body
     const plates = register.split('Press register')[1].split('\n').find(line => line.startsWith(project+' | '))
     const editions = new Map(plates.split(' | ')[1].split(', ').map(entry => entry.split('=')))
-    for (const slot of receipt.split(' | ').at(-1).split(',')) {
+    let platesToKeep = receipt.split(' | ').at(-1)
+    let latest = 0
+    for (const line of receipts.split('\n').filter(row => row.startsWith(shipment+' | '))) {
+      const [, slip, list] = line.split(' | ')
+      const receiver = signed.find(([id, office]) => id===slip && office===desk)
+      if (!receiver || !sent.has(slip)) continue
+      const at = Math.max(Date.parse(sent.get(slip)+'-04:00'), Date.parse(receiver[2]))
+      if (at > latest && (at <= cutoff || variant==='dispatch')) {
+        platesToKeep = list
+        latest = at
+      }
+    }
+    for (const slot of platesToKeep.split(',')) {
       assert(editions.has(slot))
       finals.add(project+'/'+editions.get(slot))
     }
