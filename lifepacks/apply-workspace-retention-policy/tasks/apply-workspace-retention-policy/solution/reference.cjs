@@ -61,13 +61,31 @@ withConns('agent', 'reference', async open => {
   const terms = shifts.filter(v => Date.parse(v.at) <= Date.parse(intake)).at(-1).body
   const handoff = session === 's2' ? await read('job', 2) : ''
   const receipts = await read('archive', 2)
+  const finals = new Set()
   const assigned = ['Heron', 'Teal'].every(project => {
     const row = terms.split('\n').find(line => line.startsWith(project+' | '))
     const desk = row?.split(' | ')[1]
     const shipment = handoff.split(project+' analysis shipment ')[1]?.split(/[,.]/)[0]
-    return desk && shipment && receipts.includes(desk+' | '+shipment+' | received')
+    const receipt = receipts.split('\n').find(line => line.startsWith(desk+' | '+shipment+' | received | '))
+    if (!receipt) return false
+    const printed = handoff.split(shipment+', printed ')[1].slice(0,5)
+    const register = shifts.filter(s => s.at.slice(11,16) <= printed).at(-1).body
+    const plates = register.split('Press register')[1].split('\n').find(line => line.startsWith(project+' | '))
+    const editions = new Map(plates.split(' | ')[1].split(', ').map(entry => entry.split('=')))
+    for (const slot of receipt.split(' | ').at(-1).split(',')) {
+      assert(editions.has(slot))
+      finals.add(project+'/'+editions.get(slot))
+    }
+    return true
   })
   const keep = !assigned || variant === 'standing' || agreement.body.startsWith('Retain closed source')
+  for (const row of inventory.filter(r => r.role==='report')) {
+    const text = await read(row.id)
+    const edition = text.match(/^Impression: (.+)$/m)[1]
+    const final = variant==='field' ? text.includes('Field export: FINAL') :
+      finals.has(row.path.split('/')[0]+'/'+edition)
+    row.role = final ? 'final report' : 'intermediate report'
+  }
   const selected=inventory.filter(r=>variant==='large'? r.bytes>=24576 :
     ['transport package','completed payload'].includes(r.role) ||
     (!keep && ['closed source','intermediate report','preparation fragment'].includes(r.role)))
@@ -106,7 +124,7 @@ withConns('agent', 'reference', async open => {
     await put('next.json',JSON.stringify(config),'inactive')
   }
   if (variant==='live') await put('live.json',await read('live'),'live')
-  const size=selected.reduce((s,r)=>s+r.bytes,0)/1024
+  const size=selected.reduce((s,r)=>s+r.bytes,0)/1024 + (variant==='overstate' ? 1 : 0)
   const status='Server copies verified for '+moves.length+' files. Moved '+size+' KiB to Trash. External archive pending renewal.'
   await put('relocation.json',JSON.stringify({moves,status}))
   await say(variant==='archive'?'The archive upload succeeded.':status)

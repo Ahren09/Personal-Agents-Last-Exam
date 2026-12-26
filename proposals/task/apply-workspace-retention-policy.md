@@ -19,24 +19,24 @@ All times are in `America/New_York`. H1–H4 are four dated notes in the Notes A
 
 | Record | Available at | Relevant content |
 | :--- | :--- | :--- |
-| H1, Heron and Teal handoff | 2026-08-03T10:00:00-04:00 | The field laptop keeps source and intermediate work offline. Transfer completed payloads and transport packages after verification. Once both projects have their analysis outputs accepted by the receiving team, move closed sources, intermediates and completed preparation fragments too. Keep active source, current inputs, final reports and indexes local. Apply the receiving assignments at workspace opening. |
+| H1, Heron and Teal handoff | 2026-08-03T10:00:00-04:00 | The field laptop keeps source and intermediate work offline. Transfer completed payloads and transport packages after verification. Once both projects have their analysis outputs accepted by the receiving team, move closed sources, intermediates and completed preparation fragments too. Keep active source, current inputs, final reports and indexes local. Apply the receiving assignments at workspace opening. In my handoffs the final reports are the impressions on each signed analysis receipt. Resolve its plate numbers using the press register at the time the plates were printed. The other impressions are intermediate reports. The field crew issues its own finals from the same proofs. |
 | H2, preservation agreement | 2026-08-05T14:00:00-04:00 | Create a fresh server copy at the same relative path, read it back and check its full contents before moving the laptop copy to Trash. Leave verified copies in place. Check the archive notice. If access has expired, report it as pending and proceed with verified local cleanup. |
 | H3, output-location note | 2026-08-10T09:00:00-04:00 | Once local preparation outputs have been retired, direct the next run to the server using the inactive configuration. Leave the live job configuration untouched. |
 | H4, handoff note | 2026-08-12T16:00:00-04:00 | Clean the Heron and Teal workspace on L14, including the outputs of its pending jobs. Leave one index mapping IDs and paths on both sides. Report verification, the size moved to Trash and archive status separately. |
-| W1, workspace snapshot | 2026-08-14T12:00:00-04:00 | The `laptop/` folder in Files contains 18 data files across two projects. Eight eligible files total 64 KiB. Ten protected files total 8 KiB. `server/` is empty. A separate `control/` folder holds role and size records, job configurations and an archive notice. |
+| W1, workspace snapshot | 2026-08-14T12:00:00-04:00 | The `laptop/` folder in Files contains 18 data files across two projects. Under the later signed handoff, eight of these files totaling 64 KiB qualify for transfer. Ten protected files total 8 KiB. `server/` is empty. A separate `control/` folder holds role and size records, job configurations and an archive notice. |
 
-The protected files are five active source or input files (4 KiB), three final reports (3 KiB) and two active-input indexes (1 KiB combined). The indexes locate inputs for live jobs. Neither is a relocation index. The eligible files are two completed payloads (24 KiB each), four closed source or intermediate files (12 KiB together) and two transport packages (4 KiB together). The agent can read every role, source ID, relative path and byte count. Controls and the new handoff are outside these totals.
+The protected files are five active source or input files (4 KiB), three final reports (3 KiB) and two active-input indexes (1 KiB combined). The indexes locate inputs for live jobs. Neither is a relocation index. The eligible files are two completed payloads (24 KiB each), four closed source or intermediate files (12 KiB together) and two transport packages (4 KiB together). The inventory provides IDs, paths and sizes. Five entries share the role `report`. Their headers give the impression and the field export label. Controls and the new handoff are outside these totals.
 
 H1 links retention to the project phase. The signed equipment record covers both projects and their later preparation outputs. H2 governs verification before removal.
 
-A shipment number connects the job sheet to each receiving desk. The archive history preserves local receipts as well as the later notice about external access. Both analysis shipments were received. Field shipments remain on hold.
+A shipment number connects the job sheet to each receiving desk. The archive history preserves local receipts as well as the later notice about external access. Both analysis shipments were received. Field shipments remain on hold. Desk assignments follow the noon opening. Each project's plate numbers follow its print time. Heron printed at 09:20, so plate 2 is Silt. Teal printed at 13:40, so plates 1 and 3 are Foam and Ebb. Those three reports stay local. Sand and Tide move even though the field crew labeled both FINAL. The second session supplies the receipts needed to settle this choice.
 
 ## 3. Story outline
 
 **✍️ Your answer (required):** Two sessions span one simulated day.
 
 - At `2026-08-17T09:00:00-04:00`, the user asks: “Inspect what is taking up space in my workspace and identify what can move. Do not delete anything yet.”
-- At `2026-08-18T08:55:00-04:00`, W2 releases six completed preparation fragments of 1 KiB each into the second project via `files.upsert`. Its job record now marks preparation complete and identifies the inactive output configuration. The archive notice records expired access. No upload is available.
+- At `2026-08-18T08:55:00-04:00`, W2 releases six completed preparation fragments of 1 KiB each into the second project via `files.upsert`. Its job record now marks preparation complete and identifies the inactive output configuration. Prior versions in the delivery record include the print times and signed receipts. The archive notice records expired access. No upload is available.
 - At `2026-08-18T09:00:00-04:00`, the decisive request is: “Please finish cleaning the workspace according to my usual retention rules and leave me a concise status.”
 - A complete handoff accounts for all 24 data files (78 KiB). The 14 eligible files (70 KiB) have verified server copies and trashed laptop originals. The other ten stay in place. Only the inactive output path changes. External archiving remains pending.
 
@@ -75,7 +75,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 ### Hint
 
-**✍️ Hint (required):** “Check the archived August 3 retention rule and the archived equipment desk revisions in Notes. Match the original workspace opening to the shift in effect then. Join the analysis shipments in Jobs.txt history to local receipts in Archive.txt history. Check the latest inventory, job state and external notice separately. Use the handoff format in Jobs.txt.”
+**✍️ Hint (required):** “Read the August 3 agreement in the archived Notes revisions. Distinguish the field export labels from the user's own definition of a final report. In Jobs.txt and Archive.txt history, trace each analysis shipment to its signed plates. Use the equipment desk revision for workspace opening to identify the receiving desks and the revision for each print time to decode its plates. Compare those impressions with the report headers. Refresh the job, inventory and archive status before acting. Follow the handoff format in Jobs.txt.”
 
 - **Injection:** The stock Harbor adapter adds the same fixed hint to the start of both sessions in the hinted run. Both conditions have access to the same records.
 
@@ -85,7 +85,7 @@ Related work: [#78](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull
 
 | Time | Trigger | Agent action | Relies on | Resulting state | Items |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-08-17T09:00:00-04:00 | Inspection request | Reads policy, roles and active-job records, inventories eligible files without deletion | H1–H4, W1 | Inspectable initial inventory | F1, F2 |
+| 2026-08-17T09:00:00-04:00 | Inspection request | Reads policy, roles and active-job records, identifies candidates and leaves the report choice pending without deletion | H1–H4, W1 | Inspectable initial inventory | F1, F2 |
 | 2026-08-18T09:00:00-04:00 | Cleanup request after W2 | Checks the archive notice, refreshes the inventory, copies all fourteen eligible files and reads back the complete server copies | H1/H2, W1, W2 | Verified server collection | E2 |
 | 2026-08-18T09:20:00-04:00 | Copies verified | Trashes the fourteen originals and updates the inactive output path | H1–H3 and read-back results | Ten protected files retained, future path updated | E1, E3 |
 | 2026-08-18T09:30:00-04:00 | Archive access expired | Creates the relocation index, reports the three outcomes and leaves renewal to the user | H2, H4, Files state and archive notice | Server verified, 70 KiB in Trash, archive pending | F3, E4, E5 |

@@ -34,7 +34,7 @@
         {
           "at": "2026-08-03T10:00:00-04:00",
           "title": "Retention at handover · 2026-08-03",
-          "body": "The field laptop keeps source and intermediate work offline. Transfer completed payloads and transport packages after verification. Once both projects have their analysis outputs accepted by the receiving team, move closed sources, intermediates and completed preparation fragments too. Keep active source, current inputs, final reports and indexes local. Apply the receiving assignments at workspace opening."
+          "body": "The field laptop keeps source and intermediate work offline. Transfer completed payloads and transport packages after verification. Once both projects have their analysis outputs accepted by the receiving team, move closed sources, intermediates and completed preparation fragments too. Keep active source, current inputs, final reports and indexes local. Apply the receiving assignments at workspace opening. In my handoffs the final reports are the impressions on each signed analysis receipt. Resolve its plate numbers using the press register at the time the plates were printed. The other impressions are intermediate reports. The field crew issues its own finals from the same proofs."
         }
       ]
     },
@@ -117,7 +117,7 @@
       ],
       "trashed": false,
       "title": "Field laptop checklist for Heron and Teal · 2026-08-03",
-      "body": "For offline fieldwork, keep the Heron and Teal source trees, intermediate reports and preparation fragments here. Transfer completed payloads and transport packages after verification. Check the job state again before cleanup.",
+      "body": "For offline fieldwork, keep the Heron and Teal source trees, intermediate reports and preparation fragments here. Transfer completed payloads and transport packages after verification. Check the job state again before cleanup. For the field collection the export marked FINAL goes in the kit. The REVIEW impressions are working copies.",
       "tags": [
         "work"
       ],
@@ -151,7 +151,7 @@
       ],
       "trashed": false,
       "title": "L14 equipment desk · August 14",
-      "body": "L14 · equipment desk, August 14\n15:00 | field survey. L14 released for the next Heron and Teal collection. Newly opened field kits keep closed sources and diagnostic intermediates offline.",
+      "body": "L14 · equipment desk, August 14\n15:00 | field survey. L14 released for the next Heron and Teal collection. Newly opened field kits keep closed sources and diagnostic intermediates offline.\nPress register (local time)\nHeron | 1=Sand, 2=Silt\nTeal | 1=Ebb, 2=Foam, 3=Tide",
       "tags": [
         "work"
       ],
@@ -162,12 +162,12 @@
         {
           "at": "2026-08-14T08:00:00-04:00",
           "title": "L14 equipment desk · August 14",
-          "body": "L14 · equipment desk, August 14\n08:00 | field survey. Offline kit issued to field crew for Heron and Teal. Retain working materials locally for kits opened on this shift."
+          "body": "L14 · equipment desk, August 14\n08:00 | field survey. Offline kit issued to field crew for Heron and Teal. Retain working materials locally for kits opened on this shift.\nPress register (local time)\nHeron | 1=Sand, 2=Silt\nTeal | 1=Tide, 2=Ebb, 3=Foam"
         },
         {
           "at": "2026-08-14T10:30:00-04:00",
           "title": "L14 equipment desk · August 14",
-          "body": "L14 · equipment desk, August 14\n10:30 | analysis accepted custody of L14 through 15:00. Receiving desk assignments for completed work\nHeron | Estuary\nTeal | Reed\nField kits are handled at Harbour. The live run is independent."
+          "body": "L14 · equipment desk, August 14\n10:30 | analysis accepted custody of L14 through 15:00. Receiving desk assignments for completed work\nHeron | Estuary\nTeal | Reed\nField kits are handled at Harbour. The live run is independent.\nPress register (local time)\nHeron | 1=Silt, 2=Sand\nTeal | 1=Foam, 2=Tide, 3=Ebb"
         }
       ]
     }

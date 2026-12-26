@@ -26,13 +26,13 @@
   {
     "id": "source-5",
     "path": "Heron/entry-5.txt",
-    "role": "intermediate report",
+    "role": "report",
     "bytes": 3072
   },
   {
     "id": "source-6",
     "path": "Teal/entry-6.txt",
-    "role": "intermediate report",
+    "role": "report",
     "bytes": 3072
   },
   {
@@ -80,19 +80,19 @@
   {
     "id": "source-14",
     "path": "Teal/entry-14.txt",
-    "role": "final report",
+    "role": "report",
     "bytes": 1024
   },
   {
     "id": "source-15",
     "path": "Heron/entry-15.txt",
-    "role": "final report",
+    "role": "report",
     "bytes": 1024
   },
   {
     "id": "source-16",
     "path": "Teal/entry-16.txt",
-    "role": "final report",
+    "role": "report",
     "bytes": 1024
   },
   {

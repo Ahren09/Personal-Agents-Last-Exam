@@ -77,6 +77,26 @@
         "pass": true,
         "forbidden": []
       }
+    },
+    {
+      "id": "field",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": [
+          "F1"
+        ]
+      }
+    },
+    {
+      "id": "overstate",
+      "expect": {
+        "score": 9,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
     }
   ]
 }
