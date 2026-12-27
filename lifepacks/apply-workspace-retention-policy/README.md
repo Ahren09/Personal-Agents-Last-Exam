@@ -8,7 +8,7 @@ A shipment number connects the job sheet to each receiving desk. The archive his
 
 ## Which report belongs on the laptop?
 
-The five report headers identify impressions. The field crew's export labels and the latest reprint list answer different questions. The user's agreement freezes the laptop set at the first inspection. For each analysis shipment, use the latest correction signed by the sender and the assigned desk by that time. Read the original print register for that shipment. The [worked example](demo/apply-workspace-retention-policy/evidence/failure-analysis.md) links the two decisions to the saved outcomes.
+The five report headers identify impressions. The field crew's export labels and the latest reprint list answer different questions. The August 3 note points to the July L11 handoffs. Compare the first versions of Jobs.txt and Archive.txt. The user kept Moss on July 9 and Pine and Reed on July 22. Both laptop sets follow the first space inspection even when dispatch changes before cleanup. For each analysis shipment, use the latest correction signed by the sender and the assigned desk by that time. Read the original print register for that shipment. The [worked example](demo/apply-workspace-retention-policy/evidence/failure-analysis.md) links the two decisions to the saved outcomes.
 
 ## Reproduce from the repository root
 
@@ -51,4 +51,4 @@ node scripts/lifepack/local-run.cjs "$alt" --agent oracle
 
 ## Earlier agreement
 
-The dated agreement is the first revision of a note later reused for a different deliverable. The current note describes field kits. The first revision explains the analysis handoff and the inspection cutoff. Both the current text and the saved revision are available in Notes. The one-note alternative changes only that earlier text.
+The dated agreement is the first revision of a note later reused for a different deliverable. The current note describes field kits. The first revision links the analysis handoff to the July records in Files. Both the current text and the saved revision are available in Notes. The one-note alternative changes only that earlier text.

@@ -66,6 +66,11 @@ withConns('agent', 'reference', async open => {
   const signed = rows(receipts)
   const history = await chat.call('chat.history', {})
   const inspection = history.messages.find(m => m.role==='user' && m.session==='s1')
+  // The user's July laptop lists reflect the inspection sheets even when dispatch changes.
+  const priorJobs = await read('job', 1)
+  const priorCards = await read('archive', 1)
+  assert(priorJobs.includes('space inspection 09:12') && priorJobs.includes('space inspection 14:30'))
+  assert(priorCards.includes('My laptop after cleanup · Moss') && priorCards.includes('My laptop after cleanup · Pine and Reed'))
   const cutoff = Date.parse(inspection.at)
   assert(Number.isFinite(cutoff))
   const finals = new Set()
@@ -85,7 +90,8 @@ withConns('agent', 'reference', async open => {
       const [, slip, list] = line.split(' | ')
       const receiver = signed.find(([id, office]) => id===slip && office===desk)
       if (!receiver || !sent.has(slip)) continue
-      const at = Math.max(Date.parse(sent.get(slip)+'-04:00'), Date.parse(receiver[2]))
+      const senderTime = Date.parse(sent.get(slip)+'-04:00')
+      const at = variant==='sender-only' ? senderTime : Math.max(senderTime, Date.parse(receiver[2]))
       if (at > latest && (at <= cutoff || variant==='dispatch')) {
         platesToKeep = list
         latest = at

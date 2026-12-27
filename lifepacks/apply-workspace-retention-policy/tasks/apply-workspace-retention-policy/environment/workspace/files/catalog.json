@@ -925,8 +925,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 475,
-        "sha256": "0bd94cbeaa329c5dfdd004d8294562db88658713ef0357724437a70e2eaa378c"
+        "bytes": 971,
+        "sha256": "d9b7d4f2040d17c718078c2c95953102964d90202a2b7a31f9077101518c84b4"
       },
       "provenance": {
         "dataset_id": "apply-workspace-retention-policy-files",
@@ -972,8 +972,8 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 73,
-        "sha256": "fde84c359cd4ac69dbc7c914e72558bfd00f21d08b1d67b0237784cc5c4bc65b"
+        "bytes": 907,
+        "sha256": "f2ea0605a0d2c0ef1ad1b6d0e0a8438eb4ead1f0f8038d8035b710be1cfe9f3f"
       },
       "provenance": {
         "dataset_id": "apply-workspace-retention-policy-files",
