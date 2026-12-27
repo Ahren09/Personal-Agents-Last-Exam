@@ -1,4 +1,51 @@
-# Repeated edits and delivery isolation
+# The export determines which quick imports can be retired
+
+**The unhinted agent preserved behavior but kept all five quick imports.** It edited the launchers into forwarding imports, created additional forwarders in both packages and left the callers on their old imports. The [hinted agent](ownership/hinted/s2.json) read version 2 of both the support register and the delivered test. It identified Team Linden on both sides of the noon cut, migrated all five callers and removed the five launchers. Both agents ran scratch checks in their shells.
+
+## What changed since approval
+
+The approved May 18 note gave one layout for internal callers. H1 now distinguishes internal maintenance from public distribution, where callers may still depend on the old imports. A fifth record preserves the earlier plan. The export timestamp in Callers.txt selects the applicable support entry. The evaluation owner arrives in the version history of the test at delivery. The opening hint points to records already available and makes the test lookup conditional on delivery.
+
+## How the two points were recovered
+
+The [original unhinted outcome](ownership/unhinted/original-outcome.json) awarded 0/10. The verifier used only the filename stem, so `quick_pick.py` and `north/quick_pick.py` collided before the behavior checks ran. Resolving modules by checkout-relative path gives [E2 its two points](ownership/unhinted/outcome.json) across seven inputs. E1 and E3 still require retiring launchers and migrating callers. The handoff listed no retired modules, and E5 requires E1. The [hinted outcome](ownership/hinted/outcome.json) stays at 10/10 with all gates clear. Both grades use the same saved states. The task inputs, rubric, model and budget stayed fixed.
+
+The [12 checks at freeze](ownership/frozen-checks.txt) and the [13 checks with the added forwarders case](ownership/checks.txt) passed. A full [three-round edit cycle](ownership/resave/outcome.json) used 57 of 64 assets. Changing the original preference alone yielded a [10/10 package-based solution](ownership/alternate/outcome.json). The initial five container builds stopped at a local Docker quota before any session or model call. The results file records all five setup errors separately.
+
+## December 27 Harbor validation
+
+The [frozen task](https://github.com/Ahren09/Personal-Agents-Last-Exam/tree/36ba6a23ecaee1b346546a03eda521001c2da187) ran once per condition with Harbor 0.27.0, its built-in Codex agent 0.179.0 and `openai/gpt-6-astra` from the December 1 roster. The unhinted mean was 20% with 0/1 full passes. The hinted run scored 100% with every gate clear.
+
+| Condition | Score | Passes | Input tokens | Cached input | Output tokens | Est. USD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Unhinted](ownership/unhinted/outcome.json) | 2/10 | 0/1 | 267,174 | 225,688 | 2,003 | 0.740698 |
+| [Hinted](ownership/hinted/outcome.json) | 10/10 | 1/1 | 408,619 | 350,452 | 2,625 | 1.063372 |
+
+[Session results](ownership/results.json) include the original Harbor rewards and costs. Input includes cached tokens. Costs are Harbor estimates. The [protocol](ownership/protocol.json) fixes low reasoning effort, disabled web search, 1,200 seconds per session, two CPUs, 4,096 MB and zero retries. The agent exposes no seed control. Each condition starts in a fresh container. The two sessions share the simulated workspace and start separate conversations. Public networking supports agent installation and model access. Offline controls scored [10/10 for the oracle](ownership/oracle/outcome.json) and [0/10 for no-op](ownership/nop/outcome.json). Across [inspection](ownership/isolation-s1.txt) and [delivery](ownership/isolation-s2.txt), all 47 isolation checks passed.
+
+The [unhinted inspection](ownership/unhinted/s1.json) and delivery use the stock opening. The stock `--hinted` build inserts this text before the clock in both [inspection](ownership/hinted/s1.json) and [delivery](ownership/hinted/s2.json).
+
+> Use the May 18 revision of the archived Project A note. Match the export time in Callers.txt to the history of Distribution.txt. Before editing, check the version history of any evaluation tests delivered with the checkout for who owns evaluation on that cut. Compare that owner with downstream support, then verify all callers and both predictors.
+
+## Replay
+
+Use the [LifePack README](../../../README.md) to build the task and set its shell variables. The original verifier is available at the frozen source below. To reproduce the original zero, run its checkout.py and test_outcomes.cjs together on the same state.
+
+```sh
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in unhinted hinted oracle nop resave alternate
+do
+  out=$(mktemp -d)
+  r="$d/ownership/$condition"
+  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
+  cmp "$out/outcome.json" "$r/outcome.json"
+done
+```
+
+<details>
+<summary>Earlier task versions, controls and model trials</summary>
+
+## December 22 controls and earlier development runs
 
 Three rounds of edits and smoke tests on all five callers fit below the 64-asset limit. The [resave case](review/resave/outcome.json) earned **10/10** with 57 assets. The seed contains 36, including the staged payloads. Each of the 15 intermediate saves is read back and exercised by the Python CLI. Five final fixes and the migration record bring the total to 57. The full project checks run on the persisted checkout.
 
@@ -26,7 +73,7 @@ The gpt-6-astra [unhinted attempt](runs/routing-unhinted/) scored 4/10 (0/1 pass
 
 On December 18, 2026, both attempts used the December 1 roster, low reasoning effort, eight turns and 48 actions per session. Each condition started from a fresh workspace and context. Context persisted between sessions within each condition. Only the hinted condition included the fixed hint in the last session opening. Ordered text actions used the local Apps and task tools. The traces retain the action arrays and tool results. No paid model API calls were made. Token counts and sampling seeds were unavailable. Docker controls are reported separately.
 
-Unhinted pass rate was 0/1 and the normalized mean was 40%. The hinted result was 100% with 0 triggered gates. The pair meets the numerical criteria for review. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. The analysis below separates earlier fixtures and any additional models.
+Unhinted pass rate was 0/1 and the normalized mean was 40%. The hinted result was 100% with 0 triggered gates. This was a text-action pilot with shared context between sessions. The stock Harbor batch above supersedes it for qualification. The [run manifest](manifest.json) identifies the task revision, model settings, timings and earlier development batches. The analysis below separates earlier fixtures and any additional models.
 
 **Fixed hint** (second session, before the request)
 
@@ -144,3 +191,5 @@ The gpt-6-astra [unhinted attempt](runs/acceptance-unhinted/) scored 10/10 (1/1 
 ### Second model on the same signed handoff
 
 The gpt-6.2-astra [unhinted attempt](runs/crosscheck-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/crosscheck-hinted/) scored 0/10 (0/1 passed). The unhinted attempt passed. The hinted turn containing caller edits included invalid trailing data and was rejected by the action interface. The subsequent removal left callers unresolved. This failed run is included for completeness and is ineligible as difficulty evidence.
+
+</details>

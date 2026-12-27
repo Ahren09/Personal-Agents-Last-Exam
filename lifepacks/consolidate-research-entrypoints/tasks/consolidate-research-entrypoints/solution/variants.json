@@ -93,6 +93,14 @@
         "pass": true,
         "forbidden": []
       }
+    },
+    {
+      "id": "forwarders",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }

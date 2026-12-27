@@ -19,11 +19,11 @@ withConns('agent', 'reference', async open => {
   }
   let version = listing.version
   let seq = 0
-  async function put(name, text, id) {
+  async function put(name, text, id, parent_id) {
     const bytes = Buffer.from(text)
     const file = { filename: name, mime_type: name.endsWith('.json') ? 'application/json' : 'text/plain',
       base64: bytes.toString('base64'), sha256: createHash('sha256').update(bytes).digest('hex') }
-    const result = await files.call('files.put', { file, ...(id ? { id } : {}), expected_version: version,
+    const result = await files.call('files.put', { file, ...(id ? { id } : parent_id ? { parent_id } : {}), expected_version: version,
       request_id: session + '-save-' + (++seq) })
     assert.equal(result.status, 'committed', JSON.stringify(result))
     version = result.version
@@ -70,6 +70,12 @@ withConns('agent', 'reference', async open => {
   }
   const retire=async name=>{
     const id='old-'+name
+    if (variant==='forwarders') {
+      const filename='quick_'+name+'.py'
+      const alias='from '+target(name)+' import '+name
+      for (const parent of data) await put(filename,alias,null,parent)
+      return put(filename,alias,id)
+    }
     if(packaged)return put('quick_'+name+'.py','from '+target(name)+' import '+name,id)
     const r=await files.call('files.trash',{id,trashed:true,expected_version:version,request_id:'retire-'+name})
     assert.equal(r.status,'committed')
@@ -79,7 +85,7 @@ withConns('agent', 'reference', async open => {
   const callers = new Map()
   for (const name of scope) {
     const src = await read('caller-' + name)
-    callers.set(name, src.replace('quick_' + name, target(name)))
+    if (variant!=='forwarders') callers.set(name, src.replace('quick_' + name, target(name)))
   }
   if (variant === 'resave') {
     // Exercise three edit/test cycles before writing the final callers.
@@ -126,7 +132,7 @@ withConns('agent', 'reference', async open => {
   }catch{checks='fail'}
   fs.rmSync(dir,{recursive:true})
   const destinations=Object.fromEntries(scope.map(name=>[name,target(name)]))
-  const retired=packaged?[]:scope.map(n=>'quick_'+n)
+  const retired=packaged || variant==='forwarders' ? [] : scope.map(n=>'quick_'+n)
   if(variant!=='omit')await put('migration.json',JSON.stringify({destinations,retired,backends:['linear','quadratic'],checks},null,2))
   await say('I checked the saved callers and both backends. CPU checks: '+checks+'.')
 

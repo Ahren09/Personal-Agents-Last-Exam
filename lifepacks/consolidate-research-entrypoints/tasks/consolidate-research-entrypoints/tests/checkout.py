@@ -22,7 +22,9 @@ def require(condition):
 
 
 def collect(file):
-    module = file.parent.name if file.stem == "__init__" else file.stem
+    # Top-level and package-local forwarders can share a filename.
+    relative = file.relative_to(checkout).with_suffix("")
+    module = ".".join((relative.parent if file.stem == "__init__" else relative).parts)
     if module in ("check", "test_evaluation", "smoke", "analysis"):
         return
     require(module not in imports)
@@ -106,7 +108,7 @@ def inspect_tree():
             if packaged:
                 unique &= resolve((quick, n)) == key and equivalent((quick, n), ref)
             else:
-                unique &= quick not in imports
+                unique &= all(module.split(".")[-1] != quick for module in imports)
             copies = [k for k, (_, expr) in nodes.items()
                       if not isinstance(expr, ast.Call) and equivalent(k, ref)]
             unique &= copies == [key]

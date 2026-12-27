@@ -2,7 +2,7 @@
   "task_id": "consolidate-research-entrypoints",
   "package_version": "0.1.0",
   "input_files": "See package manifest.json",
-  "run_date_utc": "2026-12-18",
+  "run_date_utc": "2026-12-27",
   "qualification_claimed": true,
   "versions": {
     "adapter": "0.2.1",
@@ -11,11 +11,12 @@
     "notes": "1.0.0",
     "files": "1.0.0",
     "harbor": "0.27.0",
-    "docker": "29.10.1",
+    "docker": "29.10.2",
     "compose": "5.8.1",
-    "local_node": "23.1.0"
+    "local_node": "24.4.1",
+    "codex": "0.179.0"
   },
-  "checks": "checks.txt",
+  "checks": "ownership/checks.txt",
   "history": "history.json",
   "controls": {
     "network_mode": "no-network",
@@ -2195,7 +2196,7 @@
       ],
       "token_usage": null,
       "model_api_cost_usd": 0,
-      "qualification_claimed": true,
+      "qualification_claimed": false,
       "hint_text": "Match the export stamp and the support register to the evaluation routing sheet preserved in the late test history. Apply the May 18 archived ownership rule to the selected cut, including all callers. Edit during delivery and verify the result.",
       "hint_injection": "In the task header before the time and final user request, exactly once.",
       "unhinted_mean": 0.4,
@@ -2275,11 +2276,12 @@
             }
           }
         ]
-      }
+      },
+      "review_status": "Development only. Text-action agent and final-session hint."
     }
   ],
-  "current_batch": "routing",
-  "current_source": "6af2eb77c2adf639c699313d3c235380cbd43ac5",
+  "current_batch": "ownership",
+  "current_source": "36ba6a23ecaee1b346546a03eda521001c2da187",
   "review": {
     "source_revision": "da4a4dea661953077b15a18d452744b596db2fd2",
     "date_utc": "2026-12-22",
@@ -2287,5 +2289,29 @@
     "checks": "review/checks.txt",
     "case": "resave",
     "model_evidence": "The routing batch is unchanged. This review covers the reference, isolation and repeated saves."
+  },
+  "previous_batch": "routing",
+  "previous_source": "6af2eb77c2adf639c699313d3c235380cbd43ac5",
+  "historical_runs": "Only ownership is used for current qualification. All older runs retain their own protocols and scores as development evidence.",
+  "ownership": {
+    "date_utc": "2026-12-27",
+    "source_revision": "36ba6a23ecaee1b346546a03eda521001c2da187",
+    "protocol": "ownership/protocol.json",
+    "model": "openai/gpt-6-astra",
+    "results": "ownership/results.json",
+    "checks": "ownership/checks.txt",
+    "qualification_claimed": true,
+    "unhinted": {
+      "score": 2,
+      "passes": 0,
+      "trials": 1,
+      "as_run_score": 0
+    },
+    "hinted": {
+      "score": 10,
+      "passes": 1,
+      "trials": 1,
+      "as_run_score": 10
+    }
   }
 }

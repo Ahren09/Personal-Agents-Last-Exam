@@ -50,3 +50,18 @@ node scripts/lifepack/local-run.cjs "$alt" --agent oracle
 ## Earlier agreement
 
 The dated agreement is the first revision of a note later reused for a different deliverable. The current note identifies the earlier decision and the other scope. Both the current text and the saved revision are available in Notes. The one-note alternative changes only that earlier text.
+
+## December 27 model pair
+
+Build the offline task as above. With Harbor's built-in Codex credentials configured, use a fresh directory for the two model trials. The adapter supplies the hint in both sessions of the hinted trial. The task's original offline build remains available for the controls.
+
+```sh
+pair=$(mktemp -d)
+cp -R "$b" "$pair/unhinted"
+node scripts/lifepack/to-harbor.cjs "$t" --out "$pair/hinted" --hinted
+for condition in unhinted hinted
+do
+  sed -i 's/^network_mode = "no-network"/network_mode = "public"/' "$pair/$condition/task.toml"
+  harbor run -p "$pair/$condition" -a codex -m openai/gpt-6-astra --ak version=0.179.0 --ak reasoning_effort=low --ak web_search=disabled -n 1 -r 0 --jobs-dir "$pair/jobs" --job-name "$condition"
+done
+```
