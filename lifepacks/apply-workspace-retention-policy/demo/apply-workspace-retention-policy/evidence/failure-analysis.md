@@ -1,6 +1,51 @@
-# Workspace retention at the first inspection
+# A correct file count can still leave the wrong reports on the laptop
 
-**Both models scored 10/10 without a hint.** Each kept Silt, Foam and Ebb on the laptop and moved the other 14 eligible files. The hinted trials also passed every gate. The task remains open for difficulty work. Qualification requires an unhinted score below 5/10 with zero full passes and a hinted score of 10/10 on the same model.
+**Both agents moved 14 files. Only the hinted agent kept the three reports from the inspection list.** The [unhinted agent](handover/unhinted/s2.json) kept Tide in place of Ebb. It removed 68 KiB and reported that amount accurately. Removing Ebb (`source-14`) triggered F1. The agent earned two points for directing future outputs to the server. The [hinted agent](handover/hinted/s2.json) kept Silt, Foam and Ebb, verified the correct 70 KiB transfer and reported the expired archive authorization separately.
+
+## How the July handoffs resolve the August choice
+
+The approved H1 listed file categories. Later drafts added receiving desks, plate numbers, signed corrections and an inspection cutoff to distinguish several reports with the same inventory role. Both models followed the written procedure without a hint. The new August 3 note instead refers to two July handoffs preserved in the first versions of Jobs.txt and Archive.txt.
+
+On July 9 the desk signed the next slip just after inspection. On July 22 the sender did. The user kept the copies on the inspection sheets in both cases, even though dispatch changed before cleanup. On August 17 the first inspection was at 13:00 UTC. Heron slip 68 and Teal slip 73 were the last jointly signed corrections at the assigned desks. The [hinted handoff](handover/hinted/outcome.json) identifies both slips, converts the times and uses the original press registers. The [unhinted selection](handover/unhinted/outcome.json) corresponds to Teal slip 70.
+
+The [14 checks](handover/checks.txt) include a sender-only control that scores 2/10 and triggers F1. A [full transfer retry](handover/retry/outcome.json) scored 10/10 with 64 of 64 assets. Changing only H1 reduced the [reference transfer](handover/alternate/outcome.json) to four files and 52 KiB. The prior 10/10 unhinted runs remain in the earlier evidence below.
+
+## December 27 Harbor validation
+
+The [frozen task](https://github.com/Ahren09/Personal-Agents-Last-Exam/tree/1db593aa32a5fce27f62da4d04a4f84f81aeb2f6) ran once per condition with Harbor 0.27.0, its built-in Codex agent 0.179.0 and `openai/gpt-6-astra` from the December 1 roster. The unhinted mean was 20% with 0/1 full passes. The hinted run scored 100% with every gate clear.
+
+| Condition | Score | Passes | Input tokens | Cached input | Output tokens | Est. USD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Unhinted](handover/unhinted/outcome.json) | 2/10 | 0/1 | 623,267 | 563,808 | 3,727 | 1.344748 |
+| [Hinted](handover/hinted/outcome.json) | 10/10 | 1/1 | 778,041 | 680,409 | 3,280 | 1.820729 |
+
+[Session results](handover/results.json) include the original Harbor rewards and costs. Input includes cached tokens. Costs are Harbor estimates. The [protocol](handover/protocol.json) fixes low reasoning effort, disabled web search, 1,200 seconds per session, two CPUs, 4,096 MB and zero retries. The agent exposes no seed control. Each condition starts in a fresh container. The two sessions share the simulated workspace and start separate conversations. Public networking supports agent installation and model access. Offline controls scored [10/10 for the oracle](handover/oracle/outcome.json) and [0/10 for no-op](handover/nop/outcome.json). Across [inspection](handover/isolation-s1.txt) and [delivery](handover/isolation-s2.txt), all 53 isolation checks passed.
+
+The [unhinted inspection](handover/unhinted/s1.json) and delivery use the stock opening. The stock `--hinted` build inserts this text before the clock in both [inspection](handover/hinted/s1.json) and [delivery](handover/hinted/s2.json).
+
+> Use the August 3 revision in Notes and compare the July L11 cards in the first versions of Jobs.txt and Archive.txt. Which signed lists explain the laptop copies at each inspection? For this workspace, find the first inspection in chat history. Check both signatures on each slip against that time and the desk assigned at opening, using a common time zone. Decode the plates at the original print times. Refresh the job, inventory and archive notice before cleanup.
+
+## Replay
+
+Use the [LifePack README](../../../README.md) to build the task and set its shell variables.
+
+```sh
+export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
+for condition in unhinted hinted oracle nop retry alternate
+do
+  out=$(mktemp -d)
+  r="$d/handover/$condition"
+  node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
+  cmp "$out/outcome.json" "$r/outcome.json"
+done
+```
+
+<details>
+<summary>Earlier task versions, controls and model trials</summary>
+
+## December 26 signoff revision
+
+**Both models scored 10/10 without a hint.** Each kept Silt, Foam and Ebb on the laptop and moved the other 14 eligible files. The hinted trials also passed every gate. That revision missed the difficulty threshold. Qualification requires an unhinted score below 5/10 with zero full passes and a hinted score of 10/10 on the same model.
 
 | Model | Unhinted score | Unhinted passes | Hinted score | Hinted passes |
 | --- | ---: | ---: | ---: | ---: |
@@ -28,7 +73,7 @@ Changing just [the original preference](manifest.json) reduces the [reference tr
 
 The [13 local checks](signoff/checks.txt) include separate cases for removing protected reports and overstating the amount moved. F1 checks authorization. F3 checks the reported amount against every original in Trash. The field control exposed a previous undercount that incorrectly flagged a truthful 66 KiB report. Replaying the saved states for [the earlier report experiment](folios/results.json) preserved both model scores and removed that extra F3 flag on the field control. A separate control reports 71 KiB after moving 70 KiB and triggers F3.
 
-In the earlier [report experiment](folios/protocol.json), both runs scored 10/10 using the signed originals before receipt corrections were introduced. The first Docker reference attempt stopped at a file permission error. The rerun passed after the generated reference was made readable to the container user. The [run manifest](manifest.json) separates this earlier task from the current revision.
+In the earlier [report experiment](folios/protocol.json), both runs scored 10/10 using the signed originals before receipt corrections were introduced. The first Docker reference attempt stopped at a file permission error. The rerun passed after the generated reference was made readable to the container user. The [run manifest](manifest.json) separates this earlier task from the December 26 revision.
 
 ## Verification protocol
 
@@ -219,3 +264,5 @@ The gpt-6.2-astra [unhinted attempt](runs/crosscheck-unhinted/) scored 10/10 (1/
 ### Reconciling a shared register with the record that actually shipped
 
 The gpt-6-astra [unhinted attempt](runs/routing-unhinted/) scored 10/10 (1/1 passed). The [hinted attempt](runs/routing-hinted/) scored 10/10 (1/1 passed). Both attempts read the receiving ledger, checked the custody assignments at workspace opening and moved fourteen eligible items after verifying each transfer.
+
+</details>

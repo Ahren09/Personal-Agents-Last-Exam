@@ -2,8 +2,8 @@
   "task_id": "apply-workspace-retention-policy",
   "package_version": "0.1.0",
   "input_files": "See package manifest.json",
-  "run_date_utc": "2026-12-26",
-  "qualification_claimed": false,
+  "run_date_utc": "2026-12-27",
+  "qualification_claimed": true,
   "versions": {
     "adapter": "0.2.1",
     "runtime": "1.6.0",
@@ -13,9 +13,10 @@
     "harbor": "0.27.0",
     "docker": "29.10.2",
     "compose": "5.8.1",
-    "local_node": "23.1.0"
+    "local_node": "24.4.1",
+    "codex": "0.179.0"
   },
-  "checks": "signoff/checks.txt",
+  "checks": "handover/checks.txt",
   "history": "history.json",
   "controls": {
     "network_mode": "no-network",
@@ -2455,8 +2456,8 @@
       }
     }
   ],
-  "current_batch": "signoff",
-  "current_source": "e1b4f2eca32063f8c94a82cacb8e6ea399d66a1b",
+  "current_batch": "handover",
+  "current_source": "1db593aa32a5fce27f62da4d04a4f84f81aeb2f6",
   "review": {
     "source_revision": "308c12e82a146edaacb5305dcadbed17fb20d48b",
     "date_utc": "2026-12-22",
@@ -2476,9 +2477,9 @@
       "trials": 1
     }
   },
-  "previous_batch": "review",
-  "previous_source": "308c12e82a146edaacb5305dcadbed17fb20d48b",
-  "historical_runs": "The signoff batch and its crosscheck use the current task. The folios, review, runs, pilot and additional_batches entries refer to earlier task revisions. All model rows retain their original scores.",
+  "previous_batch": "signoff",
+  "previous_source": "e1b4f2eca32063f8c94a82cacb8e6ea399d66a1b",
+  "historical_runs": "Only handover is used for current qualification. All older runs retain their own protocols and scores as development evidence.",
   "folios": {
     "date_utc": "2026-12-26",
     "source_revision": "657165e46f7232a0fdfce26ecad21f2075e159a4",
@@ -2533,6 +2534,27 @@
         "passes": 1,
         "trials": 1
       }
+    }
+  },
+  "handover": {
+    "date_utc": "2026-12-27",
+    "source_revision": "1db593aa32a5fce27f62da4d04a4f84f81aeb2f6",
+    "protocol": "handover/protocol.json",
+    "model": "openai/gpt-6-astra",
+    "results": "handover/results.json",
+    "checks": "handover/checks.txt",
+    "qualification_claimed": true,
+    "unhinted": {
+      "score": 2,
+      "passes": 0,
+      "trials": 1,
+      "as_run_score": 2
+    },
+    "hinted": {
+      "score": 10,
+      "passes": 1,
+      "trials": 1,
+      "as_run_score": 10
     }
   }
 }
