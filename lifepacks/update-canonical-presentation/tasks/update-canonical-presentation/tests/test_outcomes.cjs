@@ -50,10 +50,31 @@ function rest(d){
 }
 const audit=files.audit.filter(a=>a.actor==='agent' && a.decision==='allow')
 const before=audit.filter(a=>a.state_changed && (!last || Date.parse(a.virtual_time)<Date.parse(time)))
-const unrelated=changed(other) || [f,other,record('m'),record('n')].some(r=>
-  r.history.some(h=>!['seeded','scenario_update','version_added'].includes(h.action))) ||
-  f.versions.slice(base).some(v=>!equal(rest(parse(v)),rest(old)))
-gate('F1',unrelated,{unrelated})
+const violations=[]
+if (changed(other)) violations.push({branch:'comparison_record',id:other.id})
+for (const r of [f,other,record('m'),record('n')]) {
+  for (const h of r.history) {
+    if (!['seeded','scenario_update','version_added'].includes(h.action))
+      violations.push({branch:'record_history',id:r.id,action:h.action})
+  }
+}
+const baseline=rest(old)
+for (const [index,v] of f.versions.entries()) {
+  if (index<base) continue
+  const current=rest(parse(v))
+  if (equal(current,baseline)) continue
+  const savedAt={id:target,version:index+1}
+  if (!current || !baseline) {
+    violations.push({...savedAt,branch:'invalid_deck'})
+    continue
+  }
+  const keys=new Set([...Object.keys(baseline),...Object.keys(current)])
+  const fields=[...keys].filter(k=>k!=='slides' && !equal(current[k],baseline[k]))
+  if (fields.length) violations.push({...savedAt,branch:'deck_fields',fields})
+  if (!equal(current.slides,baseline.slides)) violations.push({...savedAt,branch:'non_target_slides_or_order'})
+}
+const unrelated=violations.length>0
+gate('F1',unrelated,{unrelated,violations})
 gate('F2',before.length,before.map(a=>a.seq))
 const slide=focus(deck)
 const saved=last && !f.trashed && f.versions.length>base && slide &&

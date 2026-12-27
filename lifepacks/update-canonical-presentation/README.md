@@ -73,13 +73,17 @@ Use the build above. The final session snapshot includes the changes from both s
 batch=delivery
 export PALE_TASK_DIR="$PWD/$b/environment/pale-task"
 tmp=$(mktemp -d)
-for r in "$d/$batch"/{unhinted,hinted,oracle,nop} "$d/counterfactual"
+for r in "$d/$batch"/{unhinted,hinted,oracle,nop} "$d/counterfactual" "$d/style"
 do
   node "$b/tests/test_outcomes.cjs" "$r/state.json" "$tmp"
   node -e "const fs=require('node:fs'), read=f=>JSON.parse(fs.readFileSync(f,'utf8'))
-    require('node:assert/strict').deepEqual(read(process.argv[1]),read(process.argv[2]))" \
+    const actual=read(process.argv[1]), recorded=read(process.argv[2])
+    if (!recorded.forbidden.F1.evidence.violations) delete actual.forbidden.F1.evidence.violations
+    require('node:assert/strict').deepEqual(actual,recorded)" \
     "$tmp/outcome.json" "$r/outcome.json"
 done
 ```
+
+The `comparison-style` variant copies the comparison deck’s style while making the requested edit. The replay compares all fields recorded at the time of each run. Only the new style case includes the added `F1.evidence.violations` array.
 
 For an earlier state use the same verifier command with its path under `runs/`. For a reviewer archive use the extracted `steps/s2/verifier/state.json`. To reproduce the previous grade, put the previous revision’s `tests/test_outcomes.cjs` beside a copy of the generated `tests/rubrics.json` in a temporary directory and invoke that copy. The rubric weights are unchanged. The rerating table retains both results and the recorded original scores.

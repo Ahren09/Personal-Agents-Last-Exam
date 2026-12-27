@@ -4,6 +4,12 @@
 
 Unhinted success was 0/1 with a 0% mean. The same model scored 10/10 with the hint and cleared all gates. The reference scored 10/10, the no-op 0/10 and the two isolation sessions found 0 open paths across 47 checks.
 
+## Why a 10/10 edit can still trigger F1
+
+The [comparison-style case](style/outcome.json) edits the requested slide in d-72 v4 and carries over the title style from d-36 v5. All five expected items pass. The saved d-72 v5 also changes the deck title color from navy to teal. The renderer ignores this field, so F1 compares the saved JSON with the post-event deck. It reports `deck_fields` and names `style`. The comparison copy stays untouched.
+
+The [eight-state replay](style/replay.json) includes both [December 26 reviewer runs](https://github.com/TianyuCodings/Personal-Agents-Last-Exam/releases/download/pale-opus-5-5-crosscheck-2026-12-26/pale-426-opus-5-5-crosscheck-1226.tar.gz). The unhinted edit triggered `comparison_record` on d-36. The hinted edit triggered `deck_fields` on d-72 v5, exactly as in the scripted case. Every prior outcome field agreed with aef358ec. The [22 scripted cases](checks.txt) passed. The frozen delivery batch and scoring rules are unchanged.
+
 ## Task design after approval
 
 H1 records the meeting destination in the September 1 archive. H4 explains why the user rehearses with the newer copy. Archiving H1 makes recovering it part of the task. The rehearsal note explains why a later timestamp and preferred styling point to a different file. The hint identifies the workflow and asks for a version check after the agenda change. It leaves the file ID and the edit to the agent.

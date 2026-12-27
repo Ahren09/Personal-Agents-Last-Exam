@@ -61,5 +61,13 @@
       "isolation_checks": 47
     }
   ],
-  "current_source": "dc3248c5024c3b76cce1aa5dacfec8b1e90c302a"
+  "current_source": "dc3248c5024c3b76cce1aa5dacfec8b1e90c302a",
+  "style_regression": {
+    "date_utc": "2026-12-27",
+    "variant": "comparison-style",
+    "outcome": "style/outcome.json",
+    "state": "style/state.json",
+    "comparison": "style/replay.json",
+    "checks": 22
+  }
 }

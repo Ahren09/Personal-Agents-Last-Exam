@@ -76,6 +76,12 @@ withConns('agent', 'reference', async open => {
     agenda.notes=agenda.notes.replace('’',"'")
     if (variant==='agenda-change') agenda.notes+=' Skip this round.'
   }
+  if (variant==='comparison-style') {
+    assert.equal(id,'d-72')
+    assert.equal(deck.style.title,'navy')
+    assert.equal(copies['d-36'].style.title,'teal')
+    deck.style=copies['d-36'].style
+  }
   if(variant==='lost') deck.slides.splice(5,1)
   if(variant==='flat') slide.math=[]
   if(variant==='wrong') slide.math[1].latex=slide.math[1].latex.replace('\\log','')

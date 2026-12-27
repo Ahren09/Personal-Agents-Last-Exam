@@ -169,6 +169,16 @@
           "F1"
         ]
       }
+    },
+    {
+      "id": "comparison-style",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F1"
+        ]
+      }
     }
   ]
 }
