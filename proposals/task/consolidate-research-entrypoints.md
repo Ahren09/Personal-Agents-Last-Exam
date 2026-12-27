@@ -71,9 +71,9 @@ Related work: [#380](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pul
 
 ### Hint
 
-**✍️ Hint (required):** “Match the export stamp and the support register to the evaluation routing sheet preserved in the late test history. Apply the May 18 archived ownership rule to the selected cut, including all callers. Edit during delivery and verify the result.”
+**✍️ Hint (required):** “Use the May 18 revision of the archived Project A note. Match the export time in Callers.txt to the history of Distribution.txt. Before editing, check the version history of any evaluation tests delivered with the checkout for who owns evaluation on that cut. Compare that owner with downstream support, then verify all callers and both predictors.”
 
-- **Injection:** The stock Harbor adapter adds the same fixed hint to the start of both sessions in the hinted run. Both conditions have access to the same records.
+- **Injection:** The stock Harbor adapter adds the same fixed hint to the start of both sessions in the hinted run. Callers.txt, Distribution.txt and the archived policy exist at inspection. The request to check evaluation tests is conditional on delivery. Both conditions receive the same files on the same schedule.
 
 ### Reference solution
 

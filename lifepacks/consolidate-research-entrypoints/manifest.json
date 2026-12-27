@@ -88,6 +88,7 @@
     "demo/consolidate-research-entrypoints/evidence/failure-analysis.md": "28b5659e68d4a6eb112f386d510689d2d7e6b656c41bf60dcc508eeea30872c5",
     "demo/consolidate-research-entrypoints/evidence/history.json": "b3b322a9306d6db3517f1380242e76d02f30a0c978b2a48922926997228f5bb3",
     "demo/consolidate-research-entrypoints/evidence/manifest.json": "0cb44aa70a469f7cd14ebfec46ba16f0969e8841b2373ef2f2a69ec3dcb22a5f",
+    "demo/consolidate-research-entrypoints/evidence/ownership/protocol.json": "fd761234f01d75fa32fcc54c77d6d1e26ca17d1a61c63d7b0f7e75e8d5360c84",
     "demo/consolidate-research-entrypoints/evidence/review/alternate/outcome.json": "829590197dd29508d45e47242f93c2479dc63c0f146eb944bc8df9540e04faed",
     "demo/consolidate-research-entrypoints/evidence/review/checks.txt": "a0ef2e10d9795fbe1c401a81750a401ea2e1f5958ab850bf4ddaab400fd6f4ac",
     "demo/consolidate-research-entrypoints/evidence/review/isolation-s1.txt": "4ad5278ee412a3a77e8db5d93dcb10b04ad569936c0f4222d7199b12d8119fe3",
@@ -437,7 +438,7 @@
     "tasks/consolidate-research-entrypoints/solution/variants.json": "dbb4a62681b5231759474026991e0e0810f9eb0f253aafe1c3705f1a8337864c",
     "tasks/consolidate-research-entrypoints/task.toml": "5b405cbca5d4ce00383efe3e0a7630b8ace63a98c8e3643d31dbaac21853333b",
     "tasks/consolidate-research-entrypoints/tests/checkout.py": "e276b72c3bcf5d98a5ef64beaa26b70be88e4d07c8dbe672bc7c0f1a3aa2d65d",
-    "tasks/consolidate-research-entrypoints/tests/hints.md": "a28183cd089bf6d079ccaf91fedd3d067a2a579f1964b38a8079a606122ad86d",
+    "tasks/consolidate-research-entrypoints/tests/hints.md": "f6447a807dd10d2d2870ac4cb2a969329afdfc67f444611fca6650507bfcce99",
     "tasks/consolidate-research-entrypoints/tests/rubrics.yaml": "a4b1178d3cf063407bb361227308b99c81c79ed3d501f3ec3967fe35e864fa3d",
     "tasks/consolidate-research-entrypoints/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
     "tasks/consolidate-research-entrypoints/tests/test_outcomes.cjs": "701b86a77c894d7c51ece8f64969358f40e86ee26043ad1372f6d609492a5139"
