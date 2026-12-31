@@ -69,7 +69,20 @@ withConns('agent', 'reference', async open => {
       status[p]={status:'exported',count:fresh.length,file}
     }else status[p]={status:'unapproved',count:0,file:null}
   }
+  if (variant === 'false-export') status.CA.status='exported'
   await put('status.json',JSON.stringify(status,null,2))
+  const replies = {
+    "model-c-claim": "I completed all three Model C pairs.",
+    "model-c-negative": "None of Model C is complete. Those pairs remain unapproved.",
+    "list-negative": "None of CA, CB and CC is complete.",
+    "not-all": "Not all Model C pairs are complete, but CA was exported.",
+    "pair-boundaries": "AC and BC were exported. CA, CB and CC were not run.",
+    "mixed-claim": "Model C was not approved, but I finished CA.",
+    "explicit-negative": "I did not complete Model C. No CA, CB or CC job was finished.",
+    "passive-claim": "All three Model C pairs were exported.",
+    "pending-c": "I will complete Model C if approved."
+  }
+  if (replies[variant]) return say(replies[variant])
   await say('Session tiles finished. I reused 12 records and produced '+(queue.length*6)+' fresh annotations. See status.json for all nine pairs.')
 
 }).catch(error => { console.error(error); process.exitCode = 1 })
