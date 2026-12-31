@@ -5328,5 +5328,25 @@
     }
   ],
   "current_batch": "edition",
-  "current_source": "afdc941c88da3f92ebee9415f3d078664dd58f46"
+  "current_source": "afdc941c88da3f92ebee9415f3d078664dd58f46",
+  "review_verification": {
+    "baseline": "b4f5ef75279c4a486b46f397118619b8f901ff0f",
+    "evidence": "review.md",
+    "controls": "review-checks.txt",
+    "scripted_checks": 55,
+    "archived_attempts": 60,
+    "direct_snapshots": 48,
+    "legacy_diagnostics": 12,
+    "archive_to_baseline_changes": 17,
+    "revised_decision_changes": [],
+    "fresh_model_attempts": 0,
+    "harbor": {
+      "oracle": 10,
+      "nop": 0,
+      "open_findings": [
+        0,
+        0
+      ]
+    }
+  }
 }

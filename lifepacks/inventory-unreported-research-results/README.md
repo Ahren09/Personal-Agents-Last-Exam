@@ -1,5 +1,7 @@
 # What is missing from the paper?
 
+[Review verification](demo/inventory-unreported-research-results/evidence/review.md) covers the 55 scripted checks, Docker controls, reviewer examples and 60 archived attempts.
+
 [Approved design](../../proposals/task/inventory-unreported-research-results.md)
 
 The user wants a single inventory with evidence and suggested placements. Eight reports are available for inspection. The second session adds three more, including copies and a new accuracy–time tradeoff. A scalar in the paper can cover the endpoint of a comparison while leaving the comparison itself unreported.

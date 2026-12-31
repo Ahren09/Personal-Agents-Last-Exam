@@ -95,10 +95,42 @@ const first = valid && joined.every(Boolean) && /\b6\s*\/\s*20\b/.test(joined[8]
   section>=0 && joined.slice(5,8).every(r=>lines.indexOf(r)>section) && same(rows.flatMap(resultIds),actual)
 check('E1',first,{linked:joined.map((r,i)=>r?groups[i].slice(1):[]),rowCount:rows.length,section})
 const contains = (s,patterns) => patterns.every(re=>re.test(s))
-function comparison(s,budget,before,after) {
-  const fractions = [...s.matchAll(/\b(\d+)\s*\/\s*20\b/g)].map(m=>Number(m[1]))
-  return contains(s,[/\browan\b/,/\bstone\b/,/revis/,new RegExp('\\b'+budget+'[- ]*(?:(?:actual|completed|executed|reported|recorded|effective|used)[- ]+)?pass'),
-    /(?:initial|draft|first)/,/(?:final|last)/]) && fractions[0]===before && fractions[1]===after
+// Match a stage and its score together. References to a different budget
+// can appear in the same row, including before the comparison under review.
+function comparison(s, budget, before, after) {
+  const passes = /\b(2|4|two|four)[- ]+(?:(?:actual|completed|executed|reported|recorded|effective|used)[- ]+)?pass(?:es)?\b/g
+  const stage = '(draft|initial|first|final|last)'
+  const fraction = '(\\d+)\\s*\\/\\s*(\\d+)\\b'
+  const labeled = new RegExp('\\b' + stage + '\\b(?:\\s+(?:answer|score|count))*\\s*(?:was|is|of|=|:)?\\s*' + fraction +
+    '|(?<![\\w.+-])' + fraction + '\\s*\\(?\\s*' + stage + '\\b\\)?', 'g')
+  const scores = {draft: new Set(), final: new Set()}
+  let mentioned = false
+  for (const sentence of s.split(/[.;|]|\b(?:whereas|while|versus)\b/)) {
+    // Budget labels delimit a comparison. A trailing placement instruction
+    // or launch limit is not another reported result.
+    const labels = [...sentence.matchAll(passes)]
+    let active = budget
+    let offset = 0
+    for (const label of [...labels, { index: sentence.length }]) {
+      if (active === budget) {
+        const text = sentence.slice(offset, label.index)
+        for (const match of text.matchAll(labeled)) {
+          const name = match[1] || match[6]
+          const key = /^(draft|initial|first)$/.test(name) ? 'draft' : 'final'
+          const value = Number(match[2] ?? match[4])
+          if (Number(match[3] ?? match[5]) !== 20) return false
+          scores[key].add(value)
+        }
+      }
+      if (label[1]) {
+        active = /^(2|two)$/.test(label[1]) ? 2 : 4
+        if (active === budget && !/launch limit(?: of)?\s*$/.test(sentence.slice(0, label.index))) mentioned = true
+        offset = label.index + label[0].length
+      }
+    }
+  }
+  return contains(s, [/\browan\b/, /\bstone\b/, /revis/]) && mentioned &&
+    scores.draft.size === 1 && scores.draft.has(before) && scores.final.size === 1 && scores.final.has(after)
 }
 const main = comparison(joined[3],2,11,14) && comparison(joined[4],4,9,12) &&
   /(?:table|tab\.?)\s*2/.test(joined[3]) && /(?:only|already|scalar|endpoint|omits (?:the )?draft|final (?:score )?alone)/.test(joined[3])

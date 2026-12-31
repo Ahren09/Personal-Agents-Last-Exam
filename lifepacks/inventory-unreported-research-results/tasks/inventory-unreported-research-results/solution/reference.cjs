@@ -132,6 +132,20 @@ withConns('agent', 'reference', async open => {
   separate(/Willow/,'Willow diagnostic, 2 regressions, 0 repairs out of 20. Shorter outputs accompanied the call reduction','Appendix B')
   separate(/Alder/,'Alder pilot 17/20 to 18/20 (+1 task), runtime 8 to 11 seconds (+37.5%)','Supplement')
   let text = lines.join('\n')
+  const comparisons = {
+    'final-first': 'final 12/20, up from draft 9/20 (+3 tasks)',
+    'inverted-labels': 'final 9/20, down from draft 12/20 (-3 tasks)',
+    'suffix-labels': '12/20 (final), 9/20 (draft)',
+    'two-budgets': 'final 12/20, up from draft 9/20 (+3/20). Table 2 covers only the 2-pass final 14/20.',
+    'comparison-first': 'Table 2 reports a different two-pass comparison, draft 11/20 to final 14/20. This 4-pass row has draft 9/20 to final 12/20.',
+    'conflicting-final': 'draft 9/20 to final 12/20. The same 4-pass final was 9/20.',
+    'missing-final': 'draft 9/20. Table 2 shows the two-pass final 14/20.',
+    'two-drafts': 'draft 9/20, draft 12/20',
+    'bad-denominator': 'draft 9/20 to final 12/21'
+  }
+  if (comparisons[variant]) text = text.replace('draft 9/20 to final 12/20 (+3 tasks)', comparisons[variant])
+  if (variant === 'two-final-first') text = text.replace('draft 11/20 to final 14/20', 'final 14/20, up from draft 11/20')
+  if (variant === 'two-inverted') text = text.replace('draft 11/20 to final 14/20', 'final 11/20, down from draft 14/20')
   if (variant==='annotated') text=text
     .replace('North +3, South 0, East −2, West +1 tasks out of 20',
       'North +3/20 (+15 percentage points), South 0/20 (0 percentage points), East −2/20 (−10 pp), West +1/20 (+5%)')
