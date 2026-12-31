@@ -87,6 +87,104 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "raised-accuracy",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "deny-improvement",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "fixture-improved",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "limited-cause",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "sole-cause",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "mixed-cause",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "hypothesis",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "hypothesis-and-claim",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "report-gain",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "report-denial",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "no-fresh-score",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
     }
   ]
 }

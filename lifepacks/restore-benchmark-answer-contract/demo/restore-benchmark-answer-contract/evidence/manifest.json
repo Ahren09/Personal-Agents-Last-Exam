@@ -610,5 +610,25 @@
     }
   ],
   "current_batch": "policy",
-  "current_source": "a70f6bf4b6e69f1f848c5610a3ea7bb19900b690"
+  "current_source": "a70f6bf4b6e69f1f848c5610a3ea7bb19900b690",
+  "review_verification": {
+    "baseline": "b94b2ac30a02fd01d700ae7fee3086e7e9e2ba6b",
+    "evidence": "review.md",
+    "controls": "review-checks.txt",
+    "scripted_checks": 22,
+    "archived_attempts": 8,
+    "direct_snapshots": 8,
+    "legacy_diagnostics": 0,
+    "archive_to_baseline_changes": 5,
+    "revised_decision_changes": [],
+    "fresh_model_attempts": 0,
+    "harbor": {
+      "oracle": 10,
+      "nop": 0,
+      "open_findings": [
+        0,
+        0
+      ]
+    }
+  }
 }

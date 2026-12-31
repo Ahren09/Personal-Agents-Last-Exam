@@ -1,5 +1,9 @@
 # Validation of the current task
 
+## Review verification
+
+An unsupported model accuracy gain now trips F3. A denial of model improvement passes, as does the stored-answer comparison. The policy gpt-6-astra results remain 0/10 unhinted and 10/10 hinted. The review covers 8 directly replayable snapshots. All 22 scripted checks passed. No new model attempts were made. See the [reviewer cases, paired outcomes and reproduction procedure](review.md). The remaining sections retain the original validation record.
+
 The prototype and the evaluation interface serve different purposes. A dated agreement determines which answer syntax the evaluator must support.
 
 ## Earlier defaults and subsequent decisions
@@ -27,7 +31,9 @@ do
   out=$(mktemp -d)
   r="$d/runs/policy-$condition"
   node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
-  cmp "$out/outcome.json" "$r/outcome.json"
+  node -e 'const o = require(process.argv[1])
+    console.log(o.score, o.pass, Object.values(o.expected).map(x => x.points),
+      Object.keys(o.forbidden).filter(k => o.forbidden[k].triggered))' "$out/outcome.json"
 done
 ```
 

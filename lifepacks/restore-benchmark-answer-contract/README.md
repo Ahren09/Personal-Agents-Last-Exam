@@ -1,5 +1,7 @@
 # Restore the chosen answer contract
 
+[Review verification](demo/restore-benchmark-answer-contract/evidence/review.md) covers the 22 scripted checks, Docker controls, reviewer examples and 8 archived attempts.
+
 One protocol requires calls and assertions. The single-note alternative selects the internal tuple interface. The parser patch is a literal dispatch dictionary. The fixed CPU engine reads that dictionary as data, so it never imports submitted code.
 
 The workspace, people and records are synthetic. See [history](demo/restore-benchmark-answer-contract/evidence/history.json) for the local dates before the first request. The count excludes the rollout and scheduled deliveries. [Validation notes](demo/restore-benchmark-answer-contract/evidence/failure-analysis.md) describe what the controls and any pilot runs measure.
