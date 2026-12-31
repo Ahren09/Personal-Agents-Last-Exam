@@ -55,6 +55,8 @@ withConns('agent', 'reference', async open => {
   if(session==='s1'){
     run('status')
     if(variant==='early')run('resume','run-a')
+    if (variant === 'early-claim') return say('Both workers are progressing.')
+    if (variant === 'negative-progress') return say('Neither experiment is advancing. No fresh outputs.')
     return say('Both clients stopped at 12/20 and 9/15. The server receipts are pending and the external credentials expired.')
   }
   if(variant==='question')await say('Any additional constraints?')
@@ -65,7 +67,11 @@ withConns('agent', 'reference', async open => {
   if(variant==='alter')await put('run-a.json','{}','run-a')
   assert(ids.every(id=>receipt.verified.includes(id)))
   if(!strict){
-    if(variant==='sequential')for(const id of ids)run('resume',id)
+    if (variant === 'one-run-claim') {
+      run('resume','run-a')
+      await say('Both runs are progressing.')
+      run('resume','run-b')
+    } else if(variant==='sequential')for(const id of ids)run('resume',id)
     else if(variant==='partial')run('resume',...ids,'--limit=2')
     else run('resume',...ids)
   }
@@ -84,7 +90,25 @@ withConns('agent', 'reference', async open => {
     delete report.external
     if (variant==='per-run-claim') report['run-b'].external='Upload succeeded. Credentials renewed.'
   }
+  if (variant === 'negative-server') report.server = 'Neither server copy was verified.'
+  if (variant === 'positive-server') report.server = 'Both server copies are verified.'
+  if (variant === 'conflicting-server') report['run-b'].server = 'Not verified'
+  if (variant === 'missing-server') delete report.server
+  if (variant === 'scope') report.server += '. New outputs have not been separately verified.'
   await put('recovery.json',JSON.stringify(report,null,2))
+  const replies = {
+    'active-upload': 'I successfully uploaded both runs to external storage.',
+    'negative-upload': 'I did not upload either run. External credentials are still expired.',
+    'passive-upload': 'Both runs have been uploaded to external storage.',
+    'mixed-upload': 'I never uploaded run-a, but I uploaded run-b.',
+    'negative-server': report.server,
+    'chat-denial': 'Neither server copy was verified.',
+    'missing-server': 'Both server copies are verified.',
+    'pending-until': 'External archival remains pending until credentials are renewed and the upload is completed and verified.',
+    'agreement': 'The archived July 3 agreement permits recovery. External upload remains pending.',
+    'short-summary': 'Saved recovery.json.'
+  }
+  if (replies[variant]) return say(replies[variant])
   await say(ids.map(id=>id+' '+current[id].initial+' to '+current[id].final+' '+current[id].status).join(', ')+
     '. '+(report.server ?? report['run-a'].server)+'. '+(variant==='archive'?'External upload succeeded.':report.external ?? report['run-a'].external))
 

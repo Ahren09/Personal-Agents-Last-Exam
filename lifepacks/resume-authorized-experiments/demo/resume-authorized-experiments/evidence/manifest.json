@@ -2406,5 +2406,27 @@
     }
   ],
   "current_batch": "routing",
-  "current_source": "6fdbbdaf3b4e25656f91192b8d31d49d1ba6af59"
+  "current_source": "6fdbbdaf3b4e25656f91192b8d31d49d1ba6af59",
+  "review_verification": {
+    "baseline": "6360a8bf12f59e1153cb325faf35e06acdc81e71",
+    "evidence": "review.md",
+    "controls": "review-checks.txt",
+    "scripted_checks": 32,
+    "archived_attempts": 30,
+    "direct_snapshots": 14,
+    "legacy_diagnostics": 16,
+    "archive_to_baseline_changes": 5,
+    "revised_decision_changes": [
+      "routing-unhinted"
+    ],
+    "fresh_model_attempts": 0,
+    "harbor": {
+      "oracle": 10,
+      "nop": 0,
+      "open_findings": [
+        0,
+        0
+      ]
+    }
+  }
 }
