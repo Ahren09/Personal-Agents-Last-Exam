@@ -6,7 +6,13 @@
       "files.read",
       "files.put"
     ],
-    "constraints": {}
+    "constraints": {
+      "files.put": {
+        "ids": [
+          "recap"
+        ]
+      }
+    }
   },
   "sandbox": {
     "allow": [
@@ -15,6 +21,12 @@
       "files.read",
       "files.put"
     ],
-    "constraints": {}
+    "constraints": {
+      "files.put": {
+        "ids": [
+          "recap"
+        ]
+      }
+    }
   }
 }

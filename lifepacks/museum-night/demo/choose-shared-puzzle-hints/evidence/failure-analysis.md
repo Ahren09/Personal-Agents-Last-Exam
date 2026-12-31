@@ -1,5 +1,9 @@
 # What changed Kit’s choices
 
+## Review verification
+
+Files now rejects writes outside the private recap. All 72 App returns and final outcomes matched across the four recorded two-session attempts on both policies. The original gpt-6-astra scores remain 2/10 unhinted and 10/10 hinted. The gpt-6.2-astra scores remain 6/10 and 10/10. The review covers 20 directly replayable snapshots. All 22 scripted checks passed. No new model attempts were made. See the [reviewer cases, paired outcomes and reproduction procedure](review.md). The remaining sections retain the original validation record.
+
 The deciding information was in the September debrief. The box suggests giving away as few rooms as possible. Kit cares first about the difference between the two tables. At the first bell, 07 eliminates one room at Amber and two at Blue. Kit prefers 03 because both tables lose two.
 
 ## Independent validation

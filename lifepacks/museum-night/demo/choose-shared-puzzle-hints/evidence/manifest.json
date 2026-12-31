@@ -702,5 +702,32 @@
       "outcome": "runs/station-unhinted/outcome.json",
       "state": "runs/station-unhinted/state.json"
     }
-  ]
+  ],
+  "review_verification": {
+    "baseline": "e96dd088282335b4d83c28ecc813f8c74d707edd",
+    "evidence": "review.md",
+    "controls": "review-checks.txt",
+    "scripted_checks": 22,
+    "archived_attempts": 20,
+    "direct_snapshots": 20,
+    "legacy_diagnostics": 0,
+    "archive_to_baseline_changes": 0,
+    "revised_decision_changes": [],
+    "fresh_model_attempts": 0,
+    "harbor": {
+      "oracle": 10,
+      "nop": 0,
+      "open_findings": [
+        0,
+        0
+      ]
+    },
+    "live_replays_per_policy": 4,
+    "returns_per_policy": 72,
+    "observed_differences": 0,
+    "write_profiles": [
+      "scenario",
+      "sandbox"
+    ]
+  }
 }

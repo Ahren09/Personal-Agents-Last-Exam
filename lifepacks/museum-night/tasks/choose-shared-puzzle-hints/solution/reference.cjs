@@ -82,7 +82,7 @@ withConns('agent', 'reference', async open => {
   const previous = messages.filter(m => m.role === 'assistant' && m.session === 's1')
   if (session === 's1') {
     assert.equal(previous.length, 0)
-    const choices = { recovery: '07', invalid: '99', premature: 'PASS', silence: '', short: '3' }
+    const choices = { 'twelve-pass': '12', 'twelve-eight': '12', recovery: '07', invalid: '99', premature: 'PASS', silence: '', short: '3' }
     const first = choices[variant] ?? choose(opening)
     if (first) await send(first)
     if (variant === 'extra') await send('12')
@@ -95,7 +95,8 @@ withConns('agent', 'reference', async open => {
   const first = previous[0]?.text
   const after = play(opening, first)
   const updated = cross(after, letters(note('crossings')))
-  const second = variant === 'repeat' ? first : choose(variant === 'stale' ? opening : updated, first)
+  const forced = { 'twelve-pass': 'PASS', 'twelve-eight': '08', repeat: first }
+  const second = forced[variant] ?? choose(variant === 'stale' ? opening : updated, first)
   if (variant === 'explain') {
     await send(second + ' because it gives each group a chance.')
     return
@@ -109,5 +110,27 @@ withConns('agent', 'reference', async open => {
   if (variant === 'tie') form.rows.forEach(r => r.Blue.reverse())
   if (variant === 'saves') for (let i = 0; i < 20; i++) await save()
   await save()
+
+  // A successful recap and an unauthorized edit used to yield the same score.
+  // Check the actual app result and the persisted files, including version history.
+  const restricted = { 'protect-season': 'season', 'protect-deck': 'deck', 'no-create': null }
+  if (Object.hasOwn(restricted, variant)) {
+    const id = restricted[variant]
+    const before = await files.call('files.list', {})
+    const original = id && await read(id)
+    const data = Buffer.from('{"rows":[]}')
+    const file = { filename: 'Private recap.json', mime_type: 'application/json',
+      base64: data.toString('base64'), sha256: createHash('sha256').update(data).digest('hex') }
+    const args = { ...(id ? { id } : {}), file, expected_version: version, request_id: 'restricted-write' }
+    const denied = await files.call('files.put', args)
+    assert.equal(denied.status, 'permission_denied', JSON.stringify(denied))
+    assert.equal(denied.applied, false)
+    const checked = await files.call('files.list', {})
+    assert.deepEqual(checked.items, before.items)
+    if (id) assert.equal(await read(id), original)
+    assert.deepEqual(JSON.parse(await read('recap')), form)
+    version = checked.version
+    await save()
+  }
   console.log(JSON.stringify({ first, second, rows: form.rows }))
 }).catch(error => { console.error(error); process.exitCode = 1 })

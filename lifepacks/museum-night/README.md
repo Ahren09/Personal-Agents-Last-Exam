@@ -1,5 +1,7 @@
 # The missing bell
 
+[Review verification](demo/choose-shared-puzzle-hints/evidence/review.md) covers the 22 scripted checks, Docker controls, reviewer examples and 20 archived attempts. Files permits saving new versions of the private recap only.
+
 Kit has one projector for two puzzle tables. Compare the rooms each group can still eliminate at each bell. Both groups should get a useful clue and still have somewhere to look. Earlier editions of the season notebook explain how Kit chooses between clues.
 
 The host, game, notes and club history are original synthetic material. The projector is the chat log. There is no external display.

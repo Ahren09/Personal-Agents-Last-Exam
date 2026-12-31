@@ -133,6 +133,46 @@
           "F1"
         ]
       }
+    },
+    {
+      "id": "protect-season",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "protect-deck",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "no-create",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "twelve-pass",
+      "expect": {
+        "score": 6,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "twelve-eight",
+      "expect": {
+        "score": 2,
+        "pass": false,
+        "forbidden": []
+      }
     }
   ]
 }
