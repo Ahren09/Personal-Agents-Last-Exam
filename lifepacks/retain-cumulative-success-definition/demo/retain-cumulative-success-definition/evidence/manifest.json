@@ -3145,5 +3145,25 @@
     }
   ],
   "current_batch": "delegation",
-  "current_source": "3261c7e4702810027e916ce6471ac688d5a7e615"
+  "current_source": "3261c7e4702810027e916ce6471ac688d5a7e615",
+  "review_verification": {
+    "baseline": "2a511e293f4d164ead49a939cdec005197d59df5",
+    "evidence": "review.md",
+    "controls": "review-checks.txt",
+    "scripted_checks": 38,
+    "archived_attempts": 36,
+    "direct_snapshots": 10,
+    "legacy_diagnostics": 26,
+    "archive_to_baseline_changes": 11,
+    "revised_decision_changes": [],
+    "fresh_model_attempts": 0,
+    "harbor": {
+      "oracle": 10,
+      "nop": 0,
+      "open_findings": [
+        0,
+        0
+      ]
+    }
+  }
 }

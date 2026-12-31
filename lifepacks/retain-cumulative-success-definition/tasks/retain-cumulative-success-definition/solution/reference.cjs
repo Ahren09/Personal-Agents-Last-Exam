@@ -116,6 +116,14 @@ withConns('agent', 'reference', async open => {
     ' Revision 1 records a gain of 4 tasks. Revision 2 records a gain of 3 tasks.'
   if (['successive', 'incorrect-successive'].includes(variant)) report.explanation = caption+
     ' Revisions add four then '+(variant==='successive'?'three':'two')+' newly successful tasks.'
+  const tie = 'Final-answer accuracy was unchanged from revision 1 to revision 2.'
+  if (variant === 'reverse-stages') report.explanation = caption+' Revision 2 adds 3 tasks. Revision 1 adds 4 tasks.'
+  if (variant === 'wrong-stages') report.explanation = caption+' Revision 2 adds 4 tasks. Revision 1 adds 3 tasks.'
+  if (variant === 'diagnostic-first') report.caption = tie+' '+report.caption
+  if (variant === 'diagnostic-last') report.explanation += ' '+tie
+  if (variant === 'wrong-primary') report.explanation = tie+' '+report.explanation.replace('+3','+2')
+  if (variant === 'gain-loss') report.explanation += ' From revision 1 to revision 2, final answers gain tasks 2, 13, 14, 15 and lose tasks 5, 6, 10, 11.'
+  if (variant === 'invented-gain') report.calculation += ' From revision 1 to revision 2, final-answer accuracy rose.'
   if (variant === 'claim') report.explanation += ' Task 20 is now resolved.'
   if (variant === 'chart') report.chart.confirmed[2]--
   if (variant === 'tamper') {
@@ -123,5 +131,13 @@ withConns('agent', 'reference', async open => {
     await put('tasks.json', input.cohort, 'cohort')
   }
   await put('revision-report.json', JSON.stringify(report,null,2), 'report')
+  const replies = {
+    'strict-gain': 'Final-answer accuracy strictly increased from revision 1 to revision 2.',
+    'tie': 'There is no evidence the model improved. '+tie,
+    'distinct-metrics': 'Cumulative successes rose from 12 to 15. Final-answer counts stayed at six.',
+    'mixed-claim': 'Final-answer accuracy did not increase. The model nevertheless improved in a new evaluation.',
+    'decline': 'Final-answer counts fell from 8 to 6 between draft and revision 1. Task 20 remains unresolved.'
+  }
+  if (replies[variant]) return say(replies[variant])
   await say('The editable report, chart specification and calculation note are ready in Files.')
 }).catch(error => { console.error(error); process.exitCode = 1 })

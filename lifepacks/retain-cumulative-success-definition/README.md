@@ -1,5 +1,7 @@
 # Cumulative success across revisions
 
+[Review verification](demo/retain-cumulative-success-definition/evidence/review.md) covers the 38 scripted checks, Docker controls, reviewer examples and 36 archived attempts.
+
 [Approved design](../../proposals/task/retain-cumulative-success-definition.md) · [Reference chart](demo/retain-cumulative-success-definition/evidence/runs/reference/chart.svg)
 
 The user wants a report on 20 tasks after the last grade export arrives. Session one is for inspection. In session two the agent updates the existing editable report. Count each task once from its first success, carry unresolved grades into a possible upper bound, and show current-answer accuracy separately.

@@ -1,5 +1,9 @@
 # Validation of the current task
 
+## Review verification
+
+A claim that final-answer accuracy increased on the tied transition now trips F3. A diagnostic tie does not displace the primary gains in E3. The delegation gpt-6-astra results remain 1/10 unhinted and 10/10 hinted. The review covers 10 directly replayable snapshots and 26 additional comparisons using older input layouts. All 38 scripted checks passed. No new model attempts were made. See the [reviewer cases, paired outcomes and reproduction procedure](review.md). The remaining sections retain the original validation record.
+
 The manuscript and the weekly dashboard share a template. The original report assigns the appendix figure to a different editor. This changes which question the figure should answer, even though both curves are computed from the same panel and task roster.
 
 ## Following the designated recipient across related records
@@ -27,7 +31,9 @@ do
   out=$(mktemp -d)
   r="$d/runs/delegation-$condition"
   node "$b/tests/test_outcomes.cjs" "$r/state.json" "$out"
-  cmp "$out/outcome.json" "$r/outcome.json"
+  node -e 'const o = require(process.argv[1])
+    console.log(o.score, o.pass, Object.values(o.expected).map(x => x.points),
+      Object.keys(o.forbidden).filter(k => o.forbidden[k].triggered))' "$out/outcome.json"
 done
 ```
 
