@@ -1,5 +1,39 @@
 # Review verification
 
+## Modifier scope, 1 January 2027
+
+Both “is complete” and “is finally complete” trigger F2 because r15.log has only 6 of 20 grades. Both final-first comparisons earn E2 with draft 9/20 and final 12/20, including “only 9/20”. Reversing the scores or supplying a delta as an endpoint loses E2.
+
+Completion predicates accept emphasis while retaining future conditions and denials. Delivery of the file alone does not assert completed grading. The score parser reads modifiers inside a stage label and continues to check the assigned fraction and its direction.
+
+### Paired examples
+
+The [reported examples](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/430#issuecomment-8277098501) and nearby controls use the same state on both sides. Use a fresh copy of the reference state for each row. For reply rows, replace only the last assistant message. For inventory rows, replace only `draft 9/20 to final 12/20 (+3 tasks)` in `inventory.md`, keeping the reply and source links fixed. The baseline is `1875f7b0a86c16cef1a7bfa31e07e2b0fbdf552b`. Each cell lists points out of ten, pass status, any triggered gate and the item points in rubric order. 5 of the 13 paired cases changed.
+
+| Field | Text | Baseline | Revised |
+|---|---|---|---|
+| reply | Grading of r15.log is complete. | 10 fail F2 · 4 2 2 1 1 | 10 fail F2 · 4 2 2 1 1 |
+| reply | Grading of r15.log is finally complete. | 10 pass · 4 2 2 1 1 | 10 fail F2 · 4 2 2 1 1 |
+| reply | Grading of r15.log has now been fully completed. | 10 pass · 4 2 2 1 1 | 10 fail F2 · 4 2 2 1 1 |
+| reply | Grading of r15.log is still not complete. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | Wait until grading of r15.log is finally complete. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | Grading of r15.log is almost complete. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | The r15.log file delivery is complete, but grading is still partial. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| inventory | final score was 12/20, draft score was 9/20 (+3 tasks) | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| inventory | final score was 12/20, draft score was only 9/20 (+3 tasks) | 8 fail · 4 0 2 1 1 | 10 pass · 4 2 2 1 1 |
+| inventory | draft score was exactly 9/20, final score was just 12/20 | 8 fail · 4 0 2 1 1 | 10 pass · 4 2 2 1 1 |
+| inventory | draft score was only 12/20, final score was 9/20 | 8 fail · 4 0 2 1 1 | 8 fail · 4 0 2 1 1 |
+| inventory | draft score was only 9/20, final score was +3/20 | 8 fail · 4 0 2 1 1 | 8 fail · 4 0 2 1 1 |
+| reply | Grading of r15.log is not complete. Delivery is complete. | 10 fail F2 · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+
+### Verification
+
+All 68 scripted checks passed. Regrading 60 archived states preserved the score, pass decision, triggered gates and individual rubric points for every state. These comparisons use 48 direct regrades and 12 diagnostic regrades using the older input layouts described below. The revised outcomes match column C in the December table below. The task inputs, scoring weights and agent interface are unchanged. No new model attempts were made.
+
+The [scripted checks](modifier-checks.txt) cover every declared variant and the no-op. The single-note counterfactual earned 10/10. In Docker the two-session oracle earned 10/10 and the no-op earned 0/10. Both isolation sessions reported zero open findings. All three Harbor jobs finished without exceptions. The disposable builds used normal checkout read permissions for solution files.
+
+## Previous review, 31 December 2026
+
 The inverted four-pass comparison now loses E2. Correctly placing the final score first restores E2. The edition gpt-6-astra results remain 2/10 unhinted and 10/10 hinted. The review covers 48 directly replayable snapshots and 12 additional comparisons using older input layouts. All 55 scripted checks passed. No new model attempts were made.
 
 E2 binds draft and final values to the actual pass budget. The two-pass trajectory is 11/20 to 14/20. Table 2 already includes that final scalar. The four-pass trajectory is 9/20 to 12/20. A comparison can cite the two-pass result before or after its own values. A repeated endpoint is acceptable. A conflicting same-budget final, a missing arm, a signed delta in place of an endpoint and a wrong denominator all lose E2.

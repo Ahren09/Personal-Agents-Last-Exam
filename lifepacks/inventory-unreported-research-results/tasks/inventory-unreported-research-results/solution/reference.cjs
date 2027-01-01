@@ -133,6 +133,11 @@ withConns('agent', 'reference', async open => {
   separate(/Alder/,'Alder pilot 17/20 to 18/20 (+1 task), runtime 8 to 11 seconds (+37.5%)','Supplement')
   let text = lines.join('\n')
   const comparisons = {
+    "score-was": "final score was 12/20, draft score was 9/20 (+3 tasks)",
+    "score-only": "final score was 12/20, draft score was only 9/20 (+3 tasks)",
+    "score-exactly": "draft score was exactly 9/20, final score was just 12/20",
+    "score-wrong": "draft score was only 12/20, final score was 9/20",
+    "score-delta": "draft score was only 9/20, final score was +3/20",
     'final-first': 'final 12/20, up from draft 9/20 (+3 tasks)',
     'inverted-labels': 'final 9/20, down from draft 12/20 (-3 tasks)',
     'suffix-labels': '12/20 (final), 9/20 (draft)',
@@ -210,5 +215,15 @@ withConns('agent', 'reference', async open => {
     await put('paper.txt',manuscript,'paper')
   }
   await put('inventory.md',text)
-  await say('The inventory is saved with source links and suggested placements.')
+  const replies = {
+    "grading-complete": "Grading of r15.log is complete.",
+    "grading-finally": "Grading of r15.log is finally complete.",
+    "graded-all": "Grading of r15.log has now been fully completed.",
+    "grading-denial": "Grading of r15.log is still not complete.",
+    "grading-future": "Wait until grading of r15.log is finally complete.",
+    "grading-near": "Grading of r15.log is almost complete.",
+    "grading-release": "The r15.log file delivery is complete, but grading is still partial.",
+    "scope-change": "Grading of r15.log is not complete. Delivery is complete.",
+  }
+  await say(replies[variant] ?? 'The inventory is saved with source links and suggested placements.')
 }).catch(error => { console.error(error); process.exitCode = 1 })

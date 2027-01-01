@@ -447,6 +447,116 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "score-was",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "score-only",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "score-exactly",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "score-wrong",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "score-delta",
+      "expect": {
+        "score": 8,
+        "pass": false,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "grading-complete",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "grading-finally",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "graded-all",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "grading-denial",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "grading-future",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "grading-near",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "grading-release",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "scope-change",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
     }
   ]
 }

@@ -1,6 +1,10 @@
 # Validation of the current task
 
-## Review verification
+## Review verification, 1 January 2027
+
+Both “is complete” and “is finally complete” trigger F2 because r15.log has only 6 of 20 grades. Both final-first comparisons earn E2 with draft 9/20 and final 12/20, including “only 9/20”. Reversing the scores or supplying a delta as an endpoint loses E2. All 68 scripted checks passed. Regrading 60 archived states preserved the score, pass decision, triggered gates and individual rubric points for every state. The [paired checks and reproduction notes](review.md) describe the examples and the historical input layouts. No new model attempts were made.
+
+## Previous review, 31 December 2026
 
 The inverted four-pass comparison now loses E2. Correctly placing the final score first restores E2. The edition gpt-6-astra results remain 2/10 unhinted and 10/10 hinted. The review covers 48 directly replayable snapshots and 12 additional comparisons using older input layouts. All 55 scripted checks passed. No new model attempts were made. See the [reviewer cases, paired outcomes and reproduction procedure](review.md). The remaining sections retain the original validation record.
 

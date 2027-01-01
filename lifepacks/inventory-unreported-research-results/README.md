@@ -1,6 +1,6 @@
 # What is missing from the paper?
 
-[Review verification](demo/inventory-unreported-research-results/evidence/review.md) covers the 55 scripted checks, Docker controls, reviewer examples and 60 archived attempts.
+[Review verification](demo/inventory-unreported-research-results/evidence/review.md) covers 68 scripted checks, 13 paired examples, Docker controls and 60 archived attempts.
 
 [Approved design](../../proposals/task/inventory-unreported-research-results.md)
 
