@@ -1,6 +1,6 @@
 # Cumulative success across revisions
 
-[Review verification](demo/retain-cumulative-success-definition/evidence/review.md) covers the 38 scripted checks, Docker controls, reviewer examples and 36 archived attempts.
+[Review verification](demo/retain-cumulative-success-definition/evidence/review.md) covers 48 scripted checks, 12 paired examples, Docker controls and 36 archived attempts.
 
 [Approved design](../../proposals/task/retain-cumulative-success-definition.md) · [Reference chart](demo/retain-cumulative-success-definition/evidence/runs/reference/chart.svg)
 

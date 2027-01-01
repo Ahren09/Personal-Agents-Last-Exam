@@ -307,6 +307,94 @@
         "pass": false,
         "forbidden": []
       }
+    },
+    {
+      "id": "reinforced-gain",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "gain-without",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "without-gain",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "no-assertion",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "denied-without",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "side-note",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "tied-negation",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "without-model",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "unrelated",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "no-strict-gain",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
     }
   ]
 }

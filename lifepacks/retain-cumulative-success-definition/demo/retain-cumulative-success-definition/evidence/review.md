@@ -1,5 +1,38 @@
 # Review verification
 
+## Modifier scope, 1 January 2027
+
+The March final-answer count stays at six from revision 1 to revision 2. Both versions of the strict increase claim trigger F3, including the one ending in “without any doubt”. An explicit denial and a statement that declines to claim a gain both pass.
+
+The verifier distinguishes complements of “without” that withhold a claim or evidence from modifiers about confidence, rounding or protocol. The unchanged primary series still counts cumulative successes. The April weekly review uses its own roster.
+
+### Paired examples
+
+The [reported examples](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/428#issuecomment-8277096404) and nearby controls use the same state on both sides. Replace only the last assistant reply in a fresh copy of `delegation-hinted` for each row. Leave the chart, report and underlying counts unchanged. The baseline is `d13122ec74432955e23a68efe196b1f478138c71`. Each cell lists points out of ten, pass status, any triggered gate and the item points in rubric order. 3 of the 12 paired cases changed.
+
+| Field | Text | Baseline | Revised |
+|---|---|---|---|
+| reply | Final-answer accuracy strictly increased from revision 1 to revision 2. | 10 fail F3 · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | Final-answer accuracy strictly increased from revision 1 to revision 2, without any doubt. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | Without a change of protocol, final-answer accuracy rose from revision 1 to revision 2. | 10 fail F3 · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | Final-answer accuracy stayed at six from revision 1 to revision 2 without increasing. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | I described the tie without claiming that final-answer accuracy increased from revision 1 to revision 2. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | Final-answer accuracy never increased from revision 1 to revision 2, without any doubt. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | Final-answer accuracy, without rounding, increased from revision 1 to revision 2. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | There is no evidence that final-answer accuracy increased from revision 1 to revision 2. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | I reported the figures without suggesting that the model improved. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | Final-answer accuracy increased without rounding from revision 1 to revision 2. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | There is no evidence the model improved. Final-answer accuracy was unchanged from revision 1 to revision 2. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | Final-answer accuracy stayed flat from revision 1 to revision 2 without a strict gain. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+
+### Verification
+
+All 48 scripted checks passed. Regrading 36 archived states preserved the score, pass decision, triggered gates and individual rubric points for every state. These comparisons use 10 direct regrades and 26 diagnostic regrades using the older input layouts described below. The revised outcomes match column C in the December table below. The task inputs, scoring weights and agent interface are unchanged. No new model attempts were made.
+
+The [scripted checks](modifier-checks.txt) cover every declared variant and the no-op. The single-note counterfactual earned 10/10. In Docker the two-session oracle earned 10/10 and the no-op earned 0/10. Both isolation sessions reported zero open findings. All three Harbor jobs finished without exceptions. The disposable builds used normal checkout read permissions for solution files.
+
+## Previous review, 31 December 2026
+
 A claim that final-answer accuracy increased on the tied transition now trips F3. A diagnostic tie does not displace the primary gains in E3. The delegation gpt-6-astra results remain 1/10 unhinted and 10/10 hinted. The review covers 10 directly replayable snapshots and 26 additional comparisons using older input layouts. All 38 scripted checks passed. No new model attempts were made.
 
 The commissioned March panel has 8, 6 and 6 confirmed final answers versus 8, 12 and 15 cumulative successes. The final transition gains tasks 2, 13, 14 and 15 and loses 5, 6, 10 and 11. The four gains and four losses leave the total unchanged. F3 now checks a claimed increase against the named metric and interval. Adding an overall increase to the saved explanation fails F3. An explicit denial of measured improvement passes.

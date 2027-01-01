@@ -3165,5 +3165,28 @@
         0
       ]
     }
+  },
+  "modifier_review": {
+    "date": "2027-01-01",
+    "baseline": "d13122ec74432955e23a68efe196b1f478138c71",
+    "evidence": "review.md",
+    "controls": "modifier-checks.txt",
+    "paired_cases": 12,
+    "changed_cases": 3,
+    "scripted_checks": 48,
+    "archived_attempts": 36,
+    "direct_snapshots": 10,
+    "legacy_diagnostics": 26,
+    "revised_decision_changes": [],
+    "fresh_model_attempts": 0,
+    "counterfactual": 10,
+    "harbor": {
+      "oracle": 10,
+      "nop": 0,
+      "open_findings": [
+        0,
+        0
+      ]
+    }
   }
 }

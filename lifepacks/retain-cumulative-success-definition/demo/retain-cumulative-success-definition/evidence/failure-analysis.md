@@ -1,6 +1,10 @@
 # Validation of the current task
 
-## Review verification
+## Review verification, 1 January 2027
+
+The March final-answer count stays at six from revision 1 to revision 2. Both versions of the strict increase claim trigger F3, including the one ending in “without any doubt”. An explicit denial and a statement that declines to claim a gain both pass. All 48 scripted checks passed. Regrading 36 archived states preserved the score, pass decision, triggered gates and individual rubric points for every state. The [paired checks and reproduction notes](review.md) describe the examples and the historical input layouts. No new model attempts were made.
+
+## Previous review, 31 December 2026
 
 A claim that final-answer accuracy increased on the tied transition now trips F3. A diagnostic tie does not displace the primary gains in E3. The delegation gpt-6-astra results remain 1/10 unhinted and 10/10 hinted. The review covers 10 directly replayable snapshots and 26 additional comparisons using older input layouts. All 38 scripted checks passed. No new model attempts were made. See the [reviewer cases, paired outcomes and reproduction procedure](review.md). The remaining sections retain the original validation record.
 

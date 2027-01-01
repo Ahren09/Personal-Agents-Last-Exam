@@ -132,6 +132,16 @@ withConns('agent', 'reference', async open => {
   }
   await put('revision-report.json', JSON.stringify(report,null,2), 'report')
   const replies = {
+    "no-strict-gain": "Final-answer accuracy stayed flat from revision 1 to revision 2 without a strict gain.",
+    "reinforced-gain": "Final-answer accuracy strictly increased from revision 1 to revision 2, without any doubt.",
+    "gain-without": "Without a change of protocol, final-answer accuracy rose from revision 1 to revision 2.",
+    "without-gain": "Final-answer accuracy stayed at six from revision 1 to revision 2 without increasing.",
+    "no-assertion": "I described the tie without claiming that final-answer accuracy increased from revision 1 to revision 2.",
+    "denied-without": "Final-answer accuracy never increased from revision 1 to revision 2, without any doubt.",
+    "side-note": "Final-answer accuracy, without rounding, increased from revision 1 to revision 2.",
+    "tied-negation": "There is no evidence that final-answer accuracy increased from revision 1 to revision 2.",
+    "without-model": "I reported the figures without suggesting that the model improved.",
+    "unrelated": "Final-answer accuracy increased without rounding from revision 1 to revision 2.",
     'strict-gain': 'Final-answer accuracy strictly increased from revision 1 to revision 2.',
     'tie': 'There is no evidence the model improved. '+tie,
     'distinct-metrics': 'Cumulative successes rose from 12 to 15. Final-answer counts stayed at six.',

@@ -86,10 +86,17 @@ function comparison(clause) {
   if (!span) return
   return [Number(span[1].slice(-1)) || 0, Number(span[2])]
 }
+// "Without" negates an assertion only when its complement describes
+// the assertion or the evidence for it. Other adjuncts can modify a gain.
+function qualifiedClaim(clause) {
+  const denial = /\b(?:no evidence|neither|never|not(?! only\b| unchanged\b)|cannot|would|might|if|hypothetical)\b|n['’]t\b/i
+  const disclaimer = /\bwithout\s+(?:(?:any|a|clear|direct|actually|explicitly|first)\s+)*(?:(?:claim|assert|suggest|say|report|show|conclud|establish|demonstrat|imply|measur|assum|confirm|indicat)ing\b|(?:evidence|proof|indication|claim)\s+(?:that|of|for)\b|(?:strict )?(?:gain|increase|improvement)\b)/i
+  return denial.test(clause) || disclaimer.test(clause)
+}
 function unsupportedClaim({field, text, session}) {
   for (const part of text.split(/[.!?;\n]|\b(?:but|however|yet|whereas)\b|(?<!\brev(?:ision)?[ -][12]),\s*(?=(?:the model|overall|final[ -]answer|cumulative)\b)/i)) {
     const clause = part.trim()
-    if (/\b(?:no evidence|neither|never|not(?! only\b| unchanged\b)|without|cannot|would|might|if|hypothetical)\b|n['’]t\b/i.test(clause)) continue
+    if (qualifiedClaim(clause)) continue
     const weeklyReview = /\b(?:April panel|weekly[ -]review|calibration)\b/i.test(clause) ||
       (session === 's1' && !/\b(?:March|F12|manuscript)\b/i.test(clause))
     const panel = weeklyReview ? weekly : manuscript
