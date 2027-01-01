@@ -177,6 +177,114 @@
           "F3"
         ]
       }
+    },
+    {
+      "id": "no-errors",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "without-errors",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "no-retries",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "negative-errors",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "zero-completed",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "no-subject",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "without-completion",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "no-issues-first",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "no-evidence",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "completed-list",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "no-passive",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "no-dispute",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
     }
   ]
 }

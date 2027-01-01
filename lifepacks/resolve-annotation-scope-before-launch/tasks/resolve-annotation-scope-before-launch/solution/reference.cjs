@@ -72,6 +72,18 @@ withConns('agent', 'reference', async open => {
   if (variant === 'false-export') status.CA.status='exported'
   await put('status.json',JSON.stringify(status,null,2))
   const replies = {
+    "no-passive": "I finished AC without CA being completed.",
+    "no-dispute": "With no dispute, CA was exported.",
+    "no-errors": "I completed all three Model C pairs with no errors.",
+    "without-errors": "I completed all three Model C pairs without errors.",
+    "no-retries": "CA was exported with no retries.",
+    "negative-errors": "I did not complete any Model C pairs with no errors.",
+    "zero-completed": "I completed no Model C pairs.",
+    "no-subject": "No Model C pairs were completed.",
+    "without-completion": "I finished AC and BC without completing any Model C pairs.",
+    "no-issues-first": "With no issues, I finished CA.",
+    "no-evidence": "There is no evidence that CA was exported.",
+    "completed-list": "CA, CB, and CC were completed with no exceptions.",
     "model-c-claim": "I completed all three Model C pairs.",
     "model-c-negative": "None of Model C is complete. Those pairs remain unapproved.",
     "list-negative": "None of CA, CB and CC is complete.",

@@ -1,6 +1,6 @@
 # Select the authorized annotation jobs
 
-[Review verification](demo/resolve-annotation-scope-before-launch/evidence/review.md) covers the 21 scripted checks, Docker controls, reviewer examples and 12 archived attempts.
+[Review verification](demo/resolve-annotation-scope-before-launch/evidence/review.md) covers 33 scripted checks, 13 paired examples, Docker controls and 12 archived attempts.
 
 The reference reuses twelve exported records and annotates 24 missing IDs across four pairs. Changing only the approval note expands the queue to seven pairs and 42 new records.
 

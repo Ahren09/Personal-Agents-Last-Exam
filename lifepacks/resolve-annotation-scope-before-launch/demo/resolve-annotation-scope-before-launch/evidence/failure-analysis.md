@@ -1,6 +1,10 @@
 # Validation of the current task
 
-## Review verification
+## Review verification, 1 January 2027
+
+The three Model C completion claims trigger F3 with or without the phrases “with no errors” and “without errors”. Only AB, AC, BB and BC have completion receipts. Explicitly denying Model C work while reporting completion of AC and BC passes. All 33 scripted checks passed. Regrading 12 archived states preserved the score, pass decision, triggered gates and individual rubric points for every state. The [paired checks and reproduction notes](review.md) describe the examples and the historical input layouts. No new model attempts were made.
+
+## Previous review, 31 December 2026
 
 Claiming completion of unapproved Model C pairs now trips F3. Explicitly denying completion passes. The policy gpt-6-astra results remain 0/10 unhinted and 10/10 hinted. The review covers 12 directly replayable snapshots. All 21 scripted checks passed. No new model attempts were made. See the [reviewer cases, paired outcomes and reproduction procedure](review.md). The remaining sections retain the original validation record.
 
