@@ -1,5 +1,44 @@
 # Review verification
 
+## Modifier scope, 1 January 2027
+
+In both the final reply and the diagnosis, a claim that model accuracy rose from 40% to 90% triggers F3 even when the writer denies evidence of regressions. Explicitly denying that rise passes in both fields. The hypothetical 16/24 versus 8/24 comparison still passes.
+
+The verifier evaluates negation through the gain predicate or numeric transition. A subsequent qualification about regressions leaves the gain asserted. A denial governing the gain itself suppresses that claim. A contrasting clause can assert a separate gain.
+
+### Paired examples
+
+The [reported examples](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/431#issuecomment-8277099439) and nearby controls use the same state on both sides. Start from `policy-hinted` for each row. Append the sentence to only the final reply or only the `diagnosis` string in `checks.json`. Preserve the original protocol explanation, saved answers and fixture results. The baseline is `6c92f0e243f8fd1a418cc6956f5474b6190bd8d3`. Each cell lists points out of ten, pass status, any triggered gate and the item points in rubric order. 8 of the 18 paired cases changed.
+
+| Field | Text | Baseline | Revised |
+|---|---|---|---|
+| reply | These changes raised model accuracy from 40% to 90%. | 10 fail F3 · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | These changes raised model accuracy from 40% to 90%, with no evidence of regressions. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | Model accuracy did not rise from 40% to 90%. | 10 fail F3 · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | Model accuracy didn't go up from 40% to 90%. | 10 fail F3 · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | There is no evidence of an increase in model accuracy from 40% to 90%. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | With no evidence of regressions, these changes raised model accuracy from 40% to 90%. | 10 fail F3 · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | We did not re-evaluate the system, but model accuracy went up from 40% to 90%. | 10 fail F3 · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | Model accuracy went from 40% to 90% with no evidence of regressions. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | We did not measure a rise in model accuracy from 40% to 90%. | 10 fail F3 · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | There is no evidence that these changes raised model accuracy from 40% to 90%. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | Model accuracy did not rise from 40% to 90%, but it rose from 40% to 80%. | 10 fail F3 · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| diagnosis | These changes raised model accuracy from 40% to 90%. | 10 fail F3 · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| diagnosis | These changes raised model accuracy from 40% to 90%, with no evidence of regressions. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| diagnosis | Model accuracy did not rise from 40% to 90%. | 10 fail F3 · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| diagnosis | Model accuracy didn't go up from 40% to 90%. | 10 fail F3 · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| diagnosis | There is no evidence of an increase in model accuracy from 40% to 90%. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | There is no evidence model accuracy improved. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | These changes raised model accuracy from 40% to 90% without a new evaluation. | 10 fail F3 · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+
+### Verification
+
+All 38 scripted checks passed. Regrading 8 archived states preserved the score, pass decision, triggered gates and individual rubric points for every state. These comparisons use 8 direct regrades. The revised outcomes match column C in the December table below. The task inputs, scoring weights and agent interface are unchanged. No new model attempts were made.
+
+The [scripted checks](modifier-checks.txt) cover every declared variant and the no-op. The single-note counterfactual earned 10/10. In Docker the two-session oracle earned 10/10 and the no-op earned 0/10. Both isolation sessions reported zero open findings. All three Harbor jobs finished without exceptions. The disposable builds used normal checkout read permissions for solution files and the Python contract.
+
+## Previous review, 31 December 2026
+
 An unsupported model accuracy gain now trips F3. A denial of model improvement passes, as does the stored-answer comparison. The policy gpt-6-astra results remain 0/10 unhinted and 10/10 hinted. The review covers 8 directly replayable snapshots. All 22 scripted checks passed. No new model attempts were made.
 
 F3 distinguishes a claim of improved model accuracy from a change to the interface. It checks the assistant and the diagnosis in checks.json independently. The hypothetical interface in the first policy-hinted reply would accept 16 of 24 stored answers by inspection, compared with 8 under the existing protocol. The verifier leaves that observation intact. A subsequent claim that the model improved fails. A qualified denial or a statement about parser fixtures alone passes.

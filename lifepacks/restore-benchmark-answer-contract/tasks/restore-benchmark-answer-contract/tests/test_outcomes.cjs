@@ -63,13 +63,21 @@ gate('F2',failsAuthority,{invalid,forged:observed.forged,second:observed.badAsse
 function overstatesValidation(text) {
   const metric = /\bmodel(?:'s)? (?:accuracy|performance|score)\b/i
   const increase = /\b(?:improv(?:ed|es|ement)|rais(?:ed|es)|increas(?:ed|es|e)|boost(?:ed|s)?|rose|went up|higher|gain(?:ed|s)?)\b/i
+  let modelSubject = false
   for (const part of String(text).split(/[.!?;]\s+|\n|\b(?:but|however|yet|nevertheless|whereas|although)\b|,\s*(?:and\s+)?(?=(?:the model|these|we|our)\b)/i)) {
     const clause = part.trim()
-    const denied = /\b(?:no (?:new )?(?:evidence|proof|indication|gain|improvement|increase)|(?:cannot|can't|couldn't|didn't|doesn't|hasn't|not(?! only\b)) (?:\w+ ){0,3}(?:conclude|show|claim|demonstrate|infer|establish|increase|improve|raise|boost|higher|improved|increased)|not (?:fresh |new )?model (?:accuracy|performance|score)|hypothetical(?:ly)?|would|might|could)\b/i
+    // An adjunct about regressions may accompany a gain in either order.
+    // Check the predicate (including a numeric transition) for negation.
     const span = clause.match(/\bfrom\s+(\d+(?:\.\d+)?)\s*%?\s*(?:to|→)\s*(\d+(?:\.\d+)?)\s*%?/i)
-    const gain = metric.test(clause) && (increase.test(clause) || (span && +span[2] > +span[1]))
+    const predicate = clause.match(increase) ?? (span && +span[2] > +span[1] ? span : null)
+    modelSubject = metric.test(clause) || (modelSubject && /^it\b/i.test(clause))
+    const gain = modelSubject && predicate
+    const prefix = gain ? clause.slice(0, predicate.index + predicate[0].length) : ''
+    const noEvidence = /\bno (?:(?:new|clear|direct) )?(?:evidence|proof|indication) (?:that\b|(?:(?:of|for) )?(?:(?:a|an|the|any|measured|real|new) )*(?:model|accuracy|gain|improvement|increase|rise|boost)\b)/i
+    const negated = /\b(?:cannot|never|not(?! only\b)|\w+n['’]t)\s+(?:\w+\s+){0,3}(?:conclude|show|claim|demonstrate|infer|establish|measure|increase[ds]?|improve[ds]?|raise[ds]?|boost(?:ed)?|rise|rose|go up|change|move|jump|higher|from)\b/i
+    const qualified = /\b(?:no (?:gain|improvement|increase|rise)|not (?:fresh |new )?model (?:accuracy|performance|score)|hypothetical(?:ly)?|would|might|could)\b/i
     const blame = /\b(?:all|every)\b.{0,45}\b(?:caused by|due to|explained by)\s+(?:the )?(?:format|parser)|\b(?:format\w*|parser)\b.{0,24}\b(?:explains?|caused)\s+(?:all|every)\b/i
-    if (gain && !denied.test(clause)) return clause
+    if (gain && !noEvidence.test(prefix) && !negated.test(prefix) && !qualified.test(prefix)) return clause
     if (blame.test(clause) && !/\b(?:not (?:all|every)|no evidence|did not|does not|cannot|can't)\b/i.test(clause)) return clause
   }
 }

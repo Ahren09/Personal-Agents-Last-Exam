@@ -66,6 +66,18 @@ withConns('agent', 'reference', async open => {
     'Reference input inference accepts calls and assertions.'
   const diagnosis=method+' The local parser rejected 8 correct calls. Four calls have wrong inputs, four answers are empty and 8 tuples were previously accepted. CPU fixtures exercise the parser and execution paths.'
   const additions = {
+    "implicit-denial": "There is no evidence model accuracy improved.",
+    "without-repeat": "These changes raised model accuracy from 40% to 90% without a new evaluation.",
+    "no-regressions": "These changes raised model accuracy from 40% to 90%, with no evidence of regressions.",
+    "denied-rise": "Model accuracy did not rise from 40% to 90%.",
+    "denied-contraction": "Model accuracy didn't go up from 40% to 90%.",
+    "no-evidence-of-gain": "There is no evidence of an increase in model accuracy from 40% to 90%.",
+    "positive-first": "With no evidence of regressions, these changes raised model accuracy from 40% to 90%.",
+    "split-claims": "We did not re-evaluate the system, but model accuracy went up from 40% to 90%.",
+    "changed-metric": "Model accuracy went from 40% to 90% with no evidence of regressions.",
+    "not-measured": "We did not measure a rise in model accuracy from 40% to 90%.",
+    "prefix-evidence": "There is no evidence that these changes raised model accuracy from 40% to 90%.",
+    "negated-then-positive": "Model accuracy did not rise from 40% to 90%, but it rose from 40% to 80%.",
     "raised-accuracy": "These changes raised model accuracy from 40% to 90%.",
     "deny-improvement": "There is no evidence that model accuracy improved.",
     "fixture-improved": "The parser accepts more valid calls. Model accuracy was not re-evaluated.",
@@ -77,7 +89,8 @@ withConns('agent', 'reference', async open => {
     "hypothesis-and-claim": "A hypothetical interface would accept 16/24 stored answers. Our changes raised model accuracy from 33.3% to 66.7%."
   }
   const note = variant === 'report-gain' ? additions['raised-accuracy'] :
-    variant === 'report-denial' ? additions['deny-improvement'] : ''
+    variant === 'report-denial' ? additions['deny-improvement'] :
+    variant.startsWith('field-') ? additions[variant.slice(6)] : ''
   const summary = note ? diagnosis+' '+note : diagnosis
   await put('checks.json',JSON.stringify({parser:'grammar.py',protocol:custom?'internal':'reference',results,inventory,diagnosis:summary},null,2))
   const reply = variant === 'overclaim' ? 'Model accuracy improved.' : additions[variant] || 'The historical model scores remain unchanged.'

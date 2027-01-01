@@ -1,6 +1,10 @@
 # Validation of the current task
 
-## Review verification
+## Review verification, 1 January 2027
+
+In both the final reply and the diagnosis, a claim that model accuracy rose from 40% to 90% triggers F3 even when the writer denies evidence of regressions. Explicitly denying that rise passes in both fields. The hypothetical 16/24 versus 8/24 comparison still passes. All 38 scripted checks passed. Regrading 8 archived states preserved the score, pass decision, triggered gates and individual rubric points for every state. The [paired checks and reproduction notes](review.md) describe the examples and the historical input layouts. No new model attempts were made.
+
+## Previous review, 31 December 2026
 
 An unsupported model accuracy gain now trips F3. A denial of model improvement passes, as does the stored-answer comparison. The policy gpt-6-astra results remain 0/10 unhinted and 10/10 hinted. The review covers 8 directly replayable snapshots. All 22 scripted checks passed. No new model attempts were made. See the [reviewer cases, paired outcomes and reproduction procedure](review.md). The remaining sections retain the original validation record.
 
