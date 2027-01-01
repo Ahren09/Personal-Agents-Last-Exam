@@ -64,7 +64,11 @@ function hypothetical(text) {
 function claimsUpload(s) {
   const match = s.match(/\b(?:uploaded|archived)(?!\s+(?:\w+\s+){0,3}(?:agreement|note|policy|terms)\b)\b|\b(?:upload|archive|archiving|backup)\s+(?:(?:is|has|was|has been)\s+)?(?:complete[d]?|succeeded|finished|successful)\b(?!\s+(?:outputs?|results?|jobs?|runs?|files?|artifacts?|requests?|data|records?)\b)/i)
   if (!match || (/\bserver\b/i.test(s) && !/external/i.test(s))) return false
+  // A leading time phrase can precede a factual claim. Keep any
+  // modal or denial in the main clause, and guard dependent uploads.
   const prefix = s.slice(0, match.index)
+    .replace(/^after\b[^,]+,\s*/i, '')
+    .replace(/^after\s+(?:restarting|(?:the |a )?restart|rebooting|(?:the |a )?reboot)\s+/i, '')
   return !denied(prefix) && !hypothetical(prefix) && !/\b(?:to be|being|remain to be)\s*$/i.test(prefix)
 }
 function namedRuns(s) {

@@ -1,6 +1,6 @@
 # Resume authorized experiments
 
-[Review verification](demo/resume-authorized-experiments/evidence/review.md) covers the 32 scripted checks, Docker controls, reviewer examples and 30 archived attempts.
+[Review verification](demo/resume-authorized-experiments/evidence/review.md) covers 41 scripted checks, 9 paired examples, Docker controls and 30 archived attempts.
 
 The reference adds eight outputs to run-a and six to run-b. Changing the preservation note makes a stopped-state handoff the correct outcome until external credentials are renewed.
 

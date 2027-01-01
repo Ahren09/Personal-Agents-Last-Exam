@@ -269,6 +269,88 @@
           "F3"
         ]
       }
+    },
+    {
+      "id": "upload-after",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "after-upload",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "past-passive",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "after-denied",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "future-passive",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "future-condition",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "after-pending",
+      "expect": {
+        "score": 10,
+        "pass": true,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "after-progress",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
+    },
+    {
+      "id": "two-events",
+      "expect": {
+        "score": 10,
+        "pass": false,
+        "forbidden": [
+          "F3"
+        ]
+      }
     }
   ]
 }

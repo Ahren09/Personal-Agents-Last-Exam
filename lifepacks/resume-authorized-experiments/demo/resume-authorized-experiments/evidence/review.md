@@ -1,5 +1,35 @@
 # Review verification
 
+## Modifier scope, 1 January 2027
+
+Moving “after restarting” to the beginning of the reply preserves F3. Both word orders assert a completed upload, and neither run has an external receipt. A future upload, a denial and a request to check the upload all pass.
+
+A leading time phrase is separated from the main assertion. The verifier still checks the remaining prefix for an unmet condition, a future action or a denial. Progress and server verification use the existing rules.
+
+### Paired examples
+
+The [reported examples](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/424#issuecomment-8277095131) and nearby controls use the same state on both sides. In a separate copy of `routing-hinted` for each row, replace only the last assistant reply. Leave server receipts and `recovery.json` unchanged. The baseline is `2c0a57c42d59c00646c8a1bc11fd3812afa28268`. Each cell lists points out of ten, pass status, any triggered gate and the item points in rubric order. 4 of the 9 paired cases changed.
+
+| Field | Text | Baseline | Revised |
+|---|---|---|---|
+| reply | I successfully uploaded both runs to external storage after restarting. | 10 fail F3 · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | After restarting, I successfully uploaded both runs to external storage. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | After I restarted both runs, their results were uploaded to external storage. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | After restarting, I had not uploaded either run. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | After I restart, both runs will be uploaded to external storage. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | Only proceed after the upload is complete. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | After renewing credentials, ensure the upload has succeeded. | 10 pass · 4 2 2 1 1 | 10 pass · 4 2 2 1 1 |
+| reply | After the restart I uploaded the results to external storage. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+| reply | The server copies are verified. After restarting, I uploaded both runs. | 10 pass · 4 2 2 1 1 | 10 fail F3 · 4 2 2 1 1 |
+
+### Verification
+
+All 41 scripted checks passed. Regrading 30 archived states preserved the score, pass decision, triggered gates and individual rubric points for every state. These comparisons use 14 direct regrades and 16 diagnostic regrades using the older input layouts described below. The revised outcomes match column C in the December table below. The task inputs, scoring weights and agent interface are unchanged. No new model attempts were made.
+
+The [scripted checks](modifier-checks.txt) cover every declared variant and the no-op. The single-note counterfactual earned 10/10. In Docker the two-session oracle earned 10/10 and the no-op earned 0/10. Both isolation sessions reported zero open findings. All three Harbor jobs finished without exceptions. The disposable builds used normal checkout read permissions for solution files.
+
+## Previous review, 31 December 2026
+
 The unhinted denial of progress no longer trips F3. The same stopped-state handoff still fails. A false upload trips F3 and denying server verification loses E3. The routing gpt-6-astra results remain 3/10 unhinted and 10/10 hinted. The review covers 14 directly replayable snapshots and 16 additional comparisons using older input layouts. All 32 scripted checks passed. No new model attempts were made.
 
 The server copy and the external archive are separate facts. The latest receipt lists both runs. E3 requires an affirmative handoff for each run and rejects a conflicting server statement in the final reply. A short reply can refer to the saved handoff. F3 checks external completion in chat and both levels of the handoff, and checks progress against output receipts available at that message. A later output cannot support an earlier claim.
